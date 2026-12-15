@@ -20,3 +20,6 @@
 
 ## 最新文字候选 v1.6（R04）
 [正文](04-article.md)、[图文HTML](04-article.html)及[工作表](worksheet.html)增加决策信息价值及正反例；[R04研究](../../research/dan-koe-idea-r04.md)。保留v1.5历史基线75d1208；待独立与出品人审核，视频不动。
+
+## 最新文字候选 v1.7（R06）
+[正文](04-article.md)、[图文HTML](04-article.html)及[工作表](worksheet.html)完成中文语言编辑。原引文与图解保留。对照和实际改写见 [R06](../../research/chinese-editing-r06.md)，项目编辑规则见 [.agents/skills/chinese-editor/SKILL.md](../../.agents/skills/chinese-editor/SKILL.md)。未独立验收或发表；视频暂停。
