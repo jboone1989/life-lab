@@ -12,8 +12,11 @@
 | S07 | Arkes & Blumer (1985), The psychology of sunk cost. https://doi.org/10.1016/0749-5978(85)90049-4 | 论文摘要；出版页面全文打开失败 | 已投入资源可能增加持续行为 | 坚持本身是认知错误 |
 | S08 | Brynjolfsson, Li & Raymond (2025), Generative AI at Work. QJE 140(2):889–942. https://doi.org/10.1093/qje/qjae044 | 正式发表版本摘要、引言与结果概述 | 5,172名客服；每小时解决问题数平均提升15%；异质性 | 全行业AI工资增长15% |
 | S09 | Camuffo et al. (2024), A scientific approach to entrepreneurial decision-making: Large-scale replication and extension. https://doi.org/10.1002/smj.3580 | 全文方法、结果6.1/6.2、表2 | 四项RCT，759家企业；终止概率估计+9.8个百分点，较集中转向 | 30天个人实验收益保证 |
-| S10 | OECD Household net worth https://www.oecd.org/en/data/indicators/household-net-worth.html ; disposable income https://www.oecd.org/en/data/indicators/household-disposable-income.html | 官方指标定义 | 区分资产负债存量与收入流量 | 投资推荐 |
-
+| S10 | OECD Household net worth https://www.oecd.org/en/data/indicators/household-net-worth.html ; disposable income https://www.oecd.org/en/data/indicators/household-disposable-income.html | 官方指标定义 | 区分资产负债存量与收入流量 | 投资推荐 | 
 | S11 | Humlum & Vestergaard, Still Waters, Rapid Currents: Early Labor Market Transformation under Generative AI, NBER WP 33777 (2025; revised March 2026). https://doi.org/10.3386/w33777 ; https://www.chicagobooth.edu/research/center-for-applied-artificial-intelligence/research/our-faculty-research/2026/still-waters-rapid-currents | NBER检索摘要、作者所在院校研究说明；NBER页面直接打开失败，未全文复核 | 丹麦样本早期收入及登记工时未检测到平均变化 | AI长期无工资影响、中国适用性、个体结果保证；工作论文非同行评议定论 |
+| S12 | Yusim, Schaberg, Tessler & Ubalijoro (2025), Effects of Sector-Focused Training After 10 Years: Findings from the WorkAdvance Evaluation. https://www.mdrc.org/work/publications/effects-sector-focused-training-after-10-years | 官方HTML概要；原报告PDF概要、印刷页16–17逐页截图核对 | 第十年St. Nicks Alliance平均劳动收入+32%，其他三点两项主要指标未检出显著影响；第17页匿名访谈时薪18、23报价、26最终谈妥 | 匿名受访者自述非工资单；不能从故事识别因果、推广涨薪比例；各实施点非同一干预环境 |
+| S13 | Kanengiser & Schaberg (2022), Employment and Earnings Effects of the WorkAdvance Demonstration After Seven Years. https://www.mdrc.org/work/publications/employment-and-earnings-effects-workadvance-demonstration-after-seven-years | 官方报告HTML摘要 | 2,564人四实施点随机评估；Per Scholas第七年平均收入+14%，其他三点该指标无显著效果 | 不代表所有培训均有效或无效；不能分离单项技能训练效果 |
 
 制作方法参考（不作为经济学证据）：Dan Koe, How to fix your entire life in 1 day https://letters.thedankoe.com/p/how-to-fix-your-entire-life-in-1 ; HyperFrames https://github.com/heygen-com/hyperframes 与 https://github.com/heygen-com/hyperframes/blob/main/packages/cli/README.md 。前者只参考公开文章的从问题到行动练习的结构，不模仿文案或接受所有断言。
+
+2026-12-15 v1.3：复读 Dan Koe 原文（2025-12-23，开头及身份、目标论证和最后的行动练习章节），仅参考承诺—解释—练习的组织方式；其普遍化心理判断与成功断言不当作科学证据。复查S11芝加哥大学Booth作者研究页；NBER直接访问仍失败。新增S12/S13，未下载或复刻第三方插画、未引用访谈者原话、未构造姓名或个人经历。
