@@ -5,3 +5,6 @@
 制作智能体从 `10-production-spec.md` 开始，读取 `timeline.json`、`05-narration.md`、`08-assets.json` 和 `07-visual-design.md`。研究依据、限定条件和审查状态见 `01-research.md`、`02-sources.md`、`03-argument.md`、`11-review.md`。
 
 本包为内容和视觉预制作候选稿，不包含配音、最终封面、动画或MP4。未独立审阅、未发布。先制作三段样片验证，再完成全片。
+
+## 最新进度（v1.1）
+六场旁白与诊断图已修订，13场认知任务已写入时间轴。独立审阅待补。三段可播放技术样片已生成，实际源码、元数据、复现和私有媒体存储见 [samples/QA.md](samples/QA.md)。临时配音及静态分段画面未通过正式制作门禁。原始29文件的SHA保留在历史交付清单中；修改后的文件以最新Git版本为准。
