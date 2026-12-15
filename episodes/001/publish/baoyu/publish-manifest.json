@@ -1,0 +1,317 @@
+{
+  "episode": "001",
+  "article_version": "v1.7",
+  "source_commit": "02b98c5f26b13e2906c391daa8af59ccdbaa7a1b",
+  "baoyu": {
+    "repository": "https://github.com/JimLiu/baoyu-skills",
+    "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+    "x_version": "1.58.1",
+    "wechat_version": "1.118.2"
+  },
+  "status": "PACKAGE_READY_OFFLINE; native conversion and platform draft review pending",
+  "publish_authorized": false,
+  "targets": [
+    {
+      "platform": "x",
+      "input": "x-article.md",
+      "title": "努力了十年，经济处境却没改善？先找出回报卡在哪里",
+      "cover": "assets/cover-x.jpg",
+      "body_images": [
+        {
+          "order": 1,
+          "path": "assets/A02-study.jpg",
+          "alt": "周末学习与求职信息，虚构场景插画"
+        },
+        {
+          "order": 2,
+          "path": "assets/fig-01.png",
+          "alt": "图 01 一次真实的求职与谈判经历"
+        },
+        {
+          "order": 3,
+          "path": "assets/fig-04.png",
+          "alt": "图 04 两种反馈，共同决定下一次投入"
+        },
+        {
+          "order": 4,
+          "path": "assets/A03-project.jpg",
+          "alt": "站在已有项目成果前重新选择，概念插画"
+        },
+        {
+          "order": 5,
+          "path": "assets/fig-06.png",
+          "alt": "图 06 AI辅助后的客服工作产出"
+        },
+        {
+          "order": 6,
+          "path": "assets/A04-home.jpg",
+          "alt": "傍晚回家与家人共进晚餐，虚构场景插画"
+        },
+        {
+          "order": 7,
+          "path": "assets/fig-09.png",
+          "alt": "图 09 把经济回报拆成五个环节"
+        },
+        {
+          "order": 8,
+          "path": "assets/fig-10.png",
+          "alt": "图 10 同样的调查，什么时候有价值？"
+        },
+        {
+          "order": 9,
+          "path": "assets/fig-11.png",
+          "alt": "图 11 未来三十天怎么做"
+        }
+      ],
+      "reference_count": 13,
+      "source_git_blob": "f6a6f72b8a4662b5e9c7efd488961bc9741614d1",
+      "sha256": "1ebf5649cd1f8a91c5c42339cc9ca2bde460352b9211062baab4fa8f0047571a"
+    },
+    {
+      "platform": "wechat",
+      "input": "wechat-article.md",
+      "title": "努力了十年，经济处境却没改善？先找出回报卡在哪里",
+      "cover": "assets/cover-wechat.jpg",
+      "body_images": [
+        {
+          "order": 1,
+          "path": "assets/A02-study.jpg",
+          "alt": "周末学习与求职信息，虚构场景插画"
+        },
+        {
+          "order": 2,
+          "path": "assets/fig-01.png",
+          "alt": "图 01 一次真实的求职与谈判经历"
+        },
+        {
+          "order": 3,
+          "path": "assets/fig-02.png",
+          "alt": "图 02 相似能力，工资也可能不同"
+        },
+        {
+          "order": 4,
+          "path": "assets/fig-04.png",
+          "alt": "图 04 两种反馈，共同决定下一次投入"
+        },
+        {
+          "order": 5,
+          "path": "assets/A03-project.jpg",
+          "alt": "站在已有项目成果前重新选择，概念插画"
+        },
+        {
+          "order": 6,
+          "path": "assets/fig-06.png",
+          "alt": "图 06 AI辅助后的客服工作产出"
+        },
+        {
+          "order": 7,
+          "path": "assets/A04-home.jpg",
+          "alt": "傍晚回家与家人共进晚餐，虚构场景插画"
+        },
+        {
+          "order": 8,
+          "path": "assets/fig-08.png",
+          "alt": "图 08 先分清收入、现金结余和净财富"
+        },
+        {
+          "order": 9,
+          "path": "assets/fig-09.png",
+          "alt": "图 09 把经济回报拆成五个环节"
+        },
+        {
+          "order": 10,
+          "path": "assets/fig-10.png",
+          "alt": "图 10 同样的调查，什么时候有价值？"
+        },
+        {
+          "order": 11,
+          "path": "assets/fig-11.png",
+          "alt": "图 11 未来三十天怎么做"
+        }
+      ],
+      "reference_count": 13,
+      "source_git_blob": "94d99c803a6366aeece3f817b63d63b19b4a675b",
+      "sha256": "1fd6682cc1922b0704fd404b6dd8824d8dbdf96d453184deb5e9d8dcffd3f75d"
+    }
+  ],
+  "art": {
+    "source": "a04_panel_style_illustration_four_separate_images.png",
+    "source_sha256": "9991a5d81de12e4e4ba63029702d46a8c83167d9e2043ede0a59d197a1a31d72",
+    "generation_id": "0209b179-f7f8-45b4-a67f-c80211d7d478",
+    "method": "AI-generated editorial 2x2 illustration, cropped into four separate images; covers cropped from A01",
+    "fictional": true,
+    "boxes": {
+      "A01-crossroads": [
+        0,
+        0,
+        764,
+        505
+      ],
+      "A02-study": [
+        778,
+        0,
+        1536,
+        505
+      ],
+      "A03-project": [
+        0,
+        518,
+        764,
+        1024
+      ],
+      "A04-home": [
+        778,
+        518,
+        1536,
+        1024
+      ]
+    },
+    "cover_ratios": {
+      "x": "2.5:1 candidate",
+      "wechat": "2.35:1 candidate"
+    },
+    "note": "No claim of hand-drawn or independent high-resolution artwork. Verify crops in platform preview."
+  },
+  "assets": [
+    {
+      "path": "assets/A01-crossroads.jpg",
+      "size_bytes": 322313,
+      "pixels": [
+        764,
+        505
+      ],
+      "sha256": "97dc6a30fbbfaf3bce9f06a71d51df7b8040ea3c8c7107dbb3020a4ce8f851ff",
+      "provenance": "AI生成情景插画，非真人照片；封面为同源裁切"
+    },
+    {
+      "path": "assets/A02-study.jpg",
+      "size_bytes": 282490,
+      "pixels": [
+        758,
+        505
+      ],
+      "sha256": "f6ac5eaa5f6318c0e174e4117d3f06f1a1759cd74476b1d2cabfa52fa4198ba6",
+      "provenance": "AI生成情景插画，非真人照片；封面为同源裁切"
+    },
+    {
+      "path": "assets/A03-project.jpg",
+      "size_bytes": 285777,
+      "pixels": [
+        764,
+        506
+      ],
+      "sha256": "5f619e275b3605f865b8f0b4a85ce01787d323142489319cbc863830a631477d",
+      "provenance": "AI生成情景插画，非真人照片；封面为同源裁切"
+    },
+    {
+      "path": "assets/A04-home.jpg",
+      "size_bytes": 267686,
+      "pixels": [
+        758,
+        506
+      ],
+      "sha256": "5ba291ed23c28b10eae082e0bcc86c0f5bda58dad00fd809ff2bb3097add1689",
+      "provenance": "AI生成情景插画，非真人照片；封面为同源裁切"
+    },
+    {
+      "path": "assets/cover-wechat.jpg",
+      "size_bytes": 206078,
+      "pixels": [
+        764,
+        325
+      ],
+      "sha256": "47e9e70b7944a92d7fedaa446d6d43559a409c2e22ceb27f0da6b01722a3e9c1",
+      "provenance": "AI生成情景插画，非真人照片；封面为同源裁切"
+    },
+    {
+      "path": "assets/cover-x.jpg",
+      "size_bytes": 195096,
+      "pixels": [
+        764,
+        306
+      ],
+      "sha256": "b357d733220d218be98f25eaa9c1346b29639095618c35dde59d597afc7b08bd",
+      "provenance": "AI生成情景插画，非真人照片；封面为同源裁切"
+    },
+    {
+      "path": "assets/fig-01.png",
+      "size_bytes": 89663,
+      "pixels": [
+        1000,
+        986
+      ],
+      "sha256": "ffd80740875360880f445be471b8167f54d9f8df7f95af7e38cbe98424587b80",
+      "provenance": "图 01 一次真实的求职与谈判经历 第一份安保工作 18 美元/小时 原工资 另一家公司报价 23 美元/小时 现任雇主也只愿给到23 再次与另一家公司谈判 26 美元/小时 受访者自述最终谈妥 来源：MDRC 2025年报告，第17页匿名访谈 [S12] 。一人的自述，岗位及条件可能变化，不是一般涨薪规律。"
+    },
+    {
+      "path": "assets/fig-02.png",
+      "size_bytes": 67249,
+      "pixels": [
+        1000,
+        622
+      ],
+      "sha256": "7e0ae8efd766d8d6226b42f981455702c60b3f31a46e351dfa65d28f290eda2a",
+      "provenance": "图 02 相似能力，工资也可能不同 约 20% 总体工资变异 企业特定工资效应的典型估计 机会、谈判和换工作的障碍，也会影响工资。 Card 等，2018 [S01] ；Manning [S02] 。20% 是总体工资变异中的比例，不是个人涨薪幅度。"
+    },
+    {
+      "path": "assets/fig-04.png",
+      "size_bytes": 88968,
+      "pixels": [
+        1000,
+        796
+      ],
+      "sha256": "a33daf7983e47db624ffe872bbd15664c68c464365bedba5735f2d62421978bd",
+      "provenance": "图 04 两种反馈，共同决定下一次投入 能力反馈 能不能做好？ 学习 → 练习 → 交付 → 质量检查 了解能力、质量和技能缺口。 经济反馈 能不能改善结果？ 需求 → 机会 → 报价 → 成交与成本 了解机会、报酬和现金结余。 原创教学示意。两种反馈可以反复用于改进，不能保证经济回报。"
+    },
+    {
+      "path": "assets/fig-06.png",
+      "size_bytes": 56842,
+      "pixels": [
+        1000,
+        542
+      ],
+      "sha256": "054186a12c2782f82e1771495cbf726b61f2b61e6db6e0c3edef1c321d275a38",
+      "provenance": "图 06 AI辅助后的客服工作产出 比较基准 100 AI辅助 115 +15% 5,172名客服员工 每小时解决的问题数，指数示意，以比较基准为100、零为柱形起点。Brynjolfsson 等，QJE 2025 [S08] 。测量的是产出，不是工资。"
+    },
+    {
+      "path": "assets/fig-08.png",
+      "size_bytes": 57976,
+      "pixels": [
+        1000,
+        672
+      ],
+      "sha256": "06e8c5099bc53468e33e10917e6120fed88d58eba97adc26a269fa5d27961205",
+      "provenance": "图 08 先分清收入、现金结余和净财富 一段时间内 现金结余 现金收入 − 现金支出 某一个时点 净财富 全部资产 − 全部负债 OECD 指标定义 [S10] 。净财富还受资产价格与意外损失等因素影响。"
+    },
+    {
+      "path": "assets/fig-09.png",
+      "size_bytes": 73879,
+      "pixels": [
+        1000,
+        872
+      ],
+      "sha256": "aa306efc46c2016625c4b3c3c4ff660d9f5902b791920537fc77fef720c894cb",
+      "provenance": "图 09 把经济回报拆成五个环节 生产 能力 / 产出 机会 需求 / 接触 获取 合同 / 成交 留存 扣除成本 积累 净资源 影响全部环节的条件：家庭 · 地域 · 制度 · 突发事件 原创教学框架。箭头仅表示检查顺序，不是经过验证的经济学公式。"
+    },
+    {
+      "path": "assets/fig-10.png",
+      "size_bytes": 84596,
+      "pixels": [
+        1000,
+        734
+      ],
+      "sha256": "23811117ee34e68f72c3c266530e47746f2dad4f8837add58cdce141cd0e63af",
+      "provenance": "图 10 同样的调查，什么时候有价值？ 尚不清楚岗位要求 先调查再决定 需要新技能：针对性学习。 现有能力匹配：试着求职。 已确认必备资格且具备学习条件 直接学习 如果新增调查不会改变行动，就不必继续查同一问题。 假设示意。调查需要时间，结果也可能不准。参考信息价值理论 [S14] 。"
+    },
+    {
+      "path": "assets/fig-11.png",
+      "size_bytes": 58744,
+      "pixels": [
+        1000,
+        674
+      ],
+      "sha256": "2acb144c35a01f8efe6e26b6e6bc00108c25eb4b45e7c03bdfa8bf20a924c8e6",
+      "provenance": "图 11 未来三十天怎么做 01–03 天 目标 / 上限 04–07 天 调查情况 08–21 天 实际试一次 22–30 天 继续 / 调整 / 停止 / 暂缓 不必辞职、借款，不动用必要生活资源。 探索性试验规则，尚未直接验证效果，不保证增收。"
+    }
+  ]
+}

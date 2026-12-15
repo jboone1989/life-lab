@@ -92,3 +92,6 @@
 
 ## R07 双平台候选
 [平台候选与操作说明](publish/README.md)；[X长文](publish/x-article.md)、[微信公众号长文](publish/wechat-article.md)、[原创插画任务](publish/art-direction.md)。本地图解包尚未同步远端，实际平台草稿待验收，不自动发表。
+
+## R08 实际发布交接
+以 [Baoyu 完整发布包](publish/baoyu/README.md) 为唯一输入，X/公众号分别9/11张正文图和独立封面；全部图片已入库。读取固定上游Skill并按原生命令生成草稿，预览与独立审核通过后由用户批准正式发布。旧R07候选留作历史。

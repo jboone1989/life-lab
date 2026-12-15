@@ -1,6 +1,9 @@
-# No.001 双平台发行候选
-- x-article.md：6张知识图位置；wechat-article.md：8张知识图位置。相对路径 figures/fig-XX.png 对应当前会话提供的本地候选包（11 PNG、内联HTML、清单），尚未上传仓库。下载包后解压使用，不要把仓库中的图片引用当作远端可用。
-- art-direction.md：艺术图A01–A04待生成，暂未插入不存在的图片。
-- 平台标题单独填写；检查不能重复H1。微信优先doocs/md或宝玉排版后粘贴到草稿，X优先原生富文本或宝玉导入草稿。手动上传图片、检查手机预览和链接，保留全部来源。工作表用简化提纲替代交互表单。
-- 无登录实测、无正式发布、无新增付费授权。待原创图、平台草稿预览、独立复核及出品人批准。
-- 研究：../../../research/platform-publishing-r07.md。正文母稿v1.7保持不变。
+# No.001 双平台发布包入口
+
+**当前唯一交接入口：[baoyu/README.md](baoyu/README.md)**。整个 [baoyu 目录](baoyu/) 已包含宝玉原生输入 Markdown、封面、全部引用的图像文件、配置、执行任务、校验器和清单。直接克隆仓库即可使用，不需要会话中的图片或外部图床。两种平台输入均来自 v1.7 母稿，X正文9张图，公众号11张图，另各有独立封面。13条原参考网址保留。
+
+- [发布智能体任务](baoyu/AGENTS.md)；[X文章](baoyu/x-article.md)；[公众号文章](baoyu/wechat-article.md)；[清单](baoyu/publish-manifest.json)；[QA](baoyu/QA.md)。
+- 上游固定版本 JimLiu/baoyu-skills @ bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c，X 1.58.1、微信 1.118.2。须使用原生转换及草稿流程，不重新设计文章。
+- 同内容 ZIP 已生成并保存，SHA256 51d04c0f4fe1e676e88116db9e61dc1741d1fbf760f91bf211e35d09f310c42c。仓库以完整解包文件交付，无须依赖 ZIP 下载。
+- 原 x-article.md / wechat-article.md 为 R07 历史候选，含未归档的旧图像路径，不再作为发布输入；art-direction.md 为历史美术任务。
+- 本地静态校验通过，原生转换器和真实平台草稿尚未执行（Bun 缺失、下载 DNS 失败、无登录）；独立内容审查仍待完成。不得公开发表，直到出品人审核批准。视频暂停。
