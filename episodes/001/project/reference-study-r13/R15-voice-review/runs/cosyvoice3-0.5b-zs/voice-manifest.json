@@ -1,0 +1,49 @@
+{
+  "engine": "Fun-CosyVoice3-0.5B-2512/CosyVoice repo",
+  "model": "Fun-CosyVoice3-0.5B-2512",
+  "revision": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512 (via ModelScope); code github.com/FunAudioLLM/CosyVoice @ main + third_party/Matcha-TTS",
+  "seed": null,
+  "control": "from runner manifest: inference_zero_shot stream=False, synthetic Kokoro zm_009 reference (scene-0 text as prompt), torch.manual_seed(0), fp32 CPU, torch==2.5.1",
+  "sid": "zero_shot:kokoro-zm009-ref",
+  "speed": 1.0,
+  "audition": false,
+  "scenes": [
+    {
+      "scene": 0,
+      "text": "下班后，你还有两个小时。是继续学习，还是找人验证自己的能力？",
+      "seconds": 6.56,
+      "sample_rate": 48000,
+      "sha256": "b4c05e254f170b5462e2b1d3314592806c7e4dcd542dd4921df3e45ead498ddf",
+      "raw_sha256": "d6de9ca439904b64fa64d1a8f65b70e265c0deace0be4f3efb2f58b519b51d90",
+      "raw_sample_rate": 24000
+    },
+    {
+      "scene": 1,
+      "text": "你可以学一门课，做一个小项目，再检查质量。这样，你知道自己能不能做好。",
+      "seconds": 7.6,
+      "sample_rate": 48000,
+      "sha256": "4d2137050e8c66d7c96834059aa2dd44214859939421a41a47158451db5aea09",
+      "raw_sha256": "bca707fa01d040c0bc1c1c8e3174888f721026d45006faf06f28d9fe0f30cc08",
+      "raw_sample_rate": 24000
+    },
+    {
+      "scene": 2,
+      "text": "也可以找潜在客户，问他们需要什么、愿不愿意付钱。注意，这还不是成交。",
+      "seconds": 7.12,
+      "sample_rate": 48000,
+      "sha256": "5b2b6ecb651f8f2fd5df47587b07f130e06e7c6e7190b9fd57139ac5b7723bdc",
+      "raw_sha256": "c7a74722457e4d3b92520ed7ebe8c0fb78defb0852a558d34bd7f947ffc427fa",
+      "raw_sample_rate": 24000
+    },
+    {
+      "scene": 3,
+      "text": "前一种得到能力反馈，后一种得到经济反馈。这两类证据，可以帮助你决定下一步。",
+      "seconds": 8.32,
+      "sample_rate": 48000,
+      "sha256": "91503d19d28c6a54858cd0737c1efb4a1db69c7c52ace1fb79d3b5d506e8b1db",
+      "raw_sha256": "c9f17a7c72c939be6281d31ccd8e23c8b16c1d44e67e0fcc619b7d9c3065e9ee",
+      "raw_sample_rate": 24000
+    }
+  ],
+  "review": "UNREVIEWED"
+}

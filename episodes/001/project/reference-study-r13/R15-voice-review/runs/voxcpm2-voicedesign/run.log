@@ -1,0 +1,26 @@
+# VoxCPM2 run.log（实际执行记录，2026-12-15）
+
+环境：Windows 11 家庭中文版，Python 3.11.9（隔离 venv D:\r15-work\venv），无 NVIDIA GPU（Intel Arc 核显，CPU 推理 bfloat16），32GB RAM。voxcpm 2.0.3（PyPI wheel），torch 2.15.0+cpu。权重经 ModelScope OpenBMB/VoxCPM2 下载（4.73GB）。
+
+## 过程中的真实缺陷与修复（均有客观证据）
+
+1. 全角括号缺陷：首轮试音按直觉使用全角括号（）书写音色描述，FunASR paraformer-zh 转写显示模型把描述词当作正文完整朗读（"成熟沉稳的中文男生吐字清晰语速自然口语化像有经验的讲述者下班后……"），scene 0 时长 13.6 秒（正常约 5.6 秒）。核对 README_zh.md 官方示例后改为半角括号，缺陷消除。该发现已写入 license.md 与 reproduce/generate_voxcpm.py 注释。
+2. seed 参数差异：voxcpm 2.0.3 wheel 的 generate() 不接受 seed 关键字（仓库 README 面向更新版本）。改用等价方案：每段生成前 torch.manual_seed(42) 锁定全局随机源（扩散噪声可复现）。scene 0 试音与全量运行的 scene 0 时长一致（5.6 秒），一致性符合预期。
+
+## 实际命令
+
+1. 试音（缺陷版，已留档 D:/r15-work/gen/voxcpm2-audition）：见上，13.6 秒含描述词朗读。
+2. 试音（修复版）：
+   python generate_voxcpm.py --model-dir D:/r15-work/models/VoxCPM2-ms --out D:/r15-work/gen/voxcpm2-audition-ascii --audition
+   输出：scene 0，5.6 秒，48000 Hz，推理 291.5 秒，加载 30.8 秒。FunASR 转写与原文逐字一致。
+3. 完整四段：
+   python generate_voxcpm.py --model-dir D:/r15-work/models/VoxCPM2-ms --out D:/r15-work/gen/voxcpm2-full-ascii
+   - scene 0：5.60 秒音频，推理 275.1 秒
+   - scene 1：5.44 秒音频，推理 278.5 秒
+   - scene 2：6.40 秒音频，推理 332.2 秒
+   - scene 3：5.60 秒音频，推理 298.1 秒
+   合计 23.04 秒音频，CPU 推理共约 19.7 分钟（bfloat16）。
+
+运行期实际警告（逐字摘要）：torch.jit.script deprecation；tokenizer 类不匹配提示（VoxCPM2Tokenizer vs LlamaTokenizerFast，官方包已知提示，生成正常）；weight_norm deprecation。
+
+适配：模型原生输出 48 kHz；按交付合同经 prepare_voice_run.py 统一为 48 kHz 单声道 PCM16 并重签 manifest（raw 即 48k，重采样为一致性复制）。响度未做任何处理。

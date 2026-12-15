@@ -1,0 +1,24 @@
+# Kokoro run.log（实际执行记录，2026-12-15）
+
+环境：Windows 11 家庭中文版，Python 3.11.9（隔离 venv D:\r15-work\venv），无 NVIDIA GPU（Intel Arc 核显，CPU 推理），32GB RAM。sherpa-onnx 2.0.4（pip wheel）。模型包 kokoro-multi-lang-v1_1.tar.bz2 下载自 k2-fsa/sherpa-onnx GitHub release tts-models 标签，解压校验完整。
+
+实际命令（venv 内执行，工作目录 episodes/001/project/reference-study-r13）：
+
+1. 首段试音：
+   python neural_voice.py --model-dir D:/r15-work/models/kokoro-multi-lang-v1_1 --out D:/r15-work/gen/kokoro-sid58-audition --sid 58 --audition
+   输出：scene 0，6.3186 秒，24000 Hz，推理耗时 10.469 秒，sha256 520006ae721483303a1c88f0a3d257dfdba999c7d672f2f0c9b0d9e7571b32e5。
+
+2. 完整四段：
+   python neural_voice.py --model-dir D:/r15-work/models/kokoro-multi-lang-v1_1 --out D:/r15-work/gen/kokoro-sid58-full --sid 58
+   输出（stdout 即 voice-manifest.json，与文件一致）：
+   - scene 0：6.321 秒，推理 10.219 秒
+   - scene 1：7.4906 秒，推理 10.907 秒
+   - scene 2：7.3589 秒，推理 10.688 秒
+   - scene 3：8.0238 秒，推理 10.938 秒
+   合计 29.19 秒音频，CPU 推理共约 42.8 秒（4 线程）。
+
+运行期实际警告（sherpa-onnx C++ 层输出，逐字记录）：
+D:\a\sherpa-onnx\sherpa-onnx\sherpa-onnx\csrc\offline-tts-kokoro-model-config.cc:ValidateOfflineTtsKokoroModelConfig:100 WARNING: --kokoro-data-dir is deprecated and ignored in sherpa-onnx >= v2.0.0. Please use --kokoro-lexicon or GenerationConfig.phoneme_codepoints with an external phonemizer (e.g. piper_phonemize) instead.
+说明：R14 代码按旧版 sherpa-onnx 传入 data_dir；2.0.4 忽略该参数，中文由内置 jieba 词典 + lexicon-zh.txt 处理，四段均正常生成（时长与语速合理，波形能量检查非静音）。此警告不影响结果，已在记录中注明。
+
+适配：raw 24 kHz WAV 经 FFmpeg 重采样为 48 kHz 单声道 PCM16，manifest 重签（详见 reproduce/prepare_voice_run.py 与 voice-manifest.json 的 raw_sha256 字段）。响度未做任何处理。

@@ -1,0 +1,49 @@
+{
+  "engine": "sherpa-onnx/Kokoro-v1.1",
+  "model": "Kokoro-82M-v1.1-zh",
+  "revision": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh via https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models kokoro-multi-lang-v1_1.tar.bz2",
+  "seed": null,
+  "control": "sid=58 (official v1.1 mapping zm_009 male); speed=1.0; num_threads=4; deterministic, no seed",
+  "sid": 58,
+  "speed": 1.0,
+  "audition": false,
+  "scenes": [
+    {
+      "scene": 0,
+      "text": "下班后，你还有两个小时。是继续学习，还是找人验证自己的能力？",
+      "seconds": 6.321,
+      "sample_rate": 48000,
+      "sha256": "84cc4056a978c0b0b18793f06117e47a5462d6ffe2186cf47e5ddc40a5cc0cb6",
+      "raw_sha256": "e799ee0f93f861f82665740b9781d6a8bcadc277903e25842eb82fe65ed63510",
+      "raw_sample_rate": 24000
+    },
+    {
+      "scene": 1,
+      "text": "你可以学一门课，做一个小项目，再检查质量。这样，你知道自己能不能做好。",
+      "seconds": 7.490625,
+      "sample_rate": 48000,
+      "sha256": "90c31daabe5be5d3dac79673a67ba9fa2f23a35873588db47a494d675d12db21",
+      "raw_sha256": "e0d45654de9366a95d498b07c0442a036d04f48daa61639a3dfbd3b889a691a9",
+      "raw_sample_rate": 24000
+    },
+    {
+      "scene": 2,
+      "text": "也可以找潜在客户，问他们需要什么、愿不愿意付钱。注意，这还不是成交。",
+      "seconds": 7.358917,
+      "sample_rate": 48000,
+      "sha256": "1fce729d3900efc760f2bcf1c79d3fac0b769907c6472a09ad31863c761dff5e",
+      "raw_sha256": "63a19f807a365ba540a2b0416c96ba22f98dacc6158f6aa2cbaec83437a6a698",
+      "raw_sample_rate": 24000
+    },
+    {
+      "scene": 3,
+      "text": "前一种得到能力反馈，后一种得到经济反馈。这两类证据，可以帮助你决定下一步。",
+      "seconds": 8.023792,
+      "sample_rate": 48000,
+      "sha256": "d715ec16f5b21c72d93432f58fcd0dd57b887056a7f3c974e40c42c2345bf9ee",
+      "raw_sha256": "7ad741f368185936acc47bf6d269ab8030146d58da989ef264cc94c55c114dec",
+      "raw_sample_rate": 24000
+    }
+  ],
+  "review": "UNREVIEWED"
+}

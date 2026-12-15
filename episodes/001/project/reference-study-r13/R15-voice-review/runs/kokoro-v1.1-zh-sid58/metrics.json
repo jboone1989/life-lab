@@ -1,0 +1,49 @@
+{
+  "model": "Kokoro-82M-v1.1-zh",
+  "revision": "https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh via https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models kokoro-multi-lang-v1_1.tar.bz2",
+  "seed": null,
+  "control": "sid=58 (official v1.1 mapping zm_009 male); speed=1.0; num_threads=4; deterministic, no seed",
+  "weights_sha256": "model.onnx=99db0bc8fd0c5033d249fe922db16768b71b4a6b26cfd93d206fbf66c76efb5f voices.bin=e64a5a581d8c2a350d848f51c3121657cd83aa07ed6109172177345874a7244c",
+  "runner_engine": "sherpa-onnx/Kokoro-v1.1",
+  "runner_package_version": "2.0.4",
+  "sid": 58,
+  "speed": 1.0,
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "machine": "AMD64",
+    "gpu": "Intel Arc Graphics (integrated; CPU inference)"
+  },
+  "scenes": [
+    {
+      "scene": 0,
+      "seconds": 6.321,
+      "elapsed_seconds": 10.21899999998277,
+      "raw_sha256": "e799ee0f93f861f82665740b9781d6a8bcadc277903e25842eb82fe65ed63510",
+      "processed_sha256": "84cc4056a978c0b0b18793f06117e47a5462d6ffe2186cf47e5ddc40a5cc0cb6"
+    },
+    {
+      "scene": 1,
+      "seconds": 7.490625,
+      "elapsed_seconds": 10.90700000000652,
+      "raw_sha256": "e0d45654de9366a95d498b07c0442a036d04f48daa61639a3dfbd3b889a691a9",
+      "processed_sha256": "90c31daabe5be5d3dac79673a67ba9fa2f23a35873588db47a494d675d12db21"
+    },
+    {
+      "scene": 2,
+      "seconds": 7.358917,
+      "elapsed_seconds": 10.687999999965541,
+      "raw_sha256": "63a19f807a365ba540a2b0416c96ba22f98dacc6158f6aa2cbaec83437a6a698",
+      "processed_sha256": "1fce729d3900efc760f2bcf1c79d3fac0b769907c6472a09ad31863c761dff5e"
+    },
+    {
+      "scene": 3,
+      "seconds": 8.023792,
+      "elapsed_seconds": 10.938000000023749,
+      "raw_sha256": "7ad741f368185936acc47bf6d269ab8030146d58da989ef264cc94c55c114dec",
+      "processed_sha256": "d715ec16f5b21c72d93432f58fcd0dd57b887056a7f3c974e40c42c2345bf9ee"
+    }
+  ],
+  "total_seconds": 29.194,
+  "deliverable": "48kHz mono PCM16, resampled from raw; no loudness processing"
+}

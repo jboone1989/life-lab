@@ -1,0 +1,27 @@
+# CosyVoice3 run.log（实际执行记录，2026-12-15）
+
+环境：Windows 11 家庭中文版，Python 3.11.9（专用隔离 venv D:\r15-work\venv-cosy），无 NVIDIA GPU（Intel Arc 核显，CPU 推理 fp32），32GB RAM。代码 github.com/FunAudioLLM/CosyVoice @ main（含 third_party/Matcha-TTS 子模块）。权重经 ModelScope FunAudioLLM/Fun-CosyVoice3-0.5B-2512 下载。
+
+## 依赖矩阵（逐次实测，均有真实错误记录）
+
+1. torch 2.15.0+cpu + transformers 5.27.1 + diffusers 最新：模型加载与推理推进到声码器，但 LLM 退化生成（语音 token 仅约 3 帧，HiFT f0_predictor 报 "Calculated padded input size per channel: (3). Kernel size: (4)"）；fp16=True 另有 dtype 缺陷（"mat1 and mat2 must have the same dtype, but got Float and BFloat16"）。两种精度均复现，判定为 torch 2.15 兼容性问题。
+2. torch 2.3.1（上游 requirements.txt 钉版）：cosyvoice/flow/DiT/dit.py 导入失败——"No module named 'torch.nn.attention.flex_attention'"（flex_attention 需 torch≥2.5；main 分支代码已超出其自身 requirements 的钉版）。
+3. 最终可用组合：**torch==2.5.1+cpu + torchaudio==2.5.1 + transformers==4.51.3 + diffusers==0.29.0 + huggingface_hub 0.36.2**（transformers 5.x 需 torch≥2.6 与 4.51.3 需 hub<1.0 的两处冲突均已按钉版解决；diffusers 最新版需 hub 新 API resolve_revision，0.29.0 兼容 hub 0.36.2）。torchaudio 2.5.1 的 load(backend='soundfile') 原生可用，无需 torchcodec（安装 torchcodec 的尝试因 Windows 缺 FFmpeg 共享 DLL 失败，后被钉版 torchaudio 路线取代）。
+4. 其余按需补装的包（逐个真实报错后安装）：onnxruntime、openai-whisper、lightning、hydra-core、gdown、einops、packaging、scipy、tqdm、tiktoken、pyyaml、pyarrow、x-transformers、wget、networkx、rich、protobuf、onnx、matplotlib、pyworld（Windows 有 wheel）。
+
+## 实际命令（reproduce/generate_cosyvoice3.py）
+
+1. 试音（torch 2.5.1 组合）：
+   python generate_cosyvoice3.py --model-dir D:/r15-work/models/Fun-CosyVoice3-0.5B --ref-wav <kokoro raw>/voice-0.wav --repo-root D:/r15-work/CosyVoice --out D:/r15-work/gen/cosyvoice3-audition --audition
+   输出：scene 0，6.56 秒，24000 Hz，推理 81.0 秒，模型加载约 10 秒。FunASR 转写与原文逐字一致。
+2. 完整四段：
+   python generate_cosyvoice3.py ... --out D:/r15-work/gen/cosyvoice3-full
+   - scene 0：6.56 秒音频，推理 76.1 秒
+   - scene 1：7.60 秒音频，推理 82.7 秒
+   - scene 2：7.12 秒音频，推理 80.3 秒
+   - scene 3：8.32 秒音频，推理 88.3 秒
+   合计 29.60 秒音频，CPU 推理共约 5.5 分钟——四家中 CPU 推理最快。
+
+控制：inference_zero_shot(text, prompt_text, prompt_wav, stream=False)，prompt_text = "You are a helpful assistant.<|endofprompt|>" + scene0 原文；参考音频为本轮 Kokoro zm_009 候选的合成语音（合法合成参考，非真人克隆）；torch.manual_seed(0) 在推理前锁定随机源。已试 inference 随机性：torch 2.15 下两种精度、无 seed 生成均退化；2.5.1 下稳定。
+
+适配：raw 24 kHz WAV 经 FFmpeg 重采样 48 kHz 单声道 PCM16，manifest 重签（reproduce/prepare_voice_run.py）。响度未做任何处理。

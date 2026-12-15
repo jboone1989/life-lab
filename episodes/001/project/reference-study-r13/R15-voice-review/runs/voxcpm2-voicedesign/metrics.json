@@ -1,0 +1,49 @@
+{
+  "model": "VoxCPM2 (2B, Voice Design)",
+  "revision": "https://huggingface.co/openbmb/VoxCPM2 (via ModelScope OpenBMB/VoxCPM2); code github.com/OpenBMB/VoxCPM @ main, wheel voxcpm==2.0.3",
+  "seed": null,
+  "control": "from runner manifest: voice_design ASCII-paren description, cfg=2.0, timesteps=10, torch.manual_seed(42) per segment",
+  "weights_sha256": "model.safetensors=f7f964cfa9da23653baec6e6f7750719977ad944ed9f95fe52fe3a620506891d audiovae.pth=94b5d51e107e0507d4acc976cfdadb64edd6fd06d1f751dadbf2fd1594274bf1",
+  "runner_engine": "VoxCPM2/VoxCPM-py 2.0.3",
+  "runner_package_version": null,
+  "sid": null,
+  "speed": 1.0,
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "machine": "AMD64",
+    "gpu": "Intel Arc Graphics (integrated; CPU inference)"
+  },
+  "scenes": [
+    {
+      "scene": 0,
+      "seconds": 5.6,
+      "elapsed_seconds": 275.10899999999674,
+      "raw_sha256": "a20f69088c501787b2ef88efd0754f8d4f83bc0cbfb750d6d7c5b9d6ead1b54c",
+      "processed_sha256": "162a0d5d2d7cee54196395c78412d0274325a2e523f03bdf27a4870d0676ebb6"
+    },
+    {
+      "scene": 1,
+      "seconds": 5.44,
+      "elapsed_seconds": 278.4530000000377,
+      "raw_sha256": "8274820942e7ac99ebd287120ed57dbc5bb97f3e9f5da8f42c7ed42d5764e371",
+      "processed_sha256": "c597244684f4bfcc511262885f4af44df3475b0503f8c2ab93e0fe150df2485c"
+    },
+    {
+      "scene": 2,
+      "seconds": 6.4,
+      "elapsed_seconds": 332.21899999998277,
+      "raw_sha256": "e3059980951bc9b7dc13fc8ccb98fcce1969f24e1be98c18684b4104714a0d50",
+      "processed_sha256": "25fbd54a0eb69b7723aa2e5e8be0348adbe9ecf45431971ac98a8a8ef13edaa1"
+    },
+    {
+      "scene": 3,
+      "seconds": 5.6,
+      "elapsed_seconds": 298.06199999997625,
+      "raw_sha256": "1eabf38cecb446b8b29de06f8f1440f4ccad4a08927f5914f124befa4a9ec8cc",
+      "processed_sha256": "233790c02b3afdb84968f26886f890b9c586db5cd7a70c736a6737c6c116dc5d"
+    }
+  ],
+  "total_seconds": 23.04,
+  "deliverable": "48kHz mono PCM16, resampled from raw; no loudness processing"
+}

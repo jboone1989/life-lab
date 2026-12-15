@@ -1,0 +1,49 @@
+{
+  "engine": "Qwen3-TTS/0.1.1",
+  "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "revision": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign (via ModelScope Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign)",
+  "seed": null,
+  "control": "from runner manifest: instruct-based voice design, language=Chinese, fp32 CPU",
+  "sid": null,
+  "speed": 1.0,
+  "audition": false,
+  "scenes": [
+    {
+      "scene": 0,
+      "text": "下班后，你还有两个小时。是继续学习，还是找人验证自己的能力？",
+      "seconds": 5.92,
+      "sample_rate": 48000,
+      "sha256": "373cd7963c1106e3cc73fe6015a98abc72048c7d3e580fcee64b49b4cda54cd9",
+      "raw_sha256": "c492b0204103024f34e3c62f1d874cd2a52cce9486073645ae8b16ff93461567",
+      "raw_sample_rate": 24000
+    },
+    {
+      "scene": 1,
+      "text": "你可以学一门课，做一个小项目，再检查质量。这样，你知道自己能不能做好。",
+      "seconds": 6.72,
+      "sample_rate": 48000,
+      "sha256": "b0da3d95853e71e6760a2919b52ed5aecc395c48e0f6912ffcf6a39effce1c86",
+      "raw_sha256": "4fb0041fb39636f3d71eefcf5a067d40b154f76ff190d7ce2cb020ce77f369eb",
+      "raw_sample_rate": 24000
+    },
+    {
+      "scene": 2,
+      "text": "也可以找潜在客户，问他们需要什么、愿不愿意付钱。注意，这还不是成交。",
+      "seconds": 6.0,
+      "sample_rate": 48000,
+      "sha256": "7ae642bdf59a0976e48743932b6085b2bd659e602d09f4ab7da2f387b79e4d9e",
+      "raw_sha256": "5c448de670e66ff7f4c364b86bec0fb791f1596f2cf9a577ae5fd15226a763c4",
+      "raw_sample_rate": 24000
+    },
+    {
+      "scene": 3,
+      "text": "前一种得到能力反馈，后一种得到经济反馈。这两类证据，可以帮助你决定下一步。",
+      "seconds": 8.4,
+      "sample_rate": 48000,
+      "sha256": "a9da05a788bc38ea7393f3c6576301c3a256ef91f8014ba8c65185e559034792",
+      "raw_sha256": "57928d77bd6315afe02018dc001d100d6d35eb305703dbfe33b4ebe4fdaf4000",
+      "raw_sample_rate": 24000
+    }
+  ],
+  "review": "UNREVIEWED"
+}

@@ -1,0 +1,49 @@
+{
+  "model": "Fun-CosyVoice3-0.5B-2512",
+  "revision": "https://huggingface.co/FunAudioLLM/Fun-CosyVoice3-0.5B-2512 (via ModelScope); code github.com/FunAudioLLM/CosyVoice @ main + third_party/Matcha-TTS",
+  "seed": null,
+  "control": "from runner manifest: inference_zero_shot stream=False, synthetic Kokoro zm_009 reference (scene-0 text as prompt), torch.manual_seed(0), fp32 CPU, torch==2.5.1",
+  "weights_sha256": "llm.pt=69f43bd545131c30e98947fb360ea8b4dc9916d8e83dded7757c7ea4f5a24970 flow.pt=a6fab32a7825e5b0bc855ddd948f8db9370b0a786fbc249caa4595e95b608e4b hift.pt=b279d7641eb97ae55b3b540cfba4f953c26492a2df758328a89a4d007ab87a65 cosyvoice3.yaml=f5a6b2c6f05139d0f18861a1fe506f751e787026b77c05f7e8fef9f8a4405965",
+  "runner_engine": "Fun-CosyVoice3-0.5B-2512/CosyVoice repo",
+  "runner_package_version": null,
+  "sid": "zero_shot:kokoro-zm009-ref",
+  "speed": 1.0,
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "machine": "AMD64",
+    "gpu": "Intel Arc Graphics (integrated; CPU inference)"
+  },
+  "scenes": [
+    {
+      "scene": 0,
+      "seconds": 6.56,
+      "elapsed_seconds": 76.06200000003446,
+      "raw_sha256": "d6de9ca439904b64fa64d1a8f65b70e265c0deace0be4f3efb2f58b519b51d90",
+      "processed_sha256": "b4c05e254f170b5462e2b1d3314592806c7e4dcd542dd4921df3e45ead498ddf"
+    },
+    {
+      "scene": 1,
+      "seconds": 7.6,
+      "elapsed_seconds": 82.65599999995902,
+      "raw_sha256": "bca707fa01d040c0bc1c1c8e3174888f721026d45006faf06f28d9fe0f30cc08",
+      "processed_sha256": "4d2137050e8c66d7c96834059aa2dd44214859939421a41a47158451db5aea09"
+    },
+    {
+      "scene": 2,
+      "seconds": 7.12,
+      "elapsed_seconds": 80.34400000004098,
+      "raw_sha256": "c7a74722457e4d3b92520ed7ebe8c0fb78defb0852a558d34bd7f947ffc427fa",
+      "processed_sha256": "5b2b6ecb651f8f2fd5df47587b07f130e06e7c6e7190b9fd57139ac5b7723bdc"
+    },
+    {
+      "scene": 3,
+      "seconds": 8.32,
+      "elapsed_seconds": 88.28099999995902,
+      "raw_sha256": "c9f17a7c72c939be6281d31ccd8e23c8b16c1d44e67e0fcc619b7d9c3065e9ee",
+      "processed_sha256": "91503d19d28c6a54858cd0737c1efb4a1db69c7c52ace1fb79d3b5d506e8b1db"
+    }
+  ],
+  "total_seconds": 29.6,
+  "deliverable": "48kHz mono PCM16, resampled from raw; no loudness processing"
+}
