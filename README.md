@@ -12,6 +12,8 @@
 6. Dan Koe 叙述研究：[R01](research/dan-koe-narrative-r01.md) 技巧；[R02](research/dan-koe-narrative-r02.md) 互动对照及完整文章应用；[R03](research/dan-koe-narrative-r03.md) 语言感染力与传播心理；[R04](research/dan-koe-idea-r04.md) 思想生成、反例与实际决策；[R05](research/dan-koe-brand-r05.md) 长期思想辨识度；[R06](research/chinese-editing-r06.md) 成熟文章对照与中文语言审校。
 7. [No.001完整制作包](episodes/001/README.md)：第一期所有已交付的29个文件，包括图文文章、研究资料、旁白、分镜、13张SVG、时间轴及执行Spec。
 
+8. [双平台排版和原创插画 R07](research/platform-publishing-r07.md)：X/公众号工具和发行标准；[No.001平台候选](episodes/001/publish/README.md)。
+
 ## 当前唯一优先任务
 
 No.001 文字发表候选 v1.7：先审阅 [正文](episodes/001/04-article.md)、[图文HTML源码](episodes/001/04-article.html)、[审查记录](episodes/001/11-review.md) 与 [发布稿](episodes/001/12-publish.md)。按用户指令暂缓视频，恢复制作时同步最新母稿。不要重新立项、开发新视频系统、提前制作付费产品或重复已经完成的研究。

@@ -89,3 +89,6 @@
 如果技术真的节省了两个小时，那两个小时最终归谁？工作量变多、收入增加，还是你可以早点回家？这才是判断技术给生活带来什么改变的问题。
 
 来源：S08 https://doi.org/10.1093/qje/qjae044；S11 https://doi.org/10.3386/w33777（工作论文）。
+
+## R07 双平台候选
+[平台候选与操作说明](publish/README.md)；[X长文](publish/x-article.md)、[微信公众号长文](publish/wechat-article.md)、[原创插画任务](publish/art-direction.md)。本地图解包尚未同步远端，实际平台草稿待验收，不自动发表。
