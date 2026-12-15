@@ -1,0 +1,17 @@
+# 来源与证据登记
+检索日期：2026-12-15。范围为当前可访问的公开网页；已读取出版社页面、摘要以及部分全文段落（尤其 S08、S09）。未逐篇完成全文/数据复算；以下仅使用核实到的内容。
+
+| ID | 来源及直接链接 | 核查范围 | 可支持的结论 | 不能支持的结论 |
+|---|---|---|---|---|
+| S01 | Card et al. (2018), Firms and Labor Market Inequality: Evidence and Some Theory, Journal of Labor Economics. https://doi.org/10.1086/694153 ; https://irle.berkeley.edu/publications/working-papers/firms-and-labor-market-inequality-evidence-and-some-theory/ | 摘要、研究机构页面 | 匹配雇主雇员研究中的企业工资效应常解释约20%的工资变异 | 换工作涨薪20%、个体工资因果分解 |
+| S02 | Manning (2020), Monopsony in Labor Markets: A Review. https://doi.org/10.1177/0019793920922499 | 摘要 | 雇主市场力量和搜索摩擦与工资决定相关 | 所有企业压低工资，或自由市场无效 |
+| S03 | Teece (1986), Profiting from technological innovation. https://doi.org/10.1016/0048-7333(86)90027-2 ; https://ideas.repec.org/a/eee/respol/v15y1986i6p285-305.html | 摘要 | 易模仿条件下互补资产持有者可能获得创新收益 | 个人品牌必优于产品、技术无价值 |
+| S04 | OECD (2018), A Broken Social Elevator? https://doi.org/10.1787/9789264301085-en | 官方报告摘要 | 存在代际与生命周期流动障碍 | 个体无法改变命运、对任意国家固定数值 |
+| S05 | Chetty et al. (2022), Social capital I: measurement and associations with economic mobility. Nature. https://doi.org/10.1038/s41586-022-04996-4 | 检索可见研究摘要及图表说明；全文页面打开失败 | 美国样本中经济连接与向上流动的关联 | 因果保证；中国个体收入预测 |
+| S06 | Federal Reserve, Economic Well-Being of U.S. Households in 2025, Savings and Investments. https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-savings-investments.htm | 官方章节检索结果 | 经济缓冲是需要单独观察的维度 | 对中国家庭套用美国比例 |
+| S07 | Arkes & Blumer (1985), The psychology of sunk cost. https://doi.org/10.1016/0749-5978(85)90049-4 | 论文摘要；出版页面全文打开失败 | 已投入资源可能增加持续行为 | 坚持本身是认知错误 |
+| S08 | Brynjolfsson, Li & Raymond (2025), Generative AI at Work. QJE 140(2):889–942. https://doi.org/10.1093/qje/qjae044 | 正式发表版本摘要、引言与结果概述 | 5,172名客服；每小时解决问题数平均提升15%；异质性 | 全行业AI工资增长15% |
+| S09 | Camuffo et al. (2024), A scientific approach to entrepreneurial decision-making: Large-scale replication and extension. https://doi.org/10.1002/smj.3580 | 全文方法、结果6.1/6.2、表2 | 四项RCT，759家企业；终止概率估计+9.8个百分点，较集中转向 | 30天个人实验收益保证 |
+| S10 | OECD Household net worth https://www.oecd.org/en/data/indicators/household-net-worth.html ; disposable income https://www.oecd.org/en/data/indicators/household-disposable-income.html | 官方指标定义 | 区分资产负债存量与收入流量 | 投资推荐 |
+
+制作方法参考（不作为经济学证据）：Dan Koe, How to fix your entire life in 1 day https://letters.thedankoe.com/p/how-to-fix-your-entire-life-in-1 ; HyperFrames https://github.com/heygen-com/hyperframes 与 https://github.com/heygen-com/hyperframes/blob/main/packages/cli/README.md 。前者只参考公开文章的从问题到行动练习的结构，不模仿文案或接受所有断言。
