@@ -8,11 +8,12 @@
 - 深度文章和约12分钟旁白、13场分镜、静态关键帧、视觉和制作要求已具备；时码为估计。
 - 已完成本轮反方复核、六场旁白修订、13场认知任务登记、五环节诊断补全和旁白/分镜/时间轴同步（b119864）；正式独立审查未完成（接口失败）。
 - 已实际渲染S01/S08/S09三个10–20秒技术样片并验证解码、编码和抽帧，素材与实测证据见 episodes/001/samples/QA.md；HyperFrames 安装被DNS网络阻塞，临时使用FFmpeg和eSpeak。不等同正式样片通过。
+- HyperFrames 插件技能已加载；重试 CLI 安装仍报 EAI_AGAIN，离线 ENOTCACHED，远端项目查询失败。新增三段原生 HTML/GSAP composition 候选和运行说明：episodes/001/project/hyperframes-samples/README.md。未运行 CLI lint/validate/inspect/render，未生成新MP4，不改变 G5 状态。
 - 未完成：独立内容审查、自然正式配音、正式动态图解样片、最终插画及动画、封面成品、最终MP4、字幕实测、成片审查、公开发布和真实传播数据。没有收入数据。
 
 ## 下一步（按顺序）
 1. 从 episodes/001/README.md 与 11-review.md 读取候选稿状态，另一个独立执行者逐段审查事实、解释力度、重复、方法可执行性与八项认知叙事原理（见 production-standard.md v1.1）；发现严重问题就修母稿、旁白、画面和证据表，并重新审查。没有独立执行者就如实注明。
-2. 技术样片已真实渲染。解除HyperFrames安装阻塞或核实可用Remotion，按10-production-spec.md和samples/QA.md完成三段正式样片，采用自然授权配音和连续动画，完成音画及独立验收。不得重新开发软件平台。
+2. 技术样片已真实渲染，HyperFrames原生候选源码已就绪。解除HyperFrames安装阻塞或核实可用Remotion，在原生源码上按10-production-spec.md和samples/QA.md完成三段正式样片，采用自然授权配音和连续动画，完成音画及独立验收。不得重新开发软件平台。
 3. 内容与样片门禁通过后完成全片。用户审阅并决定是否发布。发布后记录真实指标，再继续002。
 
 ## 决策记录
