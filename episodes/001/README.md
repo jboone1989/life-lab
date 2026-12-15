@@ -23,3 +23,6 @@
 
 ## 最新文字候选 v1.7（R06）
 [正文](04-article.md)、[图文HTML](04-article.html)及[工作表](worksheet.html)完成中文语言编辑。原引文与图解保留。对照和实际改写见 [R06](../../research/chinese-editing-r06.md)，项目编辑规则见 [.agents/skills/chinese-editor/SKILL.md](../../.agents/skills/chinese-editor/SKILL.md)。未独立验收或发表；视频暂停。
+
+## 当前图文审阅入口（R09）
+[GitHub完整图文审阅](04-article-preview.md) · [新版HTML](04-article.html) · [真实电脑/手机截图、插画位置和QA](layout/README.md)。实际艺术图已进入封面及正文，母稿v1.7未改；目前仍是裁切艺术候选，待美术审核。发布智能体使用 [Baoyu包](publish/baoyu/README.md)，不把HTML当作平台稿。

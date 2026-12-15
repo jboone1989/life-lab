@@ -1,0 +1,154 @@
+[
+  {
+    "width": 1440,
+    "scrollWidth": 1440,
+    "bodyWidth": 704,
+    "images": [
+      {
+        "path": "publish/baoyu/assets/A01-crossroads.jpg",
+        "loaded": true,
+        "naturalWidth": 764,
+        "width": 596
+      },
+      {
+        "path": "publish/baoyu/assets/A02-study.jpg",
+        "loaded": true,
+        "naturalWidth": 758,
+        "width": 742
+      },
+      {
+        "path": "publish/baoyu/assets/A03-project.jpg",
+        "loaded": true,
+        "naturalWidth": 764,
+        "width": 742
+      },
+      {
+        "path": "publish/baoyu/assets/A04-home.jpg",
+        "loaded": true,
+        "naturalWidth": 758,
+        "width": 742
+      }
+    ],
+    "figures": 12,
+    "linksUnresolved": [],
+    "overflow": [],
+    "prose_exact": 68,
+    "refs_exact": 13,
+    "table_rows_exact": 7,
+    "page_errors": []
+  },
+  {
+    "width": 768,
+    "scrollWidth": 768,
+    "bodyWidth": 704,
+    "images": [
+      {
+        "path": "publish/baoyu/assets/A01-crossroads.jpg",
+        "loaded": true,
+        "naturalWidth": 764,
+        "width": 374
+      },
+      {
+        "path": "publish/baoyu/assets/A02-study.jpg",
+        "loaded": true,
+        "naturalWidth": 758,
+        "width": 742
+      },
+      {
+        "path": "publish/baoyu/assets/A03-project.jpg",
+        "loaded": true,
+        "naturalWidth": 764,
+        "width": 742
+      },
+      {
+        "path": "publish/baoyu/assets/A04-home.jpg",
+        "loaded": true,
+        "naturalWidth": 758,
+        "width": 742
+      }
+    ],
+    "figures": 12,
+    "linksUnresolved": [],
+    "overflow": [],
+    "prose_exact": 68,
+    "refs_exact": 13,
+    "table_rows_exact": 7,
+    "page_errors": []
+  },
+  {
+    "width": 390,
+    "scrollWidth": 390,
+    "bodyWidth": 350,
+    "images": [
+      {
+        "path": "publish/baoyu/assets/A01-crossroads.jpg",
+        "loaded": true,
+        "naturalWidth": 764,
+        "width": 350
+      },
+      {
+        "path": "publish/baoyu/assets/A02-study.jpg",
+        "loaded": true,
+        "naturalWidth": 758,
+        "width": 350
+      },
+      {
+        "path": "publish/baoyu/assets/A03-project.jpg",
+        "loaded": true,
+        "naturalWidth": 764,
+        "width": 350
+      },
+      {
+        "path": "publish/baoyu/assets/A04-home.jpg",
+        "loaded": true,
+        "naturalWidth": 758,
+        "width": 350
+      }
+    ],
+    "figures": 12,
+    "linksUnresolved": [],
+    "overflow": [],
+    "prose_exact": 68,
+    "refs_exact": 13,
+    "table_rows_exact": 7,
+    "page_errors": []
+  },
+  {
+    "width": 320,
+    "scrollWidth": 320,
+    "bodyWidth": 280,
+    "images": [
+      {
+        "path": "publish/baoyu/assets/A01-crossroads.jpg",
+        "loaded": true,
+        "naturalWidth": 764,
+        "width": 280
+      },
+      {
+        "path": "publish/baoyu/assets/A02-study.jpg",
+        "loaded": true,
+        "naturalWidth": 758,
+        "width": 280
+      },
+      {
+        "path": "publish/baoyu/assets/A03-project.jpg",
+        "loaded": true,
+        "naturalWidth": 764,
+        "width": 280
+      },
+      {
+        "path": "publish/baoyu/assets/A04-home.jpg",
+        "loaded": true,
+        "naturalWidth": 758,
+        "width": 280
+      }
+    ],
+    "figures": 12,
+    "linksUnresolved": [],
+    "overflow": [],
+    "prose_exact": 68,
+    "refs_exact": 13,
+    "table_rows_exact": 7,
+    "page_errors": []
+  }
+]
