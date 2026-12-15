@@ -14,3 +14,6 @@
 
 ## 最新文字候选 v1.4（R02）
 完整文章已按叙述研究重排，先读[正文](04-article.md)、[图文HTML](04-article.html)。对照基线f6bbdb8；[R02研究](../../research/dan-koe-narrative-r02.md)。待独立审查，未正式发表，视频暂停。
+
+## 最新文字候选 v1.5（R03）
+[正文](04-article.md)与[图文HTML](04-article.html)已完成语言编辑，保留证据与方案；[R03](../../research/dan-koe-narrative-r03.md)记录语言、共鸣与传播研究。历史v1.4基线a034785可比较，独立冷读与用户发布审核未完成。视频仍暂停。
