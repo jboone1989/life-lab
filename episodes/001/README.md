@@ -17,3 +17,6 @@
 
 ## 最新文字候选 v1.5（R03）
 [正文](04-article.md)与[图文HTML](04-article.html)已完成语言编辑，保留证据与方案；[R03](../../research/dan-koe-narrative-r03.md)记录语言、共鸣与传播研究。历史v1.4基线a034785可比较，独立冷读与用户发布审核未完成。视频仍暂停。
+
+## 最新文字候选 v1.6（R04）
+[正文](04-article.md)、[图文HTML](04-article.html)及[工作表](worksheet.html)增加决策信息价值及正反例；[R04研究](../../research/dan-koe-idea-r04.md)。保留v1.5历史基线75d1208；待独立与出品人审核，视频不动。
