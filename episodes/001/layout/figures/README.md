@@ -16,3 +16,7 @@
 SVG已接入读者版 HTML 和 Markdown；旧PNG保持原样、禁止直接作为新版发布。图内小字是来源与限制，HTML可展开文字。字体用系统中文字体，不捆绑字体文件。色彩、版式是编辑试验选择，未获出品人确认。实际 Chromium / 中文字体渲染检查、PNG导出、平台预览、独立视觉验收尚待完成。旧 R09 截图不代表本版。
 
 在安装 Playwright 和可用中文字体的机器上，从本目录运行 `python export_png.py`，再从 baoyu 目录运行 `python verify.py`；逐张打开输出PNG，随后运行 `python ../check_layout.py`（从 figures 目录）生成四尺寸实际检查。脚本只改8张知识PNG及其manifest字段，不改文章、艺术图、封面或图片顺序。不要未经审核发表。
+
+
+### R10 实渲染复核（2026-12-15）
+本地 Chromium 以2倍像素密度实际渲染8张 PNG，Pillow 解码，逐张检查总体画面；初检发现5张字体边界框相交或间距偏紧，调整图02/04/06/09/10后复跑。最终8/8图无文字边界越界、无超过3px的文字边界框相交。重建本地SVG逐字节计算 Git blob SHA，与 GitHub 0c0c335 的8份原稿全部相等。完整证据 [render-qa.json](render-qa.json)。8张PNG实际为1600px宽，当前只在本次交付的下载包中，尚未推送至 Baoyu assets；本地 GitHub DNS 失败，GitHub连接器的文件更新接口只接受UTF-8文本，故保留旧PNG及原manifest。发布智能体须从最新SVG执行 export_png.py 更新8图和manifest，复核实际平台。没有执行四尺寸整篇浏览器检查、独立审美审核或平台草稿，状态仍为REVIEW。
