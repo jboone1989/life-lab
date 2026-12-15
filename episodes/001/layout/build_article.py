@@ -24,6 +24,8 @@ def inline(text):
     return s
 
 def fig(n,title,body,note,warm=False):
+    if n in (1,2,4,6,8,9,10,11):
+        return f'<figure id="fig-{n:02d}" class="knowledge-figure"><img src="layout/figures/fig-{n:02d}.svg" alt="图 {n:02d} {escape(title)}"><details class="diagram-transcript"><summary>图解文字与来源</summary><div class="fig-content">{body}</div><p class="fig-note">{note}</p></details></figure>'
     return f'<figure id="fig-{n:02d}"><figcaption><span class="fig-no">图 {n:02d}</span><span>{title}</span></figcaption><div class="fig-content{" warm" if warm else ""}">{body}</div><p class="fig-note">{note}</p></figure>'
 
 def grid(items,three=False):
@@ -112,7 +114,7 @@ for b in blocks[1:]:
             if b.startswith(needle):parts.append(art(file,caption))
         for needle,figure in FIGS:
             if b.startswith(needle):
-                parts.append(re.sub(r'图 \d{2}(?=</span>)',f'图 {len(placed)+1:02d}',figure,count=1));placed.append(needle)
+                parts.append(figure);placed.append(needle)
 if section:parts.append('</section>')
 assert len(placed)==8 and refs==13,(placed,refs)
 html=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)}｜人生研究所</title><style>{CSS}</style></head><body><header class="masthead" id="top"><div class="mast-inner"><span class="wordmark">人生研究所</span><span class="issue">No.001 · 经济回报</span></div></header><main><header class="article-head feature"><div class="feature-copy"><div class="eyebrow">职业 · 财富 · 决策</div><h1>{title_html}</h1><p class="deck">从收入、机会到积累：一个可以在30天内尝试的判断方法。</p><div class="meta"><span>深度文章</span><a href="#references">研究来源</a><a href="worksheet.html">行动工作表</a></div></div><figure class="cover" id="art-A01"><img src="publish/baoyu/assets/A01-crossroads.jpg" alt="骑车人停在分岔道路前，原创概念插画" width="764" height="505"><figcaption>努力与选择 <span>原创 AI 插画</span></figcaption></figure></header><div class="reading"><article class="prose">\n'''+ '\n'.join(parts)+'''\n</article><footer class="footer"><span>人生研究所 · No.001</span><a href="#top">返回顶部 ↑</a></footer></div></main></body></html>\n'''

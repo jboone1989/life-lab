@@ -19,8 +19,9 @@ with sync_playwright() as p:
   html=(root/'04-article.html').read_text()
   def embed(m):
    path=m.group(1); payload=base64.b64encode((root/path).read_bytes()).decode()
-   return f'data-original-src="{path}" src="data:image/jpeg;base64,{payload}"'
-  html=re.sub(r'src="(publish/baoyu/assets/[^"\s]+\.jpg)"',embed,html)
+   mime='image/svg+xml' if path.endswith('.svg') else 'image/jpeg'
+   return f'data-original-src="{path}" src="data:{mime};base64,{payload}"'
+  html=re.sub(r'src="(publish/baoyu/assets/[^"\s]+\.jpg|layout/figures/fig-\d+\.svg)"',embed,html)
   page.set_content(html,wait_until='load');page.evaluate('document.fonts.ready')
   data=page.evaluate('''() => ({width:innerWidth,scrollWidth:document.documentElement.scrollWidth,bodyWidth:document.querySelector('.reading').getBoundingClientRect().width,images:[...document.images].map(x=>({path:x.getAttribute('data-original-src'),loaded:x.complete&&x.naturalWidth>0,naturalWidth:x.naturalWidth,width:Math.round(x.getBoundingClientRect().width)})),figures:document.querySelectorAll('figure').length,linksUnresolved:[...document.querySelectorAll('a[href^="#"]')].filter(x=>!document.getElementById(x.getAttribute('href').slice(1))).map(x=>x.getAttribute('href')),overflow:[...document.querySelectorAll('figure, .fig-content, .table-wrap, .flow li, .grid>div, .bar-row, .steps li')].filter(x=>x.scrollWidth>x.clientWidth+2).map(x=>x.id||x.className)})''')
   actual=page.locator('[data-prose]').all_text_contents(); assert actual==expected, (len(actual),len(expected))
@@ -29,11 +30,11 @@ with sync_playwright() as p:
   rws=page.locator('.table-wrap tr').evaluate_all("rows=>rows.map(r=>[...r.querySelectorAll('th,td')].map(c=>{const d=c.cloneNode(true);d.querySelectorAll('.mobile-label').forEach(n=>n.remove());return d.textContent.trim()}))")
   assert rows==rws
   assert data['scrollWidth']==width and not data['overflow'] and not data['linksUnresolved'] and not errors,data
-  assert len(data['images'])==4 and all(x['loaded'] for x in data['images']) and data['figures']==12,data
+  assert len(data['images'])==12 and all(x['loaded'] for x in data['images']) and data['figures']==12,data
   data.update({'prose_exact':len(actual),'refs_exact':len(refs),'table_rows_exact':len(rows),'page_errors':errors})
   if width in (1440,390):
    page.screenshot(path=str(root/'layout'/('desktop-cover.jpg' if width==1440 else 'mobile-cover.jpg')),type='jpeg',quality=78)
-   for id in ['art-A02','art-A03','art-A04','fig-09']:
+   for id in ['art-A02','art-A03','art-A04','fig-04','fig-09']:
     page.locator('#'+id).screenshot(path=str(root/'layout'/f'{width}-{id}.jpg'),type='jpeg',quality=78)
   result.append(data);page.close();print(width,'PASS',flush=True)
  b.close()

@@ -21,3 +21,6 @@
 
 ## 复现
 从仓库任意路径运行 `python episodes/001/layout/build_article.py`（只依赖 Python 标准库），再在具备 Playwright Python 和 Chromium 的环境运行 `python episodes/001/layout/check_layout.py`。CHROMIUM_PATH 可指定 Chromium 路径。脚本使用仓库已有图片，生成实际截图及浏览器检查 JSON。不改变文章母稿与 Baoyu 发布包。
+
+## R10 知识图改造（待视觉验收）
+8张新版 [独立 SVG 图解](figures/) 已进入 HTML 和图文审阅 Markdown；不再使用原文字卡截图作为阅读版知识图。保留原图编号（修复 HTML 原先重新顺排与平台图编号不一致），正文、引用、插画未改。图解原文字与来源可在 HTML 展开。原浏览器截图和 browser-qa.json 是 R09 基线，不代表 R10；重新运行 check_layout.py 后才可更新。Baoyu 的 PNG 仍为旧版，须渲染、重新核验清单后再做平台草稿。
