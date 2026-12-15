@@ -9,7 +9,7 @@
 3. [创作与验收标准](production-standard.md)：研究、论证、解决方案、认知叙事、视觉与视频生产、质量门禁。
 4. [30天生产计划](production-plan.md)：计划、商业实验、传播指标与决策条件。
 5. [当前进度和决策](STATUS.md)：唯一状态账本，先读再继续；更新后提交，不以聊天记录替代。
-6. Dan Koe 叙述研究：[R01](research/dan-koe-narrative-r01.md) 技巧；[R02](research/dan-koe-narrative-r02.md) 互动对照及完整文章应用；[R03](research/dan-koe-narrative-r03.md) 语言感染力与传播心理；[R04](research/dan-koe-idea-r04.md) 思想生成、反例与实际决策。
+6. Dan Koe 叙述研究：[R01](research/dan-koe-narrative-r01.md) 技巧；[R02](research/dan-koe-narrative-r02.md) 互动对照及完整文章应用；[R03](research/dan-koe-narrative-r03.md) 语言感染力与传播心理；[R04](research/dan-koe-idea-r04.md) 思想生成、反例与实际决策；[R05](research/dan-koe-brand-r05.md) 长期思想辨识度。
 7. [No.001完整制作包](episodes/001/README.md)：第一期所有已交付的29个文件，包括图文文章、研究资料、旁白、分镜、13张SVG、时间轴及执行Spec。
 
 ## 当前唯一优先任务
