@@ -99,3 +99,7 @@ R10实渲染补充：8张1600px宽PNG已本地实际生成、解码；经间距�
 
 ## R13 · 参考作品对照制作
 选定 Sprouts《Opportunity Cost》，核对官网逐段正文及三张原图、YouTube章节与制作人员说明；未逐镜头播放全片。用001两类反馈内容实际渲染43.2秒四场原创试验，720p30fps、H264/AAC、1296帧，完整解码通过；临时eSpeak音轨、原始SVG道具及源码可复现。[制作记录](episodes/001/project/reference-study-r13/README.md)。未达到参考作品美术/动作/音频质量，不等于正式样片通过，视频仍暂停。未更改既定方案；二进制本次附件/Library保存，源码已入仓库。
+
+
+## R14 · 中文语音升级候选
+出品人反馈R13画面基本可接受，主要问题为语言/声音。复核Kokoro/Sherpa-ONNX、Qwen3-TTS、CosyVoice3及MeloTTS，选择Kokoro CPU试音为候选。新增 neural_voice.py，render.py接入按原文/SHA校验的独立WAV与实际时长驱动，不覆盖R13。两个源码语法通过，真实旧WAV回归拼接字节与帧数一致、错误原文拒绝。pip依赖不可得、模型下载DNS失败，未合成新音频或重渲染、未实听，不放行G5。[R14记录](episodes/001/project/reference-study-r13/R14-voice.md)。

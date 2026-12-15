@@ -2,10 +2,16 @@
 Run: python render.py. The Mandarin voice is temporary, not a release voice.
 """
 from pathlib import Path
-import math, subprocess, wave, io, json, random, os
+import math, subprocess, wave, io, json, random, os, hashlib
 from PIL import Image,ImageDraw,ImageFont
 import cairosvg
-P=Path(__file__).resolve().parent
+SOURCE=Path(__file__).resolve().parent
+P=Path(os.environ.get("LIFE_LAB_RENDER_OUT",str(SOURCE))).resolve()
+voice_dir=os.environ.get("LIFE_LAB_VOICE_DIR")
+if voice_dir:
+ if P==SOURCE: raise ValueError("Set LIFE_LAB_RENDER_OUT to a new output folder")
+ P.mkdir(parents=True,exist_ok=False)
+else: P.mkdir(parents=True,exist_ok=True)
 W,H=1280,720; FPS=30
 PAPER='#f7f2e7'; INK='#253b3b'; TEAL='#286d63'; RUST='#a44c31'; GRAY='#6b7772'; TAN='#dfc5a0'; PALE='#e3e9dd'; WHITE='#fffaf1'
 FONT='/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc'; BOLD='/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
@@ -54,12 +60,25 @@ for _ in range(20000):
 bg=bg.convert('RGBA')
 # narration segments; exact audio durations set scene lengths.
 segments=[('下班后，你还有两个小时。是继续学习，还是找人验证自己的能力？','同样的两个小时，你会怎么用？'),('你可以学一门课，做一个小项目，再检查质量。这样，你知道自己能不能做好。','学习、实践、检查质量'),('也可以找潜在客户，问他们需要什么、愿不愿意付钱。注意，这还不是成交。','了解需求、询问报价；尚未成交'),('前一种得到能力反馈，后一种得到经济反馈。这两类证据，可以帮助你决定下一步。','两种反馈，帮助决定下一次投入')]
-# temp offline voice; not used to claim final narration quality
+# External voice candidate or explicit legacy reference. No silent fallback.
 raw=[]; rate=None
+voice_label='eSpeak zh temporary'
+manifest=None
+if voice_dir:
+ voice_dir=Path(voice_dir).resolve()
+ manifest=json.loads((voice_dir/'voice-manifest.json').read_text(encoding='utf-8'))
+ if manifest.get('audition') or len(manifest['scenes'])!=len(segments): raise ValueError('Need a complete four-scene voice run')
+ voice_label=f"{manifest['engine']} sid={manifest['sid']} candidate"
+ for i,(text,_) in enumerate(segments):
+  record=manifest['scenes'][i]; wav=voice_dir/f'voice-{i}.wav'
+  if record['scene']!=i or record['text']!=text or record['sha256']!=hashlib.sha256(wav.read_bytes()).hexdigest(): raise ValueError(f'Voice manifest mismatch scene {i}')
 for i,(s,_) in enumerate(segments):
- wav=P/f'voice-{i}.wav';subprocess.run(['espeak','-v','zh','-s','158','-p','43','-w',str(wav),s],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+ if voice_dir: wav=voice_dir/f'voice-{i}.wav'
+ else:
+  wav=P/f'voice-{i}.wav';subprocess.run(['espeak','-v','zh','-s','158','-p','43','-w',str(wav),s],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
  with wave.open(str(wav),'rb') as f:
-  assert f.getnchannels()==1 and f.getsampwidth()==2
+  if f.getnchannels()!=1 or f.getsampwidth()!=2 or f.getnframes()==0: raise ValueError('Expected non-empty mono PCM16 WAV')
+  if rate is not None and f.getframerate()!=rate: raise ValueError('Mixed sample rates')
   rate=f.getframerate(); samples=f.readframes(f.getnframes()); raw.append(samples)
 frames=[]; cursor=0; audio=b''
 for data in raw:
@@ -130,7 +149,7 @@ def frame(i,t,dur):
   overlay(im,a,lambda q:(txt(q,260,380,'能力反馈',35,TEAL,True),txt(q,260,422,'能不能做好？',29,INK),line(q,[(260,453),(260,478),(640,478)],TEAL,5)))
   overlay(im,b,lambda q:(txt(q,990,380,'经济反馈',35,RUST,True),txt(q,990,422,'市场是否愿意付钱？',29,INK),line(q,[(990,453),(990,478),(640,478)],RUST,5)))
   overlay(im,c,lambda q:(arrow(q,640,478,640,511,INK,4),q.rounded_rectangle((445,516,835,570),radius=4,fill=INK),txt(q,640,542,'决定下一次投入',32,WHITE,True)))
- d=ImageDraw.Draw(im);line(d,[(56,595),(1224,595)],'#c8cec1',1);txt(d,640,632,segments[i][1],31,INK,True);txt(d,640,674,'假设情境 · 不保证经济回报 · 临时合成旁白',17,GRAY)
+ d=ImageDraw.Draw(im);line(d,[(56,595),(1224,595)],'#c8cec1',1);txt(d,640,632,segments[i][1],31,INK,True);txt(d,640,674,'假设情境 · 不保证经济回报 · 合成旁白候选' if voice_dir else '假设情境 · 不保证经济回报 · 临时合成旁白',17,GRAY)
  # brief fading entrance for edits, not a static slide transition
  fade=appear(t,0,.22)
  if fade<1:im=Image.blend(bg,im,fade)
@@ -141,4 +160,4 @@ for i,n in enumerate(frames):
  for k in range(n):p.stdin.write(frame(i,k/FPS,n/FPS).tobytes())
  frame(i,n/FPS*.9,n/FPS).save(P/f'scene-{i+1}.jpg',quality=93)
 p.stdin.close();assert p.wait()==0
-(P/'timing.json').write_text(json.dumps({'fps':FPS,'width':W,'height':H,'scene_frames':frames,'duration':sum(frames)/FPS,'narration':segments,'voice':'eSpeak zh temporary'},ensure_ascii=False,indent=2))
+(P/'timing.json').write_text(json.dumps({'fps':FPS,'width':W,'height':H,'scene_frames':frames,'duration':sum(frames)/FPS,'narration':segments,'voice':voice_label},ensure_ascii=False,indent=2))
