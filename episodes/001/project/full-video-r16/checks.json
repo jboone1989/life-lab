@@ -1,0 +1,108 @@
+{
+  "baseline": "3eb1b7b41558556f6dd231302316f1a13cbf3ed1",
+  "scene_count": 13,
+  "beat_count": 41,
+  "han_characters": 3818,
+  "sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14"
+  ],
+  "expected_sources": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14"
+  ],
+  "unique_scene_ids": true,
+  "unique_beat_ids": true,
+  "all_beats_have_narration_and_visual": true,
+  "all_times_unlocked": true,
+  "han_by_scene": [
+    {
+      "id": "V01",
+      "han": 191,
+      "beats": 3
+    },
+    {
+      "id": "V02",
+      "han": 318,
+      "beats": 3
+    },
+    {
+      "id": "V03",
+      "han": 271,
+      "beats": 3
+    },
+    {
+      "id": "V04",
+      "han": 375,
+      "beats": 4
+    },
+    {
+      "id": "V05",
+      "han": 265,
+      "beats": 3
+    },
+    {
+      "id": "V06",
+      "han": 359,
+      "beats": 4
+    },
+    {
+      "id": "V07",
+      "han": 253,
+      "beats": 3
+    },
+    {
+      "id": "V08",
+      "han": 245,
+      "beats": 3
+    },
+    {
+      "id": "V09",
+      "han": 285,
+      "beats": 3
+    },
+    {
+      "id": "V10",
+      "han": 343,
+      "beats": 3
+    },
+    {
+      "id": "V11",
+      "han": 365,
+      "beats": 3
+    },
+    {
+      "id": "V12",
+      "han": 307,
+      "beats": 3
+    },
+    {
+      "id": "V13",
+      "han": 241,
+      "beats": 3
+    }
+  ],
+  "source_review": "compared against existing article and source ledger; no new external verification or independent review"
+}
