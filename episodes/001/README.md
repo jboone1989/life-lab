@@ -11,3 +11,6 @@
 
 ## 当前优先级（文字 v1.3）
 先审阅 [文章Markdown](04-article.md)、[图文HTML源码](04-article.html) 和 [行动工作表](worksheet.html)，真实案例及反证见S12/S13，发布文字见 [12-publish.md](12-publish.md)。视频暂缓，恢复时同步最新版母稿；不要求本轮制作或重渲染。独立审查尚未完成。
+
+## 最新文字候选 v1.4（R02）
+完整文章已按叙述研究重排，先读[正文](04-article.md)、[图文HTML](04-article.html)。对照基线f6bbdb8；[R02研究](../../research/dan-koe-narrative-r02.md)。待独立审查，未正式发表，视频暂停。

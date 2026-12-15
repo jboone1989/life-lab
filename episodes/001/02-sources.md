@@ -20,3 +20,5 @@
 制作方法参考（不作为经济学证据）：Dan Koe, How to fix your entire life in 1 day https://letters.thedankoe.com/p/how-to-fix-your-entire-life-in-1 ; HyperFrames https://github.com/heygen-com/hyperframes 与 https://github.com/heygen-com/hyperframes/blob/main/packages/cli/README.md 。前者只参考公开文章的从问题到行动练习的结构，不模仿文案或接受所有断言。
 
 2026-12-15 v1.3：复读 Dan Koe 原文（2025-12-23，开头及身份、目标论证和最后的行动练习章节），仅参考承诺—解释—练习的组织方式；其普遍化心理判断与成功断言不当作科学证据。复查S11芝加哥大学Booth作者研究页；NBER直接访问仍失败。新增S12/S13，未下载或复刻第三方插画、未引用访谈者原话、未构造姓名或个人经历。
+
+2026-12-15 v1.4：S12官方PDF概要（零基页3）及印刷页17（零基页27）截图、S13官网摘要专项核对；四实施点均曾在部分年份取得收入改善。S11 NBER检索确认修订日期，直接打开失败，沿用既有核查边界。
