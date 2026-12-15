@@ -1,14 +1,14 @@
 {
   "episode": "001",
-  "article_version": "v1.7",
-  "source_commit": "02b98c5f26b13e2906c391daa8af59ccdbaa7a1b",
+  "article_version": "v1.8",
+  "source_commit": "66b215b8174efe455ac1b353fcd27b74a1aac559",
   "baoyu": {
     "repository": "https://github.com/JimLiu/baoyu-skills",
     "commit": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
     "x_version": "1.58.1",
     "wechat_version": "1.118.2"
   },
-  "status": "PACKAGE_READY_OFFLINE; native conversion and platform draft review pending",
+  "status": "DRAFT_TEXT_UPDATED; R10 PNG export, reader and native platform review pending",
   "publish_authorized": false,
   "targets": [
     {
@@ -64,8 +64,8 @@
         }
       ],
       "reference_count": 13,
-      "source_git_blob": "f6a6f72b8a4662b5e9c7efd488961bc9741614d1",
-      "sha256": "1ebf5649cd1f8a91c5c42339cc9ca2bde460352b9211062baab4fa8f0047571a"
+      "source_git_blob": "f5470b83d1d3d3d2fc0007cd43da330968a6dee2",
+      "sha256": "c6f828a734beea02c889aff4f1e8e8822fe1d6b765bcac10f1c8286acd5c8ece"
     },
     {
       "platform": "wechat",
@@ -130,8 +130,8 @@
         }
       ],
       "reference_count": 13,
-      "source_git_blob": "94d99c803a6366aeece3f817b63d63b19b4a675b",
-      "sha256": "1fd6682cc1922b0704fd404b6dd8824d8dbdf96d453184deb5e9d8dcffd3f75d"
+      "source_git_blob": "80665cbbed4c553643a1f3b549095f10d590dbdb",
+      "sha256": "3467429530cc886abc4a02e41bfa1f36b4ec855476c26499a664731579d98845"
     }
   ],
   "art": {
@@ -313,5 +313,6 @@
       "sha256": "2acb144c35a01f8efe6e26b6e6bc00108c25eb4b45e7c03bdfa8bf20a924c8e6",
       "provenance": "图 11 未来三十天怎么做 01–03 天 目标 / 上限 04–07 天 调查情况 08–21 天 实际试一次 22–30 天 继续 / 调整 / 停止 / 暂缓 不必辞职、借款，不动用必要生活资源。 探索性试验规则，尚未直接验证效果，不保证增收。"
     }
-  ]
+  ],
+  "article_source_blob": "5b16bd8d906e91af273709d8e40fa8eb13374045"
 }

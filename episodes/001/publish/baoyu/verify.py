@@ -20,7 +20,7 @@ for target in m['targets']:
     assert all((p/x[1]).is_file() for x in images)
     assert len(re.findall(r'^- \[S\d\d\]',body,re.M))==target['reference_count']
     assert len(set(re.findall(r'https?://[^\s)]+',body)))==13
-    assert '30天行动记录' in body and '本文不保证增收' in body
+    assert '30天行动记录' in body and '尚无直接效果检验' in body
     assert hashlib.sha256(file.read_bytes()).hexdigest()==target['sha256'], 'Article modified'
     print(f"PASS {target['platform']}: {len(images)} body images + 1 cover; 13 source URLs; metadata and file integrity")
 print(f"PASS {len(m['assets'])} assets; offline only, not actual Baoyu render or platform draft")

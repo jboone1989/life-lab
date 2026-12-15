@@ -16,7 +16,7 @@
 
 ## 当前唯一优先任务
 
-No.001 文字 v1.7：发布智能体直接使用 [Baoyu 完整发布包](episodes/001/publish/baoyu/README.md)，全部 Markdown、封面、配图、校验器已入库。原生转换与平台草稿待验收。先审阅 [正文](episodes/001/04-article.md)、[完整图文审阅版（GitHub直接阅读）](episodes/001/04-article-preview.md)、[新版图文HTML](episodes/001/04-article.html)、[电脑及手机实际截图](episodes/001/layout/README.md)、[审查记录](episodes/001/11-review.md) 与 [发布稿](episodes/001/12-publish.md)。按用户指令暂缓视频，恢复制作时同步最新母稿。不要重新立项、开发新视频系统、提前制作付费产品或重复已经完成的研究。
+No.001 文字 v1.8：发布智能体直接使用 [Baoyu 完整发布包](episodes/001/publish/baoyu/README.md)，全部 Markdown、封面、配图、校验器已入库。原生转换与平台草稿待验收。先审阅 [正文](episodes/001/04-article.md)、[完整图文审阅版（GitHub直接阅读）](episodes/001/04-article-preview.md)、[新版图文HTML](episodes/001/04-article.html)、[电脑及手机实际截图](episodes/001/layout/README.md)、[审查记录](episodes/001/11-review.md) 与 [发布稿](episodes/001/12-publish.md)。按用户指令暂缓视频，恢复制作时同步最新母稿。不要重新立项、开发新视频系统、提前制作付费产品或重复已经完成的研究。
 
 仓库提交代表资产已保存，不代表内容质量通过、视频完成、已发布或商业成功。
 
@@ -24,3 +24,6 @@ No.001 文字 v1.7：发布智能体直接使用 [Baoyu 完整发布包](episode
 
 
 10. [No.001 原文视频适配 R17](episodes/001/project/full-video-r17/README.md)：以已完成文章为唯一内容母稿，后续视频预制作从原文逐段适配进入，不再采用R16改写候选。文字发行和R15试音不受影响；正式全片仍待验收。
+
+
+11. [R18 全文阅读整改](episodes/001/R18-edit-review.md)：最新文章为v1.8，R17旧旁白暂停使用，文案审阅通过再适配。
