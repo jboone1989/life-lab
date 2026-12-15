@@ -1,0 +1,15 @@
+# 参考资料（原文）
+
+- [S01] [Card 等（2018），企业工资差异研究综述](https://doi.org/10.1086/694153)
+- [S02] [Manning（2020年在线发表），劳动力市场买方力量综述](https://doi.org/10.1177/0019793920922499)
+- [S03] [Teece（1986），创新收益与互补资产](https://doi.org/10.1016/0048-7333(86)90027-2)
+- [S04] [OECD（2018），社会流动报告](https://doi.org/10.1787/9789264301085-en)
+- [S05] [Chetty 等（2022），社会资本与向上流动](https://doi.org/10.1038/s41586-022-04996-4)
+- [S07] [Arkes 与 Blumer（1985），沉没成本效应](https://doi.org/10.1016/0749-5978(85)90049-4)
+- [S08] [Brynjolfsson 等（2025），Generative AI at Work](https://doi.org/10.1093/qje/qjae044)
+- [S09] [Camuffo 等（2024），创业决策随机试验](https://doi.org/10.1002/smj.3580)
+- [S10] [OECD，家庭净财富指标定义](https://www.oecd.org/en/data/indicators/household-net-worth.html)
+- [S11] [Humlum 与 Vestergaard（2025；2026年3月修订），NBER工作论文](https://doi.org/10.3386/w33777)
+- [S12] [Yusim 等（2025），WorkAdvance十年追踪报告（概要及第16–17页）](https://www.mdrc.org/work/publications/effects-sector-focused-training-after-10-years)
+- [S13] [Kanengiser 与 Schaberg（2022），WorkAdvance七年随机评估](https://www.mdrc.org/work/publications/employment-and-earnings-effects-workadvance-demonstration-after-seven-years)
+- [S14] [Howard（1966），信息价值理论](https://doi.org/10.1109/TSSC.1966.300074)

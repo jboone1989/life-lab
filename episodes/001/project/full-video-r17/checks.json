@@ -1,0 +1,97 @@
+{
+  "source_commit": "2033a7fe809da682d540ceef361309230bf19aba",
+  "article_blob": "738776874173dfdbfca5d51206f08ac3295b6cc4",
+  "original_blocks": 81,
+  "spoken_blocks": 69,
+  "display_only_blocks": 12,
+  "source_order_exact": true,
+  "all_prose_blocks_spoken": true,
+  "table_rows": 6,
+  "table_cells": 18,
+  "table_cells_preserved": true,
+  "sources_in_body": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14"
+  ],
+  "all_13_body_sources_preserved": true,
+  "all_visual_tasks_present": true,
+  "source_han_spoken_blocks": 4959,
+  "canonical_han": 5072,
+  "tts_han": 5214,
+  "media_wording_changes": [
+    "P005",
+    "P037",
+    "P042",
+    "P070",
+    "P077"
+  ],
+  "all_times_unlocked": true,
+  "no_summary_rewrite": true,
+  "change_records": 61,
+  "limitations": "Structural comparison, not independent factual review or audio listening. Source unchanged.",
+  "assets": [
+    {
+      "path": "publish/baoyu/assets/A01-crossroads.jpg",
+      "exists": true
+    },
+    {
+      "path": "project/visual-assets-r12/A02-study.svg",
+      "exists": true
+    },
+    {
+      "path": "layout/figures/fig-01.svg",
+      "exists": true
+    },
+    {
+      "path": "layout/figures/fig-02.svg",
+      "exists": true
+    },
+    {
+      "path": "layout/figures/fig-04.svg",
+      "exists": true
+    },
+    {
+      "path": "publish/baoyu/assets/A03-project.jpg",
+      "exists": true
+    },
+    {
+      "path": "layout/figures/fig-06.svg",
+      "exists": true
+    },
+    {
+      "path": "publish/baoyu/assets/A04-home.jpg",
+      "exists": true
+    },
+    {
+      "path": "layout/figures/fig-08.svg",
+      "exists": true
+    },
+    {
+      "path": "layout/figures/fig-09.svg",
+      "exists": true
+    },
+    {
+      "path": "layout/figures/fig-10.svg",
+      "exists": true
+    },
+    {
+      "path": "layout/figures/fig-11.svg",
+      "exists": true
+    },
+    {
+      "path": "worksheet.html",
+      "exists": true
+    }
+  ]
+}
