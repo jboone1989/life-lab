@@ -26,3 +26,7 @@
 
 ## 当前图文审阅入口（R09）
 [GitHub完整图文审阅](04-article-preview.md) · [新版HTML](04-article.html) · [真实电脑/手机截图、插画位置和QA](layout/README.md)。实际艺术图已进入封面及正文，母稿v1.7未改；目前仍是裁切艺术候选，待美术审核。发布智能体使用 [Baoyu包](publish/baoyu/README.md)，不把HTML当作平台稿。
+
+
+## R12 共用视觉资产试验
+[可编辑A02插画、独立图层导出与实际动效复现](project/visual-assets-r12/README.md)。保留原发行包及正式视频暂停状态。

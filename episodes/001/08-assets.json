@@ -109,5 +109,28 @@
     "voice": "普通话有商用授权音色，待制作",
     "music": "克制的原创/商用授权音乐，待选"
   },
-  "thumbnail": "09-thumbnail.md，最终素材待制作"
+  "thumbnail": "09-thumbnail.md，最终素材待制作",
+  "r12_visual_candidate": {
+    "id": "A02",
+    "source": "project/visual-assets-r12/A02-study.svg",
+    "purpose": "开篇周末学习与了解岗位需求的虚构情境",
+    "group_ids": [
+      "window",
+      "wall-clock",
+      "wall-art",
+      "plant",
+      "chair",
+      "character",
+      "lamp",
+      "books",
+      "notebook",
+      "laptop",
+      "mug"
+    ],
+    "layer_export": "project/visual-assets-r12/export_layers.py",
+    "motion_test": "project/visual-assets-r12/render_sample.py",
+    "rights": "项目原创程序化矢量候选；未采用外部图片，字体许可正式制作时登记",
+    "status": "本地已实渲染12秒无声测试、11组独立图层；待出品人美术审核，未替换发布图，正式视频暂停",
+    "source_sha": "52f46b4cb171d01d7d34b58d2f60824dfa2ca36e"
+  }
 }
