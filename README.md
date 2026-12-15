@@ -19,3 +19,5 @@
 No.001 文字 v1.7：发布智能体直接使用 [Baoyu 完整发布包](episodes/001/publish/baoyu/README.md)，全部 Markdown、封面、配图、校验器已入库。原生转换与平台草稿待验收。先审阅 [正文](episodes/001/04-article.md)、[完整图文审阅版（GitHub直接阅读）](episodes/001/04-article-preview.md)、[新版图文HTML](episodes/001/04-article.html)、[电脑及手机实际截图](episodes/001/layout/README.md)、[审查记录](episodes/001/11-review.md) 与 [发布稿](episodes/001/12-publish.md)。按用户指令暂缓视频，恢复制作时同步最新母稿。不要重新立项、开发新视频系统、提前制作付费产品或重复已经完成的研究。
 
 仓库提交代表资产已保存，不代表内容质量通过、视频完成、已发布或商业成功。
+
+9. [视频表现形式与图文共用资产 R11](research/video-visual-assets-r11.md)：同类频道样本、已有素材复用映射和预制作候选；不改变文字优先与视频暂停状态。
