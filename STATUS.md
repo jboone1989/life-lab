@@ -103,3 +103,7 @@ R10实渲染补充：8张1600px宽PNG已本地实际生成、解码；经间距�
 
 ## R14 · 中文语音升级候选
 出品人反馈R13画面基本可接受，主要问题为语言/声音。复核Kokoro/Sherpa-ONNX、Qwen3-TTS、CosyVoice3及MeloTTS，选择Kokoro CPU试音为候选。新增 neural_voice.py，render.py接入按原文/SHA校验的独立WAV与实际时长驱动，不覆盖R13。两个源码语法通过，真实旧WAV回归拼接字节与帧数一致、错误原文拒绝。pip依赖不可得、模型下载DNS失败，未合成新音频或重渲染、未实听，不放行G5。[R14记录](episodes/001/project/reference-study-r13/R14-voice.md)。
+
+
+## R15 · 语音制作任务交接
+出品人要求执行智能体负责制作，主编负责样品审查。已固化[执行Spec](episodes/001/project/reference-study-r13/R15-executor-spec.md)，保留R14代码与R13视觉基线，明确四模型同文试音、商用许可、硬件降级、WAV合同、实际视频及可下载交付、独立试听门槛。LivingRuntime list_agents/list_projects均内部失败，未成功启动任何执行智能体；状态READY_FOR_EXECUTOR，尚无新音频或视频，不宣称派发/制作完成。
