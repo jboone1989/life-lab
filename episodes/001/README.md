@@ -42,3 +42,7 @@
 
 ## R18 全文阅读整改
 [最新图文版v1.8](04-article.html) 与 [母稿](04-article.md)，[编辑记录](R18-edit-review.md)。R17依据旧稿，不再作现行全片旁白；等正文阅读通过再做原文适配。R15试音保持原文。
+
+
+## R19 开头候选
+[开头与第一节衔接试写](R19-opening-candidate.md)，[五篇原文开篇对照](../../research/dan-koe-opening-r19.md)。不替换v1.8正文，待实际阅读反馈。
