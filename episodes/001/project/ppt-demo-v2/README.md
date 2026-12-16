@@ -56,4 +56,4 @@
 - 8页目标映射见 [shared-assets-page-map.json](shared-assets-page-map.json)，其中每页都有content_unit_ids、asset_ids与asset_refs。
 - 文章与视频的图表数据不再各自手工维护；目标视频页从同一份SVG母源渲染。
 
-**重要边界：本轮没有执行render.py，没有生成新MP4。** 原Demo v2 MP4仍是旧版本，继续使用原始PNG和程序手绘图表；新的renderer和page map只是已提交的可复现源更新。全片/样片重渲染仍受视频暂停门禁约束，需另行授权。正式配音、独立内容审查、视觉审查和发布均未通过。
+**重要边界：本轮没有执行render.py，没有生成新MP4。** 原Demo v2 MP4仍是旧版本，继续使用原始PNG和程序手绘图表；新的renderer和page map只是已提交的可复现源更新。脚本有双重防误触门禁：page map中的 `render_gate.execute_render` 必须显式设为true，且运行环境必须设置 `LIFELAB_ALLOW_VIDEO_RENDER=1`。全片/样片重渲染仍需出品人另行授权。正式配音、独立内容审查、视觉审查和发布均未通过。
