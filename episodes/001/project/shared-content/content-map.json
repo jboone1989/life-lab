@@ -275,12 +275,26 @@
     "shared_asset_source": "episodes/001/visual-assets/manifest.json"
   },
   "reconciliation": {
-    "current_shared_asset_ids": [],
-    "current_article_art_count": 4,
-    "current_article_editable_diagram_count": 8,
-    "current_demo_used_photo_count": 3,
-    "same_master_asset_overlap_count": 0,
-    "next_action": "在后续文章图文更新或视频任务获授权恢复时，先审查Demo照片候选，再确定真正跨媒介共享的母资产ID；图表应优先复用文章SVG源并从同一源制作视频动画。"
+    "current_article_scene_image_count": 5,
+    "current_article_editable_diagram_count": 9,
+    "current_article_shared_photo_master_ids": [
+      "IMG-001-01-HERO-REVIEW",
+      "IMG-001-02-COUPLE-BUDGET"
+    ],
+    "current_video_mp4_uses_canonical_master_ids": [],
+    "current_video_mp4_uses_canonical_diagrams": false,
+    "planned_shared_asset_ids": [
+      "IMG-001-01-HERO-REVIEW",
+      "IMG-001-02-COUPLE-BUDGET",
+      "CHART-FIG-06",
+      "CHART-FIG-08",
+      "CHART-FIG-09",
+      "CHART-FIG-11",
+      "CHART-FIG-12"
+    ],
+    "old_demo_v2_used_photo_count": 3,
+    "same_master_asset_overlap_in_current_rendered_outputs": 0,
+    "next_action": "Video source renderer and page map now reference the canonical photo masters and article SVG sources. Do not render while video is paused; after explicit authorization, render the 8-page sample, verify every asset ID/path/hash, inspect all pages and compare the MP4 to the current page map."
   },
   "video_rebuild_status": "PENDING_VIDEO_AUTHORIZATION_AND_RENDER"
 }
