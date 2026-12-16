@@ -12,16 +12,20 @@
   "storyboard_path": "episodes/001/project/full-video-r18/06-storyboard.md",
   "estimate": {
     "page_count": 26,
-    "estimated_seconds": 1068,
-    "estimated_time": "17:48",
-    "basis": "旁白汉字数约240字/分钟，另加每页约3秒视觉停留；正式配音后重锁。",
+    "estimated_seconds": 1170,
+    "estimated_time": "19:30",
+    "range_minutes": [
+      20,
+      22
+    ],
+    "basis": "旁白约240个汉字/分钟，另加每页约3秒视觉停留；正式配音后重锁。",
     "confidence": "LOW_TO_MEDIUM"
   },
   "pages": [
     {
       "page_id": "P01",
       "content_unit_id": "U00",
-      "title": "开篇问题",
+      "title": "十年收入，最后留下了什么？",
       "narration_chinese_chars": 121,
       "estimated_seconds": 33,
       "time_range": [
@@ -34,12 +38,14 @@
       "visual_type": "cinematic_scene",
       "visual_task": "夜间家庭账目情境；96万元是十年累计收入，不是财富余额。",
       "motion": "账单、月收入和十年累计数依次出现；人物和家庭照片留在画面中。",
-      "evidence_ids": []
+      "evidence_ids": [
+        "S"
+      ]
     },
     {
       "page_id": "P02",
       "content_unit_id": "U00",
-      "title": "财富与选择",
+      "title": "财富影响的，不只是账户余额",
       "narration_chinese_chars": 119,
       "estimated_seconds": 33,
       "time_range": [
@@ -57,7 +63,7 @@
     {
       "page_id": "P03",
       "content_unit_id": "U01",
-      "title": "同样收入，不同结余",
+      "title": "同样收入，为什么留下的钱不同？",
       "narration_chinese_chars": 132,
       "estimated_seconds": 36,
       "time_range": [
@@ -75,7 +81,7 @@
     {
       "page_id": "P04",
       "content_unit_id": "U01",
-      "title": "现金结余与净财富",
+      "title": "现金结余，不等于净财富",
       "narration_chinese_chars": 122,
       "estimated_seconds": 34,
       "time_range": [
@@ -95,7 +101,7 @@
     {
       "page_id": "P05",
       "content_unit_id": "U01",
-      "title": "净财富变化公式",
+      "title": "十年财富变化，不能只看储蓄",
       "narration_chinese_chars": 177,
       "estimated_seconds": 47,
       "time_range": [
@@ -117,7 +123,7 @@
     {
       "page_id": "P06",
       "content_unit_id": "U02",
-      "title": "不同的家庭起点",
+      "title": "有些差距，在工作开始前已经形成",
       "narration_chinese_chars": 147,
       "estimated_seconds": 40,
       "time_range": [
@@ -135,7 +141,7 @@
     {
       "page_id": "P07",
       "content_unit_id": "U02",
-      "title": "环境影响长期机会",
+      "title": "机会也会受到环境影响",
       "narration_chinese_chars": 157,
       "estimated_seconds": 42,
       "time_range": [
@@ -153,7 +159,7 @@
     {
       "page_id": "P08",
       "content_unit_id": "U02",
-      "title": "社会关系与家庭转移",
+      "title": "家庭资源与社会关系也会影响起点",
       "narration_chinese_chars": 155,
       "estimated_seconds": 42,
       "time_range": [
@@ -173,7 +179,7 @@
     {
       "page_id": "P09",
       "content_unit_id": "U03",
-      "title": "新的工资报价",
+      "title": "一份新报价，改变了什么？",
       "narration_chinese_chars": 154,
       "estimated_seconds": 42,
       "time_range": [
@@ -193,7 +199,7 @@
     {
       "page_id": "P10",
       "content_unit_id": "U03",
-      "title": "企业工资效应",
+      "title": "工资不只由个人技能决定",
       "narration_chinese_chars": 154,
       "estimated_seconds": 42,
       "time_range": [
@@ -214,7 +220,7 @@
     {
       "page_id": "P11",
       "content_unit_id": "U03",
-      "title": "WorkAdvance培训证据",
+      "title": "学习有用，但效果取决于具体条件",
       "narration_chinese_chars": 166,
       "estimated_seconds": 45,
       "time_range": [
@@ -233,7 +239,7 @@
     {
       "page_id": "P12",
       "content_unit_id": "U03",
-      "title": "作品与交易",
+      "title": "完成作品，不等于完成交易",
       "narration_chinese_chars": 146,
       "estimated_seconds": 40,
       "time_range": [
@@ -251,7 +257,7 @@
     {
       "page_id": "P13",
       "content_unit_id": "U03",
-      "title": "两类反馈",
+      "title": "能力反馈与经济反馈，是两种不同信息",
       "narration_chinese_chars": 170,
       "estimated_seconds": 46,
       "time_range": [
@@ -271,12 +277,12 @@
     {
       "page_id": "P14",
       "content_unit_id": "U04",
-      "title": "赠与与意外支出",
-      "narration_chinese_chars": 140,
-      "estimated_seconds": 38,
+      "title": "财富变化，也会受到转移和冲击影响",
+      "narration_chinese_chars": 178,
+      "estimated_seconds": 48,
       "time_range": [
         522,
-        560
+        570
       ],
       "asset_ids": [
         "CHART-FIG-09"
@@ -292,12 +298,12 @@
     {
       "page_id": "P15",
       "content_unit_id": "U04",
-      "title": "财富集中与流动性",
+      "title": "账面财富与可动用资源，并不相同",
       "narration_chinese_chars": 140,
       "estimated_seconds": 38,
       "time_range": [
-        560,
-        598
+        570,
+        608
       ],
       "asset_ids": [
         "CHART-FIG-09"
@@ -312,12 +318,12 @@
     {
       "page_id": "P16",
       "content_unit_id": "U04",
-      "title": "财富与下一次选择",
+      "title": "财富既是过去的结果，也影响下一次选择",
       "narration_chinese_chars": 143,
       "estimated_seconds": 39,
       "time_range": [
-        598,
-        637
+        608,
+        647
       ],
       "asset_ids": [
         "CHART-FIG-09",
@@ -335,12 +341,12 @@
     {
       "page_id": "P17",
       "content_unit_id": "U05",
-      "title": "AI降低尝试成本",
-      "narration_chinese_chars": 131,
-      "estimated_seconds": 36,
+      "title": "AI降低了部分尝试成本",
+      "narration_chinese_chars": 216,
+      "estimated_seconds": 57,
       "time_range": [
-        637,
-        673
+        647,
+        704
       ],
       "asset_ids": [
         "ART-A02-STUDY"
@@ -353,12 +359,12 @@
     {
       "page_id": "P18",
       "content_unit_id": "U05",
-      "title": "生产率研究",
+      "title": "工作产出提高，不等于工资提高",
       "narration_chinese_chars": 129,
       "estimated_seconds": 35,
       "time_range": [
-        673,
-        708
+        704,
+        739
       ],
       "asset_ids": [
         "CHART-FIG-06"
@@ -373,12 +379,12 @@
     {
       "page_id": "P19",
       "content_unit_id": "U05",
-      "title": "效率收益如何分配",
+      "title": "效率收益最后去了哪里？",
       "narration_chinese_chars": 147,
       "estimated_seconds": 40,
       "time_range": [
-        708,
-        748
+        739,
+        779
       ],
       "asset_ids": [
         "ART-A04-HOME"
@@ -393,12 +399,12 @@
     {
       "page_id": "P20",
       "content_unit_id": "U06",
-      "title": "三层结构总览",
+      "title": "把问题放进三层结构",
       "narration_chinese_chars": 152,
       "estimated_seconds": 41,
       "time_range": [
-        748,
-        789
+        779,
+        820
       ],
       "asset_ids": [
         "CHART-FIG-09"
@@ -416,12 +422,12 @@
     {
       "page_id": "P21",
       "content_unit_id": "U06",
-      "title": "诊断最弱环节",
-      "narration_chinese_chars": 146,
-      "estimated_seconds": 40,
+      "title": "先找出最缺证据的环节",
+      "narration_chinese_chars": 240,
+      "estimated_seconds": 63,
       "time_range": [
-        789,
-        829
+        820,
+        883
       ],
       "asset_ids": [
         "CHART-FIG-09"
@@ -434,12 +440,12 @@
     {
       "page_id": "P22",
       "content_unit_id": "U07",
-      "title": "沉没成本",
-      "narration_chinese_chars": 161,
-      "estimated_seconds": 43,
+      "title": "为什么明知不确定，还会继续投入？",
+      "narration_chinese_chars": 238,
+      "estimated_seconds": 63,
       "time_range": [
-        829,
-        872
+        883,
+        946
       ],
       "asset_ids": [
         "ART-A03-PROJECT"
@@ -454,12 +460,12 @@
     {
       "page_id": "P23",
       "content_unit_id": "U07",
-      "title": "信息价值",
-      "narration_chinese_chars": 170,
-      "estimated_seconds": 46,
+      "title": "调查的价值，在于能否改变决定",
+      "narration_chinese_chars": 217,
+      "estimated_seconds": 57,
       "time_range": [
-        872,
-        918
+        946,
+        1003
       ],
       "asset_ids": [
         "CHART-FIG-10"
@@ -474,12 +480,12 @@
     {
       "page_id": "P24",
       "content_unit_id": "U07",
-      "title": "三十天小试验",
-      "narration_chinese_chars": 225,
-      "estimated_seconds": 59,
+      "title": "把判断变成三十天的小试验",
+      "narration_chinese_chars": 290,
+      "estimated_seconds": 76,
       "time_range": [
-        918,
-        977
+        1003,
+        1079
       ],
       "asset_ids": [
         "CHART-FIG-11"
@@ -495,12 +501,12 @@
     {
       "page_id": "P25",
       "content_unit_id": "U07",
-      "title": "小订单的真实含义",
+      "title": "一笔小订单，能说明什么？",
       "narration_chinese_chars": 176,
       "estimated_seconds": 47,
       "time_range": [
-        977,
-        1024
+        1079,
+        1126
       ],
       "asset_ids": [
         "ART-A03-PROJECT",
@@ -514,12 +520,12 @@
     {
       "page_id": "P26",
       "content_unit_id": "U08",
-      "title": "结语与回收",
+      "title": "十年之后，你希望留下什么？",
       "narration_chinese_chars": 163,
       "estimated_seconds": 44,
       "time_range": [
-        1024,
-        1068
+        1126,
+        1170
       ],
       "asset_ids": [
         "IMG-001-01-HERO-REVIEW",
@@ -539,6 +545,6 @@
   },
   "render_gate": {
     "execute_render": false,
-    "reason": "本轮只完成完整旁白、分镜和跨媒介资产映射；视频全片仍暂停，待出品人单独授权渲染。"
+    "reason": "本轮完成完整旁白、分镜和跨媒介资产映射；视频全片仍暂停，待出品人单独授权渲染。"
   }
 }
