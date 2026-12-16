@@ -175,3 +175,17 @@ R10实渲染补充：8张1600px宽PNG已本地实际生成、解码；经间距�
 
 文章先完成浏览器实测与视觉审查；视频只有在出品人另行授权后，才从新renderer生成8页样片，逐页核对资产ID、母文件哈希、图表内容、旁白与画面，并重新验收实际MP4。不得把源代码更新、静态SVG存在或文件路径检查描述为视频完成。
 
+
+
+## R24 · 更正No.001视觉资产基准（2026-12-16）
+
+上一轮R23只盘点并迁移了旧98.66秒Demo工程中的部分图片，遗漏了当前会话此前生成的多张视觉方案。经重新读取会话文件并按SHA-256去重，找到12张唯一生成图：9张完整八页故事板/视觉拼图候选、3张独立电影感场景照片。用户当前截图对应的79秒八页原始视觉总览为 `a_detailed_cinematic_infographic_style_scene_a_m.png`，SHA-256 `ee7a053d32f8ac0ac44bf50b2ffea6729ec0ea4fc23665d4cc23d20e190c2ce7`。
+
+新增：
+- [完整生成图盘点](episodes/001/project/shared-content/image-generation-inventory.md)
+- [79秒八页逐页映射](episodes/001/project/shared-content/storyboard-79s-page-map.json)
+- [12张唯一生成图打包](../conversation-attachment:life-lab-visual-generation-inventory-2026-12-16.zip)（原始会话文件另见当前对话附件）
+
+旧 `life_lab_ppt_source_v2_4.zip` 的 `storyboard.json` 总时长98.66秒，包含31个图像文件：7张源图、8张页面渲染、16张两阶段帧。它不是用户截图中的79秒方案。旧视频映射已标记为SUPERSEDED，渲染门禁关闭。R23提交的文章共享图片仍是文章当前资产，但其视频页映射不得用于79秒版。
+
+**真实状态：** 已找回全部可见生成图并完成盘点；尚未确认79秒版P01–P08各自的独立高清无字母图。9张拼图属于备选整套方案，不能全部混用；79秒总览图只能作为视觉/叙事参考，不能裁切冒充八张独立母图。接下来须逐页确定/恢复独立视觉母资产，再同步文章与视频。视频仍暂停，未渲染。
