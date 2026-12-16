@@ -20,16 +20,14 @@
         ],
         "video": [
           "IMG-001-01-HERO-REVIEW",
-          "ART-A02-STUDY",
-          "ART-A04-HOME"
+          "ART-A02-STUDY"
         ],
         "other": []
       },
       "media_pages": {
         "video": [
           "P01",
-          "P02",
-          "P26"
+          "P02"
         ],
         "other": []
       },
@@ -43,8 +41,7 @@
       },
       "full_video_r18_pages": [
         "P01",
-        "P02",
-        "P26"
+        "P02"
       ]
     },
     {
