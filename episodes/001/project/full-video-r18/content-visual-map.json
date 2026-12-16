@@ -12,13 +12,13 @@
   "storyboard_path": "episodes/001/project/full-video-r18/06-storyboard.md",
   "estimate": {
     "page_count": 26,
-    "estimated_seconds": 1170,
-    "estimated_time": "19:30",
+    "estimated_seconds": 1203,
+    "estimated_time": "20:03",
     "range_minutes": [
-      18,
-      21
+      19,
+      22
     ],
-    "basis": "4349个实际朗读汉字，按约240个汉字/分钟并为26页各留约3秒视觉停留估算；正式配音后重锁。",
+    "basis": "4482个实际朗读汉字，按约240个汉字/分钟并为26页各留约3秒视觉停留估算；正式配音后重锁。",
     "confidence": "LOW_TO_MEDIUM"
   },
   "pages": [
@@ -326,8 +326,7 @@
         647
       ],
       "asset_ids": [
-        "CHART-FIG-09",
-        "ART-A04-HOME"
+        "CHART-FIG-09"
       ],
       "visual_type": "diagram_plus_scene",
       "visual_task": "复用FIG-09与A04-home；展示财富是过去结果，也可能影响未来选择。",
@@ -348,9 +347,7 @@
         647,
         704
       ],
-      "asset_ids": [
-        "ART-A02-STUDY"
-      ],
+      "asset_ids": [],
       "visual_type": "illustration_plus_process",
       "visual_task": "用A02学习场景衔接AI辅助原型、代码检查和测试；需求验证仍是独立关口。",
       "motion": "原型、测试、用户需求三步逐步出现。",
@@ -471,7 +468,7 @@
         "CHART-FIG-10"
       ],
       "visual_type": "editable_diagram",
-      "visual_task": "复用FIG-10；两小时调查与四十小时学习的假设对照。",
+      "visual_task": "复用FIG-10；两小时调查与四十小时学习的假设对照，并展示十个可比岗位中八个已满足主要要求的示例；明确这些数字不是科学阈值。",
       "motion": "不同答案连接不同决策；如果行动不变，停止重复调查。",
       "evidence_ids": [
         "S14"
@@ -491,7 +488,7 @@
         "CHART-FIG-11"
       ],
       "visual_type": "editable_diagram_plus_research_card",
-      "visual_task": "复用FIG-11；四阶段计划；4项随机试验、759家企业、终止概率估计差+9.8个百分点。",
+      "visual_task": "复用FIG-11；从未来100小时的分配问题转入今日20分钟诊断，再展开四阶段30天计划；补充4项随机试验、759家企业、终止概率估计差+9.8个百分点。",
       "motion": "先展示试验步骤，再显示研究边界；不暗示利润提高或个人保证收益。",
       "evidence_ids": [
         "S09",
@@ -509,11 +506,10 @@
         1126
       ],
       "asset_ids": [
-        "ART-A03-PROJECT",
         "CHART-FIG-11"
       ],
       "visual_type": "numeric_case",
-      "visual_task": "10家联系、3家讨论、1笔300元试单；50元直接成本、10小时总投入、25元/小时未计税售后。",
+      "visual_task": "10家联系、3家讨论、1笔300元试单；事前投入上限12小时/300元；直接成本50元、总投入10小时（其中交付4小时）、剩余250元、折合25元/小时，未计税费和售后。",
       "motion": "数字按交易流程出现；明确不是净利润，区分未回复与明确拒绝。",
       "evidence_ids": []
     },
@@ -528,8 +524,7 @@
         1170
       ],
       "asset_ids": [
-        "IMG-001-01-HERO-REVIEW",
-        "ART-A04-HOME"
+        "IMG-001-01-HERO-REVIEW"
       ],
       "visual_type": "cinematic_callback",
       "visual_task": "回到开篇人物与家庭照片，再切换A04-home；财富是改善生活选择的条件，不是唯一目标。",
