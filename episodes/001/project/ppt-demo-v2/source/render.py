@@ -13,6 +13,8 @@ ASSET_BY_ID={asset['asset_id']:asset for asset in MANIFEST['assets']}
 
 def git_blob_sha(path):
     data=path.read_bytes()
+    if path.suffix.lower() in {'.md','.json','.svg','.py','.txt'}:
+        data=data.replace(b'\r\n',b'\n')
     return hashlib.sha1(f"blob {len(data)}\0".encode('utf-8')+data).hexdigest()
 
 article_path=REPO/PAGE_MAP['source_article']['path']
@@ -30,8 +32,15 @@ for page in PAGE_MAP['pages']:
             raise RuntimeError(f"Unknown asset ID: {asset_id}")
         if ASSET_BY_ID[asset_id]['master_path']!=asset_ref:
             raise RuntimeError(f"Asset path mismatch for {asset_id}: {asset_ref}")
-        if not (REPO/asset_ref).is_file():
-            raise FileNotFoundError(REPO/asset_ref)
+        master_path=REPO/asset_ref
+        if not master_path.is_file():
+            raise FileNotFoundError(master_path)
+        expected_git_sha=ASSET_BY_ID[asset_id].get('git_blob_sha')
+        if expected_git_sha and git_blob_sha(master_path)!=expected_git_sha:
+            raise RuntimeError(f"Git blob SHA mismatch for {asset_id}: {asset_ref}")
+        expected_sha256=ASSET_BY_ID[asset_id].get('sha256')
+        if expected_sha256 and hashlib.sha256(master_path.read_bytes()).hexdigest()!=expected_sha256:
+            raise RuntimeError(f"SHA-256 mismatch for {asset_id}: {asset_ref}")
 
 def asset_path(page_id,index=0):
     page=PAGE_BY_ID[page_id]
