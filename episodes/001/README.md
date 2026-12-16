@@ -46,3 +46,7 @@
 
 ## R19 开头候选
 [开头与第一节衔接试写](R19-opening-candidate.md)，[五篇原文开篇对照](../../research/dan-koe-opening-r19.md)。不替换v1.8正文，待实际阅读反馈。
+
+
+## v1.9 最新全文
+[图文阅读版](04-article.html)、[母稿](04-article.md)、[GitHub图文版](04-article-preview.md)、[编辑核对](R20-article-review.md)。旧发布输入、R17视频及工作表尚待同步，不得使用旧稿发布。视频暂停。
