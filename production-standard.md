@@ -85,7 +85,7 @@ G3同时检查：正文是否围绕一个读者真正关心的问题；开头能
 初步评估维度（内部提案，不是统计验证的量表）：需求价值20、认知增量20、证据质量15、解释深度15、行动价值15、叙事吸引力15。原先80分制作门槛仅作为讨论性目标，不能仅凭自评打分跨门禁。独立审阅输出问题ID、场景/段落、事实依据、严重度、改法及复检。重大事实错误、虚构证据、未兑现标题、无法操作的核心方案、重要授权缺失或技术不可播放均为阻塞；普通审美建议单列。不具备独立审查条件应标明未验收。
 
 ## 每期资产合同
-`episodes/NNN/` 包含 README、01-research.md、02-sources.md、03-argument.md、04-article.md及HTML、05-narration.md、06-storyboard.html、07-visual-design.md、08-assets.json、09-thumbnail.md、10-production-spec.md、11-review.md、12-publish.md、timeline.json、assets/、worksheet.html（适用时）。制作结果在 project/、output/，附 SRT、thumbnail、description、chapters、qa、asset-license、ffprobe记录、渲染日志和实际文件校验和。大体积媒体不直接塞Git历史；记录合法可访问的持久存储位置与哈希。R23新增 content-map.json（内容单元与媒介映射）及 visual-assets/manifest.json（共享母资产、来源、许可、哈希和派生文件），不替代上述既有阶段文件。
+`episodes/NNN/` 包含 README、01-research.md、02-sources.md、03-argument.md、04-article.md及HTML、content-map.json、visual-assets/manifest.json、05-narration.md、06-storyboard.html、07-visual-design.md、08-assets.json、09-thumbnail.md、10-production-spec.md、11-review.md、12-publish.md、timeline.json、assets/、worksheet.html（适用时）。制作结果在 project/、output/，附 SRT、thumbnail、description、chapters、qa、asset-license、ffprobe记录、渲染日志和实际文件校验和。大体积媒体不直接塞Git历史；记录合法可访问的持久存储位置与哈希。content-map只做内容单元与媒介映射，不复制正文；visual-assets/manifest.json登记共享母资产、来源、许可、哈希和派生文件，不替代上述既有阶段文件。
 
 ## 技术复用
 优先 HyperFrames（https://github.com/heygen-com/hyperframes），锁定实际可运行版本并核对 CLI/渲染/音频文档；若不相容，记录原因后用现有 Remotion；FFmpeg负责合成、编码、字幕，Blender仅用于必要三维场景，原创图像工具用于插画。严禁从头开发视频编辑器、渲染器、通用智能体平台。技术目标1920×1080、30fps、H.264、AAC 48kHz；音频-14 LUFS、真峰值≤-1dBTP为内部制作目标，非平台强制要求。实际配音后锁定时间码，预估时长不当精确字幕。以实际环境和当期Spec为准，任何技术替换需记录。
