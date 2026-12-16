@@ -54,7 +54,9 @@
         "fictional_scene": true,
         "source_url_or_reference": ""
       },
-      "sha256": ""
+      "sha256": "",
+      "storage_mode": "repository_or_git_lfs_or_approved_object_storage",
+      "storage_uri": ""
     }
   ]
 }
