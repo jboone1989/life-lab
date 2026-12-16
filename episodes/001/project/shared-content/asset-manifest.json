@@ -31,7 +31,7 @@
         "article": [
           "opening_hero"
         ],
-        "video_demo": []
+        "video": []
       },
       "provenance": "AI生成虚构情景；来自2x2拼图裁切，原始拼图未登记为当前仓库母文件。",
       "status": "ARTICLE_IN_USE_VISUAL_REVIEW_PENDING",
@@ -51,7 +51,7 @@
         "article": [
           "section_3_after_fig04"
         ],
-        "video_demo": []
+        "video": []
       },
       "provenance": "AI生成虚构情景；来自2x2拼图裁切。",
       "status": "ARTICLE_IN_USE_VISUAL_REVIEW_PENDING",
@@ -71,7 +71,7 @@
         "article": [
           "section_7_after_sunk_cost_thought_experiment"
         ],
-        "video_demo": []
+        "video": []
       },
       "provenance": "AI生成虚构情景；来自2x2拼图裁切。",
       "status": "ARTICLE_IN_USE_VISUAL_REVIEW_PENDING",
@@ -91,7 +91,7 @@
         "article": [
           "section_5_after_ai_use_cases"
         ],
-        "video_demo": []
+        "video": []
       },
       "provenance": "AI生成虚构情景；来自2x2拼图裁切。",
       "status": "ARTICLE_IN_USE_VISUAL_REVIEW_PENDING",
@@ -107,7 +107,7 @@
         "article": [
           "section_3"
         ],
-        "video_demo": []
+        "video": []
       },
       "evidence_ids": [
         "S12"
@@ -126,7 +126,7 @@
         "article": [
           "section_3"
         ],
-        "video_demo": []
+        "video": []
       },
       "evidence_ids": [
         "S01",
@@ -146,7 +146,7 @@
         "article": [
           "section_3"
         ],
-        "video_demo": []
+        "video": []
       },
       "evidence_ids": [],
       "visual_purpose": "能力反馈与经济反馈汇合",
@@ -163,7 +163,7 @@
         "article": [
           "section_5"
         ],
-        "video_demo": []
+        "video": []
       },
       "evidence_ids": [
         "S08"
@@ -182,7 +182,7 @@
         "article": [
           "section_1"
         ],
-        "video_demo": []
+        "video": []
       },
       "evidence_ids": [
         "S10"
@@ -201,7 +201,7 @@
         "article": [
           "section_6"
         ],
-        "video_demo": []
+        "video": []
       },
       "evidence_ids": [],
       "visual_purpose": "经济回报五环节综合框架",
@@ -218,7 +218,7 @@
         "article": [
           "section_7"
         ],
-        "video_demo": []
+        "video": []
       },
       "evidence_ids": [
         "S14"
@@ -237,7 +237,7 @@
         "article": [
           "section_7"
         ],
-        "video_demo": []
+        "video": []
       },
       "evidence_ids": [
         "S09"
@@ -261,7 +261,7 @@
       ],
       "current_usage": {
         "article": [],
-        "video_demo": [
+        "video": [
           1
         ]
       },
@@ -283,7 +283,7 @@
       ],
       "current_usage": {
         "article": [],
-        "video_demo": [
+        "video": [
           4
         ]
       },
@@ -305,7 +305,7 @@
       ],
       "current_usage": {
         "article": [],
-        "video_demo": [
+        "video": [
           7
         ]
       },
