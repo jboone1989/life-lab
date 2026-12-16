@@ -207,6 +207,10 @@ def composite(bg,l1,l2,p1,p2):
     return im
 
 def main():
+    if not PAGE_MAP.get('render_gate',{}).get('execute_render',False):
+        raise RuntimeError('Video rendering is paused: page-map render_gate.execute_render must be true after explicit producer authorization.')
+    if os.environ.get('LIFELAB_ALLOW_VIDEO_RENDER')!='1':
+        raise RuntimeError('Video rendering requires LIFELAB_ALLOW_VIDEO_RENDER=1 after explicit producer authorization.')
     (P/'tmp').mkdir(exist_ok=True); (P/'pages').mkdir(exist_ok=True); (P/'render-output').mkdir(exist_ok=True)
     silence=P/'tmp'/'silence.wav'
     run(['ffmpeg','-y','-f','lavfi','-i','anullsrc=r=22050:cl=mono','-t','0.32',str(silence)])
