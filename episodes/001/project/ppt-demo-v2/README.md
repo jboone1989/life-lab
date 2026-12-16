@@ -45,3 +45,15 @@
 - 不固定8页、每页两阶段或每页都用照片；后续按当期文章的问题链设计。
 - 全片制作仍遵守项目当前文字优先与用户授权门禁。该Demo的认可不自动恢复正式视频制作，也不授权发布或付费。
 - 样片二进制与源码ZIP目前通过本次对话附件交付；本记录只保存其指纹和规格，不声称这些二进制已进入Git仓库。
+
+
+## R23 · 共享内容源与视觉资产
+
+2026-12-16，已完成No.001共享资产的源级整合：
+
+- 两张照片母资产已进入 `episodes/001/visual-assets/masters/`，并作为WebP规范化母图：`IMG-001-01-HERO-REVIEW`用于文章开篇/P01，`IMG-001-02-COUPLE-BUDGET`用于文章第二节/P04。
+- 视频源码已更新到 [source/render.py](source/render.py)，依赖见 [source/requirements.txt](source/requirements.txt)。它从文章视觉资产目录读取两张照片，从文章SVG目录读取FIG-12、FIG-08、FIG-09、FIG-06、FIG-11；P07不再使用desk_reflection，而使用与文章相同的FIG-06。
+- 8页目标映射见 [shared-assets-page-map.json](shared-assets-page-map.json)，其中每页都有content_unit_ids、asset_ids与asset_refs。
+- 文章与视频的图表数据不再各自手工维护；目标视频页从同一份SVG母源渲染。
+
+**重要边界：本轮没有执行render.py，没有生成新MP4。** 原Demo v2 MP4仍是旧版本，继续使用原始PNG和程序手绘图表；新的renderer和page map只是已提交的可复现源更新。全片/样片重渲染仍受视频暂停门禁约束，需另行授权。正式配音、独立内容审查、视觉审查和发布均未通过。
