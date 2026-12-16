@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "NNN",
+  "status": "DRAFT",
+  "content_master": {
+    "path": "episodes/NNN/04-article.md",
+    "git_blob_sha": "",
+    "version": ""
+  },
+  "units": [
+    {
+      "unit_id": "U01",
+      "article_heading": "对应的Markdown标题或开篇区段",
+      "article_span": {
+        "start_paragraph": null,
+        "end_paragraph": null,
+        "normalized_text_sha256": ""
+      },
+      "reader_question": "读者在这里想弄清楚什么？",
+      "cognitive_task": "本单元要新增、修正或连接哪项认识？",
+      "evidence_ids": [],
+      "visual_asset_ids": [],
+      "article_layout": {
+        "placement": "after_paragraph",
+        "layout_type": "scene_or_diagram",
+        "caption": "",
+        "alt_text": ""
+      },
+      "video_page_ids": [],
+      "mapping_status": "PENDING",
+      "notes": ""
+    }
+  ],
+  "derived_outputs": {
+    "article_html": {
+      "path": "episodes/NNN/article/article.html",
+      "source_article_blob_sha": "",
+      "content_map_sha": "",
+      "status": "NOT_BUILT"
+    },
+    "article_preview": {
+      "path": "episodes/NNN/article/article-preview.md",
+      "source_article_blob_sha": "",
+      "content_map_sha": "",
+      "status": "NOT_BUILT"
+    },
+    "video_storyboard": {
+      "path": "episodes/NNN/project/video/page-spec.json",
+      "source_article_blob_sha": "",
+      "content_map_sha": "",
+      "status": "NOT_BUILT"
+    }
+  }
+}
