@@ -187,7 +187,8 @@
     "duration_seconds": 98.753424,
     "page_count": 8,
     "coverage": "PARTIAL_SAMPLE_NOT_FULL_ARTICLE_VIDEO",
-    "note": "样片复用同一篇文章的主题和部分论证，但没有覆盖全文；不能将其当作完整视频分镜。"
+    "note": "样片复用同一篇文章的主题和部分论证，但没有覆盖全文；不能将其当作完整视频分镜。",
+    "page_reference_note": "各内容单元 media_pages.video 数组中的编号，仅指本次8页Demo v2样片页码；不是完整视频分镜，也不代表全文覆盖。"
   },
   "reconciliation": {
     "current_shared_asset_ids": [],
