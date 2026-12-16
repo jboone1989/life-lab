@@ -15,10 +15,10 @@
     "estimated_seconds": 1170,
     "estimated_time": "19:30",
     "range_minutes": [
-      20,
-      22
+      18,
+      21
     ],
-    "basis": "旁白约240个汉字/分钟，另加每页约3秒视觉停留；正式配音后重锁。",
+    "basis": "4349个实际朗读汉字，按约240个汉字/分钟并为26页各留约3秒视觉停留估算；正式配音后重锁。",
     "confidence": "LOW_TO_MEDIUM"
   },
   "pages": [
