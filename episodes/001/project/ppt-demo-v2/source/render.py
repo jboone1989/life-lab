@@ -7,6 +7,8 @@ REPO=EP.parents[1]
 W,H,FPS=1280,720,24
 OUT=P
 PAGE_MAP=json.loads((P/'shared-assets-page-map.json').read_text(encoding='utf-8'))
+if str(PAGE_MAP.get('status','')).startswith('SUPERSEDED'):
+    raise RuntimeError('This renderer mapping is superseded (98.66-second demo). Use episodes/001/project/shared-content/storyboard-79s-page-map.json as the current visual baseline; do not render this historical map.')
 PAGE_BY_ID={page['page_id']:page for page in PAGE_MAP['pages']}
 MANIFEST=json.loads((EP/'visual-assets'/'manifest.json').read_text(encoding='utf-8'))
 ASSET_BY_ID={asset['asset_id']:asset for asset in MANIFEST['assets']}
