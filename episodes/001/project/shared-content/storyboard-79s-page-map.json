@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "001",
+  "version_id": "79s-visual-baseline-2026-12-16",
+  "status": "REFERENCE_BASELINE_PAGE_ASSETS_PENDING",
+  "approved_reference": {
+    "file_name": "a_detailed_cinematic_infographic_style_scene_a_m.png",
+    "conversation_file_id": "file_0000000006148212b2886a581f5a5e5d",
+    "sha256": "ee7a053d32f8ac0ac44bf50b2ffea6729ec0ea4fc23665d4cc23d20e190c2ce7",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "duration_seconds": 79,
+    "role": "visual_storyboard_reference_only",
+    "note": "Composite 4x2 storyboard. Do not crop and use as final page masters; text and labels are baked into the image."
+  },
+  "source_article": {
+    "path": "episodes/001/04-article.md",
+    "version": "v2.0",
+    "note": "Content/claims must be reconciled with this master and its research sources before final page text is typeset."
+  },
+  "pages": [
+    {
+      "page_id": "P01",
+      "time_range_seconds": [
+        0,
+        8
+      ],
+      "visual_motif": "夜间桌前思考的男子",
+      "narrative_task": "提出努力工作多年却未积累财富的问题",
+      "source_asset_candidates": [
+        "a_detailed_cinematic_realistic_painted_photoreal.png"
+      ],
+      "master_asset_id": null,
+      "status": "CANDIDATE_REVIEW_REQUIRED"
+    },
+    {
+      "page_id": "P02",
+      "time_range_seconds": [
+        8,
+        18
+      ],
+      "visual_motif": "人物走在城市道路，沿途出现工作、收入、生活支出标牌",
+      "narrative_task": "展示多数人的常见路径及收入被支出吸收",
+      "source_asset_candidates": [],
+      "master_asset_id": null,
+      "status": "SOURCE_IMAGE_NOT_YET_IDENTIFIED"
+    },
+    {
+      "page_id": "P03",
+      "time_range_seconds": [
+        18,
+        28
+      ],
+      "visual_motif": "海面冰山",
+      "narrative_task": "揭示表面收入问题背后的隐藏系统",
+      "source_asset_candidates": [],
+      "master_asset_id": null,
+      "status": "SOURCE_IMAGE_NOT_YET_IDENTIFIED"
+    },
+    {
+      "page_id": "P04",
+      "time_range_seconds": [
+        28,
+        40
+      ],
+      "visual_motif": "收入陷阱循环图",
+      "narrative_task": "解释压力、工作选择、消费与储蓄之间的反馈关系",
+      "source_asset_candidates": [],
+      "master_asset_id": null,
+      "status": "NEEDS_EDITABLE_SVG"
+    },
+    {
+      "page_id": "P05",
+      "time_range_seconds": [
+        40,
+        52
+      ],
+      "visual_motif": "被动循环与主动打破的双路径对照",
+      "narrative_task": "呈现两种路径可能产生的不同结果",
+      "source_asset_candidates": [],
+      "master_asset_id": null,
+      "status": "NEEDS_PAGE_ART_AND_CODE_TYPESSETTING"
+    },
+    {
+      "page_id": "P06",
+      "time_range_seconds": [
+        52,
+        64
+      ],
+      "visual_motif": "山景中的三层行动金字塔",
+      "narrative_task": "组织现金流、缓冲和资产增长的行动层次",
+      "source_asset_candidates": [],
+      "master_asset_id": null,
+      "status": "NEEDS_PAGE_ART_AND_CODE_TYPESSETTING"
+    },
+    {
+      "page_id": "P07",
+      "time_range_seconds": [
+        64,
+        72
+      ],
+      "visual_motif": "手账/清单近景",
+      "narrative_task": "给出立即可执行的三件事",
+      "source_asset_candidates": [],
+      "master_asset_id": null,
+      "status": "NEEDS_PAGE_ART_AND_CODE_TYPESSETTING"
+    },
+    {
+      "page_id": "P08",
+      "time_range_seconds": [
+        72,
+        79
+      ],
+      "visual_motif": "山顶人物与日落",
+      "narrative_task": "回收主题并完成总结",
+      "source_asset_candidates": [],
+      "master_asset_id": null,
+      "status": "CANDIDATE_REVIEW_REQUIRED"
+    }
+  ],
+  "superseded_version": {
+    "archive": "life_lab_ppt_source_v2_4.zip",
+    "sha256": "95451004cd1e7758e1457e83e77ab7597d766d08eac5481988057966a46844ea",
+    "storyboard_duration_seconds": 98.66,
+    "image_file_count": 31,
+    "status": "HISTORICAL_98_66S_DEMO_NOT_THE_79S_BASELINE"
+  },
+  "rendering_gate": {
+    "execute_render": false,
+    "reason": "79-second storyboard page masters have not yet been individually recovered and approved."
+  }
+}
