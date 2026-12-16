@@ -17,7 +17,7 @@
 每次写作或修订面向读者的中文文章、短文、旁白时，必须先读取 [.agents/skills/chinese-editor/SKILL.md](.agents/skills/chinese-editor/SKILL.md)。从初稿遵守通行搭配与自然中文表达，并在G3实际逐段审校；不得只在最后按词表机械替换，不得将内部研究语言直接写入正文。审查报告保留修改证据和事实核验边界。
 
 ## 双平台文字发行
-先读 R07（research/platform-publishing-r07.md）和对应期次 publish/README.md。已交付 Baoyu 完整包时，直接从 publish/baoyu/AGENTS.md、README.md 与 manifest 开始，核对现有图片和正文，不重新创作；正文、原创艺术图、知识图表分别验收。必须将实际图片嵌入读者审阅稿及平台输入，在仓库提供可直接阅读的图文审阅 Markdown、更新后的 HTML 与真实浏览器截图；逐图注明叙述位置，核对图片、母稿及两个平台输入一致。旧本地预览或素材目录不得冒称图文成品。只制作X与公众号草稿及适配内容，未经确认不发布、不付款、不安装未经审查的发布脚本。视频暂停。
+先读 R07（research/platform-publishing-r07.md）和对应期次 publish/README.md。已交付 Baoyu 完整包时，直接从 publish/baoyu/AGENTS.md、README.md 与 manifest 开始，核对现有图片和正文，不重新创作；正文、原创艺术图、知识图表分别验收。必须将实际图片嵌入读者审阅稿及平台输入，在仓库提供可直接阅读的图文审阅 Markdown、更新后的 HTML 与真实浏览器截图；逐图注明叙述位置，核对图片、母稿及两个平台输入一致。采用R23架构时，图片还必须通过当期共享视觉资产manifest和content-map追溯；同一母图跨平台/视频复用同一asset ID，不重复生成近似图。旧本地预览或素材目录不得冒称图文成品。只制作X与公众号草稿及适配内容，未经确认不发布、不付款、不安装未经审查的发布脚本。视频暂停。
 
 ## 角色与权限
 用户为出品人，负责品牌重大变更、最终发布与商业决策；主编负责选题和内容质量；研究员查证；编剧/视觉设计负责叙事与画面；制作智能体执行Spec；独立审查者验证内容、制作与证据；数据分析员依据真实平台数据反馈。可在同一工作流调用不同执行者，不能把未实际执行的角色当成已完成。
@@ -26,6 +26,14 @@
 ## 长文默认执行规格（R21）
 每期开始读取 [templates/article-skeleton.md](templates/article-skeleton.md)，直接在该期03-argument.md填写问题合同与章节问题链，在11-review.md记录实际段落核验。使用既有R01–R06/R19研究，不再从零总结技巧。不机械复制001内容或强制八节；文章优先，正式平台稿同步后才进入草稿操作。
 
+
+## 单一内容源与共享视觉资产（R23）
+
+每期在文章结构确定后，读取 [单一内容源与共享视觉资产架构](templates/content-production-architecture.md)、[内容单元映射模板](templates/content-unit-map.template.json) 和 [视觉资产清单模板](templates/visual-asset-manifest.template.json)。文章仍是完整长文，不得写成PPT提纲。用内容单元映射读者问题、认知任务、母稿章节、证据ID和视觉资产ID；content map 只做索引，不复制正文。
+
+文章与视频若使用同一场景图，必须引用同一个母资产ID；不同裁切、尺寸和遮罩登记为派生物。知识图优先共享可编辑SVG/数据源，视频从同一源制作动画，不另手工抄写数据。文章与视频不要求一页对一页；不适合复用时说明原因。输出必须记录母稿、content map和资产哈希，母稿变化后检查派生稿是否过期。
+
+No.001回溯审计见 episodes/001/project/shared-content/README.md。当前文章与Demo v2直接共享母资产数为0；Demo照片尚在对话附件中，不得冒称已经进入仓库资产库。此规范不自动恢复视频全片，也不改变用户最终发布授权。
 
 ## PPT式页面视频模板（R22）
 
