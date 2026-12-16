@@ -10,9 +10,24 @@
   "storage_policy": "SVG/JSON source is committed to Git. Selected 1672x941 WebP masters are committed to Git. Platform-specific crops are derivatives and must retain derived_from_master_sha256.",
   "cross_media_reuse": {
     "current_shared_master_ids": [],
-    "planned_shared_master_ids": [],
+    "planned_shared_master_ids": [
+      "IMG-001-01-HERO-REVIEW",
+      "ART-A02-STUDY",
+      "ART-A04-HOME",
+      "CHART-FIG-12",
+      "CHART-FIG-08",
+      "CHART-FIG-09",
+      "IMG-001-02-COUPLE-BUDGET",
+      "CHART-FIG-01",
+      "CHART-FIG-02",
+      "CHART-FIG-04",
+      "CHART-FIG-06",
+      "ART-A03-PROJECT",
+      "CHART-FIG-10",
+      "CHART-FIG-11"
+    ],
     "current_video_render_uses_canonical_masters": false,
-    "note": "The two WebP masters are in use in the article. Earlier planned video placements belonged to the superseded 98.66-second storyboard. The 79-second page map is the current visual baseline; cross-media video reuse remains unassigned until each page's independent master assets are reviewed."
+    "note": "R18 now maps the article's existing photos, illustrations and editable SVG diagrams to a 26-page full-length video draft. Current video MP4 has not been rendered; current shared rendered-output count remains zero."
   },
   "excluded_archive_candidates": [
     {
@@ -46,7 +61,7 @@
     {
       "asset_id": "IMG-001-01-HERO-REVIEW",
       "asset_type": "cinematic_scene_photo",
-      "status": "ARTICLE_IN_USE_79S_VIDEO_CANDIDATE",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/visual-assets/masters/IMG-001-01-HERO-REVIEW.webp",
       "storage_mode": "git_repository",
       "format": "webp",
@@ -81,10 +96,15 @@
         "other": []
       },
       "planned_usage": {
-        "video": []
+        "video": [
+          "episodes/001/project/full-video-r18/06-storyboard.md#P01",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P02",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P26",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P26"
+        ]
       },
       "derivatives": [],
-      "notes": "Current article opening master. It is only a candidate for the 79-second P01 visual; do not assume it is the final approved page master.",
+      "notes": "Current article opening master. It is only a candidate for the 79-second P01 visual; do not assume it is the final approved page master. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA.",
       "candidate_usage": {
         "video": [
           "79s storyboard P01; visual match must be reviewed before approval"
@@ -94,7 +114,7 @@
     {
       "asset_id": "IMG-001-02-COUPLE-BUDGET",
       "asset_type": "cinematic_scene_photo",
-      "status": "ARTICLE_IN_USE_NOT_MAPPED_TO_79S_VIDEO",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/visual-assets/masters/IMG-001-02-COUPLE-BUDGET.webp",
       "storage_mode": "git_repository",
       "format": "webp",
@@ -129,10 +149,14 @@
         "other": []
       },
       "planned_usage": {
-        "video": []
+        "video": [
+          "episodes/001/project/full-video-r18/06-storyboard.md#P06",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P07",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P08"
+        ]
       },
       "derivatives": [],
-      "notes": "Current article section-2 master. The superseded 98.66-second P04 mapping does not carry over to the 79-second storyboard.",
+      "notes": "Current article section-2 master. The superseded 98.66-second P04 mapping does not carry over to the 79-second storyboard. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA.",
       "candidate_usage": {
         "video": []
       }
@@ -174,7 +198,7 @@
     {
       "asset_id": "ART-A02-STUDY",
       "asset_type": "editorial_illustration",
-      "status": "ARTICLE_IN_USE",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/publish/baoyu/assets/A02-study.jpg",
       "storage_mode": "git_repository",
       "format": "jpg",
@@ -204,15 +228,22 @@
         "other": []
       },
       "planned_usage": {
-        "video": []
+        "video": [
+          "episodes/001/project/full-video-r18/06-storyboard.md#P01",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P02",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P26",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P17",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P18",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P19"
+        ]
       },
       "derivatives": [],
-      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。"
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "ART-A03-PROJECT",
       "asset_type": "editorial_illustration",
-      "status": "ARTICLE_IN_USE",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/publish/baoyu/assets/A03-project.jpg",
       "storage_mode": "git_repository",
       "format": "jpg",
@@ -242,15 +273,20 @@
         "other": []
       },
       "planned_usage": {
-        "video": []
+        "video": [
+          "episodes/001/project/full-video-r18/06-storyboard.md#P22",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P23",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P24",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P25"
+        ]
       },
       "derivatives": [],
-      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。"
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "ART-A04-HOME",
       "asset_type": "editorial_illustration",
-      "status": "ARTICLE_IN_USE",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/publish/baoyu/assets/A04-home.jpg",
       "storage_mode": "git_repository",
       "format": "jpg",
@@ -280,15 +316,26 @@
         "other": []
       },
       "planned_usage": {
-        "video": []
+        "video": [
+          "episodes/001/project/full-video-r18/06-storyboard.md#P01",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P02",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P26",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P14",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P15",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P16",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P17",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P18",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P19",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P26"
+        ]
       },
       "derivatives": [],
-      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。"
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-01",
       "asset_type": "editable_knowledge_diagram",
-      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/layout/figures/fig-01.svg",
       "storage_mode": "git_repository",
       "format": "svg",
@@ -317,15 +364,21 @@
         "other": []
       },
       "planned_usage": {
-        "video": []
+        "video": [
+          "episodes/001/project/full-video-r18/06-storyboard.md#P09",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P10",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P11",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P12",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P13"
+        ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-02",
       "asset_type": "editable_knowledge_diagram",
-      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/layout/figures/fig-02.svg",
       "storage_mode": "git_repository",
       "format": "svg",
@@ -355,15 +408,21 @@
         "other": []
       },
       "planned_usage": {
-        "video": []
+        "video": [
+          "episodes/001/project/full-video-r18/06-storyboard.md#P09",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P10",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P11",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P12",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P13"
+        ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-04",
       "asset_type": "editable_knowledge_diagram",
-      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/layout/figures/fig-04.svg",
       "storage_mode": "git_repository",
       "format": "svg",
@@ -390,15 +449,21 @@
         "other": []
       },
       "planned_usage": {
-        "video": []
+        "video": [
+          "episodes/001/project/full-video-r18/06-storyboard.md#P09",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P10",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P11",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P12",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P13"
+        ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-06",
       "asset_type": "editable_knowledge_diagram",
-      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/layout/figures/fig-06.svg",
       "storage_mode": "git_repository",
       "format": "svg",
@@ -428,16 +493,18 @@
       },
       "planned_usage": {
         "video": [
-          "episodes/001/project/ppt-demo-v2/P07"
+          "episodes/001/project/full-video-r18/06-storyboard.md#P17",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P18",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P19"
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-08",
       "asset_type": "editable_knowledge_diagram",
-      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/layout/figures/fig-08.svg",
       "storage_mode": "git_repository",
       "format": "svg",
@@ -468,16 +535,18 @@
       },
       "planned_usage": {
         "video": [
-          "episodes/001/project/ppt-demo-v2/P03"
+          "episodes/001/project/full-video-r18/06-storyboard.md#P03",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P04",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P05"
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-09",
       "asset_type": "editable_knowledge_diagram",
-      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/layout/figures/fig-09.svg",
       "storage_mode": "git_repository",
       "format": "svg",
@@ -510,16 +579,23 @@
       },
       "planned_usage": {
         "video": [
-          "episodes/001/project/ppt-demo-v2/P06"
+          "episodes/001/project/full-video-r18/06-storyboard.md#P03",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P04",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P05",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P14",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P15",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P16",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P20",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P21"
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-10",
       "asset_type": "editable_knowledge_diagram",
-      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/layout/figures/fig-10.svg",
       "storage_mode": "git_repository",
       "format": "svg",
@@ -548,15 +624,20 @@
         "other": []
       },
       "planned_usage": {
-        "video": []
+        "video": [
+          "episodes/001/project/full-video-r18/06-storyboard.md#P22",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P23",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P24",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P25"
+        ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-11",
       "asset_type": "editable_knowledge_diagram",
-      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/layout/figures/fig-11.svg",
       "storage_mode": "git_repository",
       "format": "svg",
@@ -586,16 +667,19 @@
       },
       "planned_usage": {
         "video": [
-          "episodes/001/project/ppt-demo-v2/P08"
+          "episodes/001/project/full-video-r18/06-storyboard.md#P22",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P23",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P24",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P25"
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-12",
       "asset_type": "editable_knowledge_diagram",
-      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "status": "ARTICLE_IN_USE_VIDEO_R18_MAPPED_RENDER_PENDING",
       "master_path": "episodes/001/layout/figures/fig-12.svg",
       "storage_mode": "git_repository",
       "format": "svg",
@@ -623,11 +707,13 @@
       },
       "planned_usage": {
         "video": [
-          "episodes/001/project/ppt-demo-v2/P02"
+          "episodes/001/project/full-video-r18/06-storyboard.md#P03",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P04",
+          "episodes/001/project/full-video-r18/06-storyboard.md#P05"
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     }
   ],
   "superseded_video_plan": {
