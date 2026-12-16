@@ -172,8 +172,7 @@
       "media_assets": {
         "article": [],
         "video": [
-          "CHART-FIG-09",
-          "ART-A04-HOME"
+          "CHART-FIG-09"
         ],
         "other": []
       },
@@ -210,7 +209,6 @@
           "ART-A04-HOME"
         ],
         "video": [
-          "ART-A02-STUDY",
           "CHART-FIG-06",
           "ART-A04-HOME"
         ],
@@ -321,8 +319,7 @@
       "media_assets": {
         "article": [],
         "video": [
-          "IMG-001-01-HERO-REVIEW",
-          "ART-A04-HOME"
+          "IMG-001-01-HERO-REVIEW"
         ],
         "other": []
       },
@@ -397,10 +394,11 @@
     "storyboard_path": "episodes/001/project/full-video-r18/06-storyboard.md",
     "content_visual_map_path": "episodes/001/project/full-video-r18/content-visual-map.json",
     "page_count": 26,
-    "estimated_runtime": "19:30",
+    "estimated_runtime": "20:03",
     "status": "FULL_LENGTH_DRAFT_NOT_RENDERED",
     "coverage": "CURRENT_ARTICLE_V2.0_CORE_ARGUMENT_AND_EVIDENCE",
-    "note": "R18是当前文章v2.0的完整视频适配；正式时长须配音后锁定。"
+    "note": "R18是当前文章v2.0的完整视频适配；正式时长须配音后锁定。",
+    "spoken_chinese_chars": 4482
   },
   "visual_reference_79s": {
     "path": "episodes/001/project/shared-content/storyboard-79s-page-map.json",
