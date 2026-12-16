@@ -19,7 +19,6 @@
       "reader_question": "读者在这里想弄清楚什么？",
       "cognitive_task": "本单元要新增、修正或连接哪项认识？",
       "evidence_ids": [],
-      "visual_asset_ids": [],
       "article_layout": {
         "placement": "after_paragraph",
         "layout_type": "scene_or_diagram",
@@ -28,7 +27,16 @@
       },
       "video_page_ids": [],
       "mapping_status": "PENDING",
-      "notes": ""
+      "notes": "",
+      "media_assets": {
+        "article": [],
+        "video": [],
+        "other": []
+      },
+      "media_pages": {
+        "video": [],
+        "other": []
+      }
     }
   ],
   "derived_outputs": {
