@@ -33,3 +33,6 @@ No.001 最新文字 v2.0：先阅读 [HTML](episodes/001/04-article.html) 与 [�
 
 
 13. [PPT式知识视频生产模板](templates/video-production-template.md) 与 [页级分镜数据模板](templates/video-storyboard.template.json)：以No.001 Demo v2为视觉参考，页面数和动画按内容决定；[样片实测与边界](episodes/001/project/ppt-demo-v2/README.md)。
+
+
+13. [单一内容源与共享视觉资产架构](templates/content-production-architecture.md)：文章按视觉内容单元组织，保留完整长文；文章、视频和其他媒介共用同一视觉母资产，通过content map与asset manifest追踪。模板：[内容单元映射](templates/content-unit-map.template.json)、[视觉资产清单](templates/visual-asset-manifest.template.json)。No.001回溯审计见 [shared-content](episodes/001/project/shared-content/README.md)。
