@@ -1,10 +1,41 @@
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-import numpy as np, subprocess, math, json, os, pathlib, zipfile, shutil, io
+import numpy as np, subprocess, math, json, os, pathlib, zipfile, shutil, io, hashlib
 import cairosvg
 P=pathlib.Path(__file__).resolve().parent.parent  # episodes/001/project/ppt-demo-v2
 EP=P.parents[1]  # episodes/001
+REPO=EP.parents[1]
 W,H,FPS=1280,720,24
-AS=EP/'visual-assets'/'masters'; FIG=EP/'layout'/'figures'; OUT=P
+OUT=P
+PAGE_MAP=json.loads((P/'shared-assets-page-map.json').read_text(encoding='utf-8'))
+PAGE_BY_ID={page['page_id']:page for page in PAGE_MAP['pages']}
+MANIFEST=json.loads((EP/'visual-assets'/'manifest.json').read_text(encoding='utf-8'))
+ASSET_BY_ID={asset['asset_id']:asset for asset in MANIFEST['assets']}
+
+def git_blob_sha(path):
+    data=path.read_bytes()
+    return hashlib.sha1(f"blob {len(data)}\\0".encode('utf-8')+data).hexdigest()
+
+article_path=REPO/PAGE_MAP['source_article']['path']
+content_map_path=REPO/PAGE_MAP['content_map']['path']
+if git_blob_sha(article_path)!=PAGE_MAP['source_article']['git_blob_sha']:
+    raise RuntimeError('Stale page map: source article Git blob SHA does not match.')
+if git_blob_sha(content_map_path)!=PAGE_MAP['content_map']['git_blob_sha']:
+    raise RuntimeError('Stale page map: content map Git blob SHA does not match.')
+
+for page in PAGE_MAP['pages']:
+    if len(page['asset_ids'])!=len(page['asset_refs']):
+        raise RuntimeError(f"Page {page['page_id']} has mismatched asset IDs and paths.")
+    for asset_id,asset_ref in zip(page['asset_ids'],page['asset_refs']):
+        if asset_id not in ASSET_BY_ID:
+            raise RuntimeError(f"Unknown asset ID: {asset_id}")
+        if ASSET_BY_ID[asset_id]['master_path']!=asset_ref:
+            raise RuntimeError(f"Asset path mismatch for {asset_id}: {asset_ref}")
+        if not (REPO/asset_ref).is_file():
+            raise FileNotFoundError(REPO/asset_ref)
+
+def asset_path(page_id,index=0):
+    page=PAGE_BY_ID[page_id]
+    return REPO/page['asset_refs'][index]
 C={
  'ink':'#172D35','deep':'#10232C','deep2':'#1A3841','cream':'#F4F0E7','paper':'#F8F5EE',
  'muted':'#66777A','teal':'#39796F','teal2':'#8BB7A8','orange':'#C96745','gold':'#DDBB72',
@@ -84,7 +115,7 @@ def svg_panel(im,path,box):
 
 # Stage composition: each page returns background, reveal1, reveal2, and captions.
 def make_slide1():
-    bg=crop_cover(AS/'IMG-001-01-HERO-REVIEW.webp',focus=(.48,.48)); bg=darken(bg,175,'right');
+    bg=crop_cover(asset_path('P01'),focus=(.48,.48)); bg=darken(bg,175,'right');
     # dark lower fade
     ov=gradient((W,H),'#0E2028','#0E2028'); ov.putalpha(Image.new('L',(W,H),55)); bg=Image.alpha_composite(bg,ov)
     a=layer(); txt(a,(730,102),'一个十年，',22,'gold',True); txt(a,(730,153),'你留下了什么？',54,'white',True,serif=True)
@@ -94,16 +125,16 @@ def make_slide1():
     return bg,a,b,["每月到手八千，十年就是九十六万。","十年后，你留下了多少？"]
 def make_slide2():
     bg=paper_bg(5); a=layer(); b=layer()
-    svg_panel(b,FIG/'fig-12.svg',(200,5,1080,645))
+    svg_panel(b,asset_path('P02'),(200,5,1080,645))
     footer(bg,2)
     return bg,a,b,["两个人都月入一万，必要支出却不同。","十年后，累计储蓄可以相差三十六万元。"]
 def make_slide3():
     bg=paper_bg(6); a=layer(); b=layer()
-    svg_panel(b,FIG/'fig-08.svg',(230,5,1050,645))
+    svg_panel(b,asset_path('P03'),(230,5,1050,645))
     footer(bg,3)
     return bg,a,b,["净财富不等于银行卡里的存款。","它是全部资产减去全部负债；还房贷本金时，要同时看现金和债务。"]
 def make_slide4():
-    bg=crop_cover(AS/'IMG-001-02-COUPLE-BUDGET.webp',focus=(.56,.5)); bg=darken(bg,135,'left')
+    bg=crop_cover(asset_path('P04'),focus=(.56,.5)); bg=darken(bg,135,'left')
     # add translucent dark panel left
     panel=Image.new('RGBA',(W,H),(0,0,0,0)); ImageDraw.Draw(panel).rounded_rectangle((42,82,652,642),radius=24,fill=(14,34,42,220)); bg=Image.alpha_composite(bg,panel)
     a=layer(); txt(a,(78,112),'03 / 起点与环境',17,'gold',True); txt(a,(78,155),'两份工作，',42,'white',True,serif=True); txt(a,(78,210),'不是人人都能选。',42,'white',True,serif=True)
@@ -132,17 +163,17 @@ def make_slide5():
     return bg,a,b,["两个人同时失业，应急储蓄会带来什么不同？","它不保证找到好工作，却能让你不必马上接受第一份。"]
 def make_slide6():
     bg=paper_bg(9); a=layer(); b=layer()
-    svg_panel(b,FIG/'fig-09.svg',(370,5,910,645))
+    svg_panel(b,asset_path('P06'),(370,5,910,645))
     footer(bg,6)
     return bg,a,b,["财富是过去资源变化留下的结果。","它也可能影响下一次选择，但这不是自动发生的循环。"]
 def make_slide7():
     bg=paper_bg(10); a=layer(); b=layer()
-    svg_panel(b,FIG/'fig-06.svg',(240,5,1040,645))
+    svg_panel(b,asset_path('P07'),(240,5,1040,645))
     footer(bg,7)
     return bg,a,b,["一项客服研究发现，AI助手提高了工作效率。","每小时解决的问题数平均增加百分之十五，不等于工资上涨百分之十五。"]
 def make_slide8():
     bg=paper_bg(11); a=layer(); b=layer()
-    svg_panel(b,FIG/'fig-11.svg',(260,5,1020,645))
+    svg_panel(b,asset_path('P08'),(260,5,1020,645))
     footer(bg,8)
     return bg,a,b,["接下来三十天，不必决定未来十年。","算清账、找出瓶颈、做一次低成本尝试，再决定继续还是调整。"]
 
@@ -206,9 +237,8 @@ def main():
         run(['ffmpeg','-y','-f','concat','-safe','0','-i',str(listfile),'-i',str(voice),
              '-vf','fps=24,format=yuv420p','-map','0:v:0','-map','1:a:0','-af','apad','-t',str(dur),
              '-c:v','libx264','-preset','ultrafast','-crf','20','-threads','2','-c:a','aac','-b:a','128k','-movflags','+faststart',str(clip)])
-        asset_map={1:('U00',['IMG-001-01-HERO-REVIEW']),2:('U01',['CHART-FIG-12']),3:('U01',['CHART-FIG-08']),4:('U02',['IMG-001-02-COUPLE-BUDGET']),5:('U04',[]),6:('U06',['CHART-FIG-09']),7:('U05',['CHART-FIG-06']),8:('U07',['CHART-FIG-11'])}
-        unit_id,asset_ids=asset_map[idx]
-        records.append({'page':idx,'page_id':f'P{idx:02d}','content_unit_ids':[unit_id],'asset_ids':asset_ids,'asset_refs':({1:['visual-assets/masters/IMG-001-01-HERO-REVIEW.webp'],2:['layout/figures/fig-12.svg'],3:['layout/figures/fig-08.svg'],4:['visual-assets/masters/IMG-001-02-COUPLE-BUDGET.webp'],5:[],6:['layout/figures/fig-09.svg'],7:['layout/figures/fig-06.svg'],8:['layout/figures/fig-11.svg']}[idx]),'duration_s':round(dur,2),'narration':caps,'reveal_after_s':round(split,2),'render_status':'RENDERED_FROM_SHARED_MASTERS'})
+        page_spec=PAGE_BY_ID[f'P{idx:02d}']
+        records.append({'page':idx,'page_id':page_spec['page_id'],'content_unit_ids':page_spec['content_unit_ids'],'asset_ids':page_spec['asset_ids'],'asset_refs':page_spec['asset_refs'],'source_article_blob_sha':PAGE_MAP['source_article']['git_blob_sha'],'content_map_blob_sha':PAGE_MAP['content_map']['git_blob_sha'],'duration_s':round(dur,2),'narration':caps,'reveal_after_s':round(split,2),'render_status':'RENDERED_FROM_SHARED_MASTERS'})
         print(f'page {idx}: {dur:.1f}s',flush=True)
     concat=P/'tmp'/'clips.txt'; concat.write_text(''.join(f"file '{c.name}'\n" for c in clips))
     out=OUT/'life_lab_ppt_demo_v2.mp4'
