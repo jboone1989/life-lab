@@ -153,18 +153,25 @@ R10实渲染补充：8张1600px宽PNG已本地实际生成、解码；经间距�
 
 ## R23 · 单一内容源与共享视觉资产架构（2026-12-16）
 
-出品人同意将“文字稿按视觉内容单元组织，文章与视频共享同一批图片/图表母资产”的方案固化。已新增 [架构规范](templates/content-production-architecture.md)、[内容单元映射模板](templates/content-unit-map.template.json)、[视觉资产清单模板](templates/visual-asset-manifest.template.json)；更新长文骨架v1.1、视频生产模板、页级分镜JSON、production-standard v1.9、AGENTS和仓库README。
+出品人同意将“文字稿按视觉内容单元组织，文章与视频共享同一批图片/图表母资产”的方案固化。通用规范、模板和No.001回溯盘点均已提交。
 
-### No.001回溯审计
-- 当前唯一完整内容母稿为 episodes/001/04-article.md v2.0，Git blob SHA 2f6bdc4654e9dc3b85a8d973198585d7259ce569。
-- 文章当前HTML引用4幅艺术图（A01–A04）及8幅可编辑SVG知识图；4幅艺术图源自2×2拼图裁切，宽约758px，仍需独立高分辨率美术审查。
-- Demo v2分镜使用3张独立情境图（1672×941），分别为hero_review、couple_budget、desk_reflection；它们目前仅存在于本次对话交付的ZIP附件中，没有迁移为仓库母文件。
-- Demo v2的知识图形由样片专用render.py程序绘制，没有复用文章现有SVG。因此当前文章与Demo v2直接共享的母资产数为0。Demo v2只验证页面视觉形式，不能宣称共享资产架构已经落地。
-- 机器可读盘点及待办见 [shared-content/README.md](episodes/001/project/shared-content/README.md)、[asset-manifest.json](episodes/001/project/shared-content/asset-manifest.json)、[content-map.json](episodes/001/project/shared-content/content-map.json)。
+### 已完成的实际落地
 
-### 执行边界
-本轮只固化架构并完成No.001资产盘点，没有更改04-article.md正文、替换图片、更新平台稿或恢复视频全片。后续如继续No.001图文，先审核Demo三张高分辨率照片能否替代/补充旧插画，再将获选母图持久化并统一ID；视频恢复制作时优先复用同一母图及文章SVG图表源。视频全片仍暂停，发布、付费及账号操作仍需另行授权。
+- 通用架构：[content-production-architecture.md](templates/content-production-architecture.md)、[content-unit-map.template.json](templates/content-unit-map.template.json)、[visual-asset-manifest.template.json](templates/visual-asset-manifest.template.json)。同步更新长文骨架v1.1、视频生产模板、页级分镜模板、production-standard v1.9、AGENTS和仓库README。
+- No.001共享母资产库：[visual-assets/README.md](episodes/001/visual-assets/README.md) 与 [manifest.json](episodes/001/visual-assets/manifest.json)。两张1672×941 WebP母图已进入Git：IMG-001-01-HERO-REVIEW、IMG-001-02-COUPLE-BUDGET；保留原PNG来源SHA、WebP SHA、来源归档成员及许可审查状态。
+- 新增 [FIG-12](episodes/001/layout/figures/fig-12.svg)，把相同收入、不同必要支出对应的12/48万元十年累计储蓄差额画成可编辑图；明确它是简化算例，不是净财富或实测数据。
+- No.001文章HTML和GitHub图文预览已改用两张共享WebP母图，并接入FIG-12。当前HTML为14幅图像：5幅情境图（2张共享照片+3张旧插画）与9幅知识图。原A01插画保留在仓库但退出当前图文版；A02–A04仍使用。04-article.md正文和v2.0 blob SHA未变。
+- [content-map.json](episodes/001/project/shared-content/content-map.json) 已更新9个内容单元、文章资产ID与视频目标页映射。
+- 视频源码 [source/render.py](episodes/001/project/ppt-demo-v2/source/render.py) 已改为引用同一两张WebP母图及文章FIG-12/08/09/06/11 SVG；[shared-assets-page-map.json](episodes/001/project/ppt-demo-v2/shared-assets-page-map.json) 定义8页的内容单元、asset ID和路径。P07移除语义较弱且重复桌前场景的desk_reflection，改用文章FIG-06。
 
-| 日期 | 决策 / 提案 | 理由及状态 |
-|---|---|---|
-| 2026-12-16 | 确认单一内容源 + 共享视觉资产 + 多媒介适配架构 | 用户同意固化；文章按视觉内容单元组织但保留完整长文，视频与文章共用同一母图/图表源，按媒介派生裁切与动画。No.001盘点发现当前直接共享母资产为0，需后续实际迁移和验证；不改变视频暂停及发布门禁。 |
+### 当前验收状态与边界
+
+- 文章源文件、HTML、预览、SVG与母资产路径已提交；JSON解析、资产ID引用和Git路径检查待本轮最终核验。
+- 真实浏览器四尺寸检查尚未重跑。旧browser-qa.json仍是12图基线，不能代表本版；独立视觉/内容审查、X/微信原生预览也未完成。
+- 新renderer已通过Python语法编译检查，但**没有执行渲染**。原Demo v2 MP4保持不变，仍是旧PNG和旧手绘图表版本。当前完成的是文章落地和视频源码级共享映射，不是新MP4成片级共享。
+- 视频全片仍暂停。本轮没有恢复正式视频制作、配音、发布或付费操作。
+
+### 下一步门槛
+
+文章先完成浏览器实测与视觉审查；视频只有在出品人另行授权后，才从新renderer生成8页样片，逐页核对资产ID、母文件哈希、图表内容、旁白与画面，并重新验收实际MP4。不得把源代码更新、静态SVG存在或文件路径检查描述为视频完成。
+
