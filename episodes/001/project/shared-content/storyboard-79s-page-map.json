@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "episode_id": "001",
   "version_id": "79s-visual-baseline-2026-12-16",
-  "status": "REFERENCE_BASELINE_PAGE_ASSETS_PENDING",
+  "status": "VISUAL_DIRECTION_REFERENCE_ONLY_NOT_FULL_VIDEO",
   "approved_reference": {
     "file_name": "a_detailed_cinematic_infographic_style_scene_a_m.png",
     "conversation_file_id": "file_0000000006148212b2886a581f5a5e5d",
@@ -12,8 +12,8 @@
       941
     ],
     "duration_seconds": 79,
-    "role": "visual_storyboard_reference_only",
-    "note": "Composite 4x2 storyboard. Do not crop and use as final page masters; text and labels are baked into the image."
+    "role": "visual_direction_reference_only_not_full_video",
+    "note": "Composite 4x2 storyboard. This is an approved visual direction reference only, not the complete video. Do not crop and use as final page masters; text and labels are baked into the image."
   },
   "source_article": {
     "path": "episodes/001/04-article.md",
@@ -129,6 +129,9 @@
   },
   "rendering_gate": {
     "execute_render": false,
-    "reason": "79-second storyboard page masters have not yet been individually recovered and approved."
-  }
+    "reason": "The 79-second board is a visual reference only. Full-length R18 storyboard and narration are maintained separately; video rendering remains paused."
+  },
+  "full_video_r18_path": "episodes/001/project/full-video-r18/README.md",
+  "not_full_article_video": true,
+  "content_claims_policy": "Do not copy baked-in numerical recommendations or claims into the article/video unless independently supported by the current article and its cited sources. In particular, the 10% saving and 3–6 month emergency-fund labels are not established by the current article."
 }
