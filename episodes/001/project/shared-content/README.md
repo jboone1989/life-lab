@@ -28,7 +28,7 @@
 
 ### 视频源级更新与未完成项
 
-- 新的 [source renderer](../ppt-demo-v2/source/render.py) 已提交，读取同一组WebP母资产和文章SVG母源；[页面映射](../ppt-demo-v2/shared-assets-page-map.json)记录8页的内容单元、asset ID和路径。
+- 新的 [source renderer](../ppt-demo-v2/source/render.py) 已提交，直接读取[页面映射](../ppt-demo-v2/shared-assets-page-map.json)和canonical manifest；渲染前校验文章/content-map Git blob SHA、资产Git blob SHA及已登记SHA-256，不在Python代码中重复维护资产路径。它读取同一组WebP母资产和文章SVG母源。
 - 原 `life_lab_ppt_demo_v2.mp4` 尚未重渲染。它仍使用归档内原始PNG和独立手绘图表；因此**当前已完成的是文章落地与视频源码映射，不是新视频成片级复用**。
 - 视频仍暂停，本轮没有执行renderer。重新渲染、正式配音、独立内容/视觉审查、整片观看和发布仍未完成。
 - `desk_reflection.png` 未选中：与开篇桌前场景重复，且弱匹配AI客服产出研究；P07改用FIG-06。office1/office2/stairs/mountain含预渲染文字或裁切边框，也未作为母资产。
