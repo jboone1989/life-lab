@@ -184,7 +184,6 @@ R10实渲染补充：8张1600px宽PNG已本地实际生成、解码；经间距�
 新增：
 - [完整生成图盘点](episodes/001/project/shared-content/image-generation-inventory.md)
 - [79秒八页逐页映射](episodes/001/project/shared-content/storyboard-79s-page-map.json)
-- [12张唯一生成图打包](../conversation-attachment:life-lab-visual-generation-inventory-2026-12-16.zip)（原始会话文件另见当前对话附件）
 
 旧 `life_lab_ppt_source_v2_4.zip` 的 `storyboard.json` 总时长98.66秒，包含31个图像文件：7张源图、8张页面渲染、16张两阶段帧。它不是用户截图中的79秒方案。旧视频映射已标记为SUPERSEDED，渲染门禁关闭。R23提交的文章共享图片仍是文章当前资产，但其视频页映射不得用于79秒版。
 
