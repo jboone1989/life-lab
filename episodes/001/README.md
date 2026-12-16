@@ -80,3 +80,8 @@
 - 79秒逐页映射：[storyboard-79s-page-map.json](project/shared-content/storyboard-79s-page-map.json)。
 - 旧98.66秒视频页面映射已标记为过期；文章已落地的共享图片仍保留，但不能据此声称79秒版已完成共享素材整合。
 - 79秒总览是参考图，不是八张独立高清母图；逐页母素材恢复/制作、排版和验收尚未完成。视频仍暂停。
+
+
+## Full-length video adaptation R18
+
+The 79-second 8-panel storyboard is a visual reference, not the full video duration. The existing 13-scene / ~12-minute narration is a condensed cut. The current full adaptation is [R18](project/full-video-r18/README.md): 26 pages, ~19:30 estimated, aligned to article v2.0 and mapped to the article's shared photos, illustrations and SVG diagrams. Rendering remains paused.
