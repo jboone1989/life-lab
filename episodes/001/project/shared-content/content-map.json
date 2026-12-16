@@ -121,17 +121,17 @@
       "reader_question": "能力和努力如何转化为工资与实际回报？",
       "cognitive_task": "展示工资谈判、企业工资效应和两种反馈。",
       "article_layout": {
-        "placement": "inline",
-        "layout_type": "figure_or_scene",
-        "caption": "",
-        "alt_text": ""
+        "placement": "after_fig04_before_diagnostic_paragraph",
+        "layout_type": "editorial_illustration",
+        "caption": "周末的学习与工作选择",
+        "alt_text": "一名男子在家中学习，概念插画。"
       }
     },
     {
       "unit_id": "U04",
       "article_heading": "四、财富为什么会影响下一次赚钱的机会？",
-      "mapping_status": "DRAFT",
-      "notes": "Demo第5、6页是本节部分概念的简化呈现；完整视频覆盖尚未设计。",
+      "mapping_status": "VIDEO_ONLY_SAMPLE_PAGE",
+      "notes": "视频P05保留应急储蓄风险缓冲示意；当前文章没有语义相同的图表，不强行复用。",
       "media_assets": {
         "article": [],
         "video": [],
@@ -146,8 +146,8 @@
       "reader_question": "财富差距为什么会改变下一次面对风险时的选择？",
       "cognitive_task": "说明应急储蓄提供选择空间，但不保证更好的工作结果。",
       "article_layout": {
-        "placement": "inline",
-        "layout_type": "figure_or_scene",
+        "placement": "none",
+        "layout_type": "none",
         "caption": "",
         "alt_text": ""
       }
@@ -176,10 +176,10 @@
       "reader_question": "AI提高工作产出，是否必然提高个人收入？",
       "cognitive_task": "区分生产率、工资和时间收益；保留研究测量边界。",
       "article_layout": {
-        "placement": "inline",
-        "layout_type": "figure_or_scene",
-        "caption": "",
-        "alt_text": ""
+        "placement": "after_ai_use_case_paragraph",
+        "layout_type": "editorial_illustration",
+        "caption": "工作之外的生活",
+        "alt_text": "一名男子回到家中与家人共进晚餐，概念插画。"
       }
     },
     {
@@ -205,10 +205,10 @@
       "reader_question": "怎样把起点、劳动回报、财富积累和下一次选择放在一个模型里？",
       "cognitive_task": "用综合图解释五环节与外部约束，避免把它误当成确定性公式。",
       "article_layout": {
-        "placement": "inline",
-        "layout_type": "figure_or_scene",
-        "caption": "",
-        "alt_text": ""
+        "placement": "after_model_intro_paragraph",
+        "layout_type": "editable_diagram",
+        "caption": "财富如何影响下一次选择",
+        "alt_text": "五环节经济回报模型及外部条件。"
       }
     },
     {
@@ -236,10 +236,10 @@
       "reader_question": "接下来30天怎样验证真正的瓶颈？",
       "cognitive_task": "把调查、尝试和停止条件组织成有边界的行动试验。",
       "article_layout": {
-        "placement": "inline",
-        "layout_type": "figure_or_scene",
-        "caption": "",
-        "alt_text": ""
+        "placement": "after_sunk_cost_thought_experiment",
+        "layout_type": "editorial_illustration",
+        "caption": "已有成果与下一次决定",
+        "alt_text": "一名男子查看工作台上的项目图纸，概念插画。"
       }
     },
     {
@@ -258,8 +258,8 @@
       "reader_question": "十年之后，希望财富为生活提供什么？",
       "cognitive_task": "回到开篇问题，强调财富是条件而不是唯一目标。",
       "article_layout": {
-        "placement": "inline",
-        "layout_type": "figure_or_scene",
+        "placement": "none",
+        "layout_type": "none",
         "caption": "",
         "alt_text": ""
       }
