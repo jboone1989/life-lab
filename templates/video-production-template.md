@@ -186,7 +186,12 @@ project/video/
   assets/
     generated/               # 原创情境图/概念图
     diagrams/                # 可编辑SVG/图表源
-  asset-manifest.csv         # 来源、作者/生成方式、许可、使用位置
+  content-map.json           # 文章内容单元与各媒介位置映射
+  visual-asset-manifest.json # 母资产、许可、哈希和派生文件登记
+  visual-assets/
+    masters/                  # 共享母图与可编辑图表源
+    derived/article/          # 文章裁切/导出版本
+    derived/video/            # 视频背景/图层版本
   pages/                     # 每页静态终态图及预览
   audio/                     # 实际音轨
   subtitles/                 # 实测时间码字幕
