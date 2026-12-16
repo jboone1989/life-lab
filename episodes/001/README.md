@@ -72,3 +72,11 @@
 - [更新后的图文审阅版](04-article-preview.md) 与 [HTML](04-article.html)：已接入两张共享照片和FIG-12。
 - [9个内容单元与媒介映射](project/shared-content/content-map.json)；[视频8页共享资产映射](project/ppt-demo-v2/shared-assets-page-map.json)；[更新后的renderer源码](project/ppt-demo-v2/source/render.py)。
 - 视频源码已接入共享资产，但旧Demo MP4没有重渲染，视频仍暂停；真实浏览器复测和独立视觉审查尚未完成。
+
+
+## R24 · 79秒视觉基准与完整图像盘点
+
+- 当前视觉基准为用户认可的79秒八页方案，不是旧98.66秒Demo。对应图像与全部候选图盘点见 [image-generation-inventory.md](project/shared-content/image-generation-inventory.md)。
+- 79秒逐页映射：[storyboard-79s-page-map.json](project/shared-content/storyboard-79s-page-map.json)。
+- 旧98.66秒视频页面映射已标记为过期；文章已落地的共享图片仍保留，但不能据此声称79秒版已完成共享素材整合。
+- 79秒总览是参考图，不是八张独立高清母图；逐页母素材恢复/制作、排版和验收尚未完成。视频仍暂停。
