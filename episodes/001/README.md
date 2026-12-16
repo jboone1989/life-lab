@@ -59,3 +59,8 @@
 ## R22 · PPT式视频 Demo v2
 
 出品人已认可 [Demo v2页面式视觉形式及实测记录](project/ppt-demo-v2/README.md)。后续获授权的视频制作使用 [通用生产模板](../../templates/video-production-template.md) 和 [机器可读分镜模板](../../templates/video-storyboard.template.json)。本次仅冻结页面式制作方法与视觉方向；全片制作仍暂缓，临时合成配音不作为正式音色。
+
+
+## R23 · 单一内容源与共享视觉资产回溯审计
+
+[共享内容与视觉资产盘点](project/shared-content/README.md)记录当前v2.0母稿、文章图像/知识图、Demo v2图像及其复用差异。当前直接共享母资产数为0；Demo照片尚未迁移到仓库。该目录包含机器可读的 [content-map.json](project/shared-content/content-map.json) 与 [asset-manifest.json](project/shared-content/asset-manifest.json)。这是审计草案，不改文章母稿、不恢复视频全片，也不代表图像已通过最终审美/许可验收。
