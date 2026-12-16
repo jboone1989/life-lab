@@ -46,14 +46,15 @@
         "other": []
       },
       "rights_status": "PENDING_TERMS_REVIEW",
-      "provenance_note": {
+      "provenance": {
         "source_type": "ai_generated",
         "tool_or_model": "",
         "generation_date": "",
         "prompt_record": "",
         "fictional_scene": true,
         "source_url_or_reference": ""
-      }
+      },
+      "sha256": ""
     }
   ]
 }
