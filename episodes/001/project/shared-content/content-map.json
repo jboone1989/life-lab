@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "episode_id": "001",
-  "status": "ARTICLE_ASSETS_APPLIED_VIDEO_MAPPING_SUPERSEDED",
+  "status": "ARTICLE_ASSETS_APPLIED_FULL_VIDEO_R18_MAPPED_RENDER_PENDING",
   "content_master": {
     "path": "episodes/001/04-article.md",
     "git_blob_sha": "2f6bdc4654e9dc3b85a8d973198585d7259ce569",
@@ -12,20 +12,24 @@
     {
       "unit_id": "U00",
       "article_heading": "开篇（H1之后、第一节之前）",
-      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_R18_MAPPED_RENDER_PENDING",
       "notes": "两个开篇图目前不同；Demo照片是文章开篇的候选共享素材。",
       "media_assets": {
         "article": [
           "IMG-001-01-HERO-REVIEW"
         ],
         "video": [
-          "IMG-001-01-HERO-REVIEW"
+          "IMG-001-01-HERO-REVIEW",
+          "ART-A02-STUDY",
+          "ART-A04-HOME"
         ],
         "other": []
       },
       "media_pages": {
         "video": [
-          1
+          "P01",
+          "P02",
+          "P26"
         ],
         "other": []
       },
@@ -36,12 +40,17 @@
         "layout_type": "cinematic_photo",
         "caption": "十年收入与家庭账目",
         "alt_text": "一名男子在家中查看账单与家庭资料。"
-      }
+      },
+      "full_video_r18_pages": [
+        "P01",
+        "P02",
+        "P26"
+      ]
     },
     {
       "unit_id": "U01",
       "article_heading": "一、先弄清楚，你究竟留下了什么",
-      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_R18_MAPPED_RENDER_PENDING",
       "notes": "Demo图表在render.py中程序绘制，没有复用文章FIG-08 SVG源。",
       "media_assets": {
         "article": [
@@ -50,14 +59,16 @@
         ],
         "video": [
           "CHART-FIG-12",
-          "CHART-FIG-08"
+          "CHART-FIG-08",
+          "CHART-FIG-09"
         ],
         "other": []
       },
       "media_pages": {
         "video": [
-          2,
-          3
+          "P03",
+          "P04",
+          "P05"
         ],
         "other": []
       },
@@ -68,12 +79,17 @@
         "layout_type": "editable_diagram",
         "caption": "同样收入，必要支出不同，十年储蓄相差36万元",
         "alt_text": "两人月收入均为一万元，十年累计储蓄分别为12万元和48万元。"
-      }
+      },
+      "full_video_r18_pages": [
+        "P03",
+        "P04",
+        "P05"
+      ]
     },
     {
       "unit_id": "U02",
       "article_heading": "二、有些财富差距，在工作开始以前就形成了",
-      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_R18_MAPPED_RENDER_PENDING",
       "notes": "可评估将Demo第4页照片作为文章同一章节的共享情境图。",
       "media_assets": {
         "article": [
@@ -86,7 +102,9 @@
       },
       "media_pages": {
         "video": [
-          4
+          "P06",
+          "P07",
+          "P08"
         ],
         "other": []
       },
@@ -97,12 +115,17 @@
         "layout_type": "cinematic_photo",
         "caption": "家庭支出与工作选择",
         "alt_text": "两名成年人在家中共同查看家庭文件。"
-      }
+      },
+      "full_video_r18_pages": [
+        "P06",
+        "P07",
+        "P08"
+      ]
     },
     {
       "unit_id": "U03",
       "article_heading": "三、你创造了多少价值，又能留下多少？",
-      "mapping_status": "ARTICLE_ONLY_IN_CURRENT_HTML",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_R18_MAPPED_RENDER_PENDING",
       "notes": "Demo v2短样片没有完整呈现本节论证，不能假定页面已覆盖。",
       "media_assets": {
         "article": [
@@ -111,11 +134,21 @@
           "CHART-FIG-04",
           "ART-A02-STUDY"
         ],
-        "video": [],
+        "video": [
+          "CHART-FIG-01",
+          "CHART-FIG-02",
+          "CHART-FIG-04"
+        ],
         "other": []
       },
       "media_pages": {
-        "video": [],
+        "video": [
+          "P09",
+          "P10",
+          "P11",
+          "P12",
+          "P13"
+        ],
         "other": []
       },
       "reader_question": "能力和努力如何转化为工资与实际回报？",
@@ -125,21 +158,33 @@
         "layout_type": "editorial_illustration",
         "caption": "周末的学习与工作选择",
         "alt_text": "一名男子在家中学习，概念插画。"
-      }
+      },
+      "full_video_r18_pages": [
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13"
+      ]
     },
     {
       "unit_id": "U04",
       "article_heading": "四、财富为什么会影响下一次赚钱的机会？",
-      "mapping_status": "VIDEO_ONLY_SAMPLE_PAGE",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_R18_MAPPED_RENDER_PENDING",
       "notes": "视频P05保留应急储蓄风险缓冲示意；当前文章没有语义相同的图表，不强行复用。",
       "media_assets": {
         "article": [],
-        "video": [],
+        "video": [
+          "CHART-FIG-09",
+          "ART-A04-HOME"
+        ],
         "other": []
       },
       "media_pages": {
         "video": [
-          5
+          "P14",
+          "P15",
+          "P16"
         ],
         "other": []
       },
@@ -150,12 +195,17 @@
         "layout_type": "none",
         "caption": "",
         "alt_text": ""
-      }
+      },
+      "full_video_r18_pages": [
+        "P14",
+        "P15",
+        "P16"
+      ]
     },
     {
       "unit_id": "U05",
       "article_heading": "五、AI真正能够改变的是哪些条件？",
-      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_R18_MAPPED_RENDER_PENDING",
       "notes": "图表源尚未共用；桌前人物照片与AI客服研究的语义匹配需要复核。 视频页7不再使用desk_reflection照片，改用文章FIG-06原始SVG，避免无关装饰并共用数据源。",
       "media_assets": {
         "article": [
@@ -163,13 +213,17 @@
           "ART-A04-HOME"
         ],
         "video": [
-          "CHART-FIG-06"
+          "ART-A02-STUDY",
+          "CHART-FIG-06",
+          "ART-A04-HOME"
         ],
         "other": []
       },
       "media_pages": {
         "video": [
-          7
+          "P17",
+          "P18",
+          "P19"
         ],
         "other": []
       },
@@ -180,12 +234,17 @@
         "layout_type": "editorial_illustration",
         "caption": "工作之外的生活",
         "alt_text": "一名男子回到家中与家人共进晚餐，概念插画。"
-      }
+      },
+      "full_video_r18_pages": [
+        "P17",
+        "P18",
+        "P19"
+      ]
     },
     {
       "unit_id": "U06",
       "article_heading": "六、把过去十年的问题放在一张图里",
-      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_R18_MAPPED_RENDER_PENDING",
       "notes": "Demo v2没有呈现完整五环节综合模型。",
       "media_assets": {
         "article": [
@@ -198,7 +257,8 @@
       },
       "media_pages": {
         "video": [
-          6
+          "P20",
+          "P21"
         ],
         "other": []
       },
@@ -209,12 +269,16 @@
         "layout_type": "editable_diagram",
         "caption": "财富如何影响下一次选择",
         "alt_text": "五环节经济回报模型及外部条件。"
-      }
+      },
+      "full_video_r18_pages": [
+        "P20",
+        "P21"
+      ]
     },
     {
       "unit_id": "U07",
       "article_heading": "七、下一百小时，应该用在哪里？",
-      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_R18_MAPPED_RENDER_PENDING",
       "notes": "Demo第8页是30天行动的简化摘要，不等于覆盖完整文章行动方案。",
       "media_assets": {
         "article": [
@@ -223,13 +287,18 @@
           "ART-A03-PROJECT"
         ],
         "video": [
+          "ART-A03-PROJECT",
+          "CHART-FIG-10",
           "CHART-FIG-11"
         ],
         "other": []
       },
       "media_pages": {
         "video": [
-          8
+          "P22",
+          "P23",
+          "P24",
+          "P25"
         ],
         "other": []
       },
@@ -240,19 +309,30 @@
         "layout_type": "editorial_illustration",
         "caption": "已有成果与下一次决定",
         "alt_text": "一名男子查看工作台上的项目图纸，概念插画。"
-      }
+      },
+      "full_video_r18_pages": [
+        "P22",
+        "P23",
+        "P24",
+        "P25"
+      ]
     },
     {
       "unit_id": "U08",
       "article_heading": "结语：十年之后，你希望留下什么？",
-      "mapping_status": "ARTICLE_ONLY",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_R18_MAPPED_RENDER_PENDING",
       "media_assets": {
         "article": [],
-        "video": [],
+        "video": [
+          "IMG-001-01-HERO-REVIEW",
+          "ART-A04-HOME"
+        ],
         "other": []
       },
       "media_pages": {
-        "video": [],
+        "video": [
+          "P26"
+        ],
         "other": []
       },
       "reader_question": "十年之后，希望财富为生活提供什么？",
@@ -262,7 +342,10 @@
         "layout_type": "none",
         "caption": "",
         "alt_text": ""
-      }
+      },
+      "full_video_r18_pages": [
+        "P26"
+      ]
     }
   ],
   "demo_v2": {
@@ -285,23 +368,48 @@
     "current_video_mp4_uses_canonical_diagrams": false,
     "planned_shared_asset_ids": [
       "IMG-001-01-HERO-REVIEW",
-      "IMG-001-02-COUPLE-BUDGET",
-      "CHART-FIG-06",
+      "ART-A02-STUDY",
+      "ART-A04-HOME",
+      "CHART-FIG-12",
       "CHART-FIG-08",
       "CHART-FIG-09",
-      "CHART-FIG-11",
-      "CHART-FIG-12"
+      "IMG-001-02-COUPLE-BUDGET",
+      "CHART-FIG-01",
+      "CHART-FIG-02",
+      "CHART-FIG-04",
+      "CHART-FIG-06",
+      "ART-A03-PROJECT",
+      "CHART-FIG-10",
+      "CHART-FIG-11"
     ],
     "old_demo_v2_used_photo_count": 3,
     "same_master_asset_overlap_in_current_rendered_outputs": 0,
-    "next_action": "Video source renderer and page map now reference the canonical photo masters and article SVG sources. Do not render while video is paused; after explicit authorization, render the 8-page sample, verify every asset ID/path/hash, inspect all pages and compare the MP4 to the current page map."
+    "next_action": "R18已建立26页完整分镜与共享资产映射；正式配音后锁定时长，出品人单独授权后再渲染，随后进行逐页视觉、事实、音画同步和完整观看验收。"
   },
-  "video_rebuild_status": "PENDING_VIDEO_AUTHORIZATION_AND_RENDER",
+  "video_rebuild_status": "R18_FULL_LENGTH_MAPPED_NOT_RENDERED",
   "video_mapping_superseded": {
     "previous_mapping": "episodes/001/project/ppt-demo-v2/shared-assets-page-map.json",
     "previous_archive": "life_lab_ppt_source_v2_4.zip",
     "previous_duration_seconds": 98.66,
     "superseded_by": "episodes/001/project/shared-content/storyboard-79s-page-map.json",
     "note": "Article asset mapping remains valid where paths and semantics match. The video page references in this content map belong to the older 98.66-second sample and must not be treated as the current 79-second storyboard."
+  },
+  "full_video_r18": {
+    "path": "episodes/001/project/full-video-r18/README.md",
+    "narration_path": "episodes/001/project/full-video-r18/05-narration.md",
+    "storyboard_path": "episodes/001/project/full-video-r18/06-storyboard.md",
+    "content_visual_map_path": "episodes/001/project/full-video-r18/content-visual-map.json",
+    "page_count": 26,
+    "estimated_runtime": "19:30",
+    "status": "FULL_LENGTH_DRAFT_NOT_RENDERED",
+    "coverage": "CURRENT_ARTICLE_V2.0_CORE_ARGUMENT_AND_EVIDENCE",
+    "note": "R18是当前文章v2.0的完整视频适配；正式时长须配音后锁定。"
+  },
+  "visual_reference_79s": {
+    "path": "episodes/001/project/shared-content/storyboard-79s-page-map.json",
+    "duration_seconds": 79,
+    "role": "VISUAL_DIRECTION_REFERENCE_ONLY",
+    "coverage": "NOT_FULL_ARTICLE_VIDEO",
+    "note": "79秒八页方案只作为视觉语言和构图参考，不是全片分镜或内容时长。"
   }
 }
