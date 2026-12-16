@@ -149,3 +149,22 @@ R10实渲染补充：8张1600px宽PNG已本地实际生成、解码；经间距�
 | 日期 | 决策 / 提案 | 理由及状态 |
 |---|---|---|
 | 2026-12-16 | 认可PPT式页面视频 Demo v2，并固化为可复用生产模板 | 出品人认可页面视觉形式；冻结页面优先、静态先行、旁白驱动动画的工作方式。仅确认样片形式，不代表正式全片、配音、独立审查、发布或商业效果通过；视频全片仍暂缓。 |
+
+
+## R23 · 单一内容源与共享视觉资产架构（2026-12-16）
+
+出品人同意将“文字稿按视觉内容单元组织，文章与视频共享同一批图片/图表母资产”的方案固化。已新增 [架构规范](templates/content-production-architecture.md)、[内容单元映射模板](templates/content-unit-map.template.json)、[视觉资产清单模板](templates/visual-asset-manifest.template.json)；更新长文骨架v1.1、视频生产模板、页级分镜JSON、production-standard v1.9、AGENTS和仓库README。
+
+### No.001回溯审计
+- 当前唯一完整内容母稿为 episodes/001/04-article.md v2.0，Git blob SHA 2f6bdc4654e9dc3b85a8d973198585d7259ce569。
+- 文章当前HTML引用4幅艺术图（A01–A04）及8幅可编辑SVG知识图；4幅艺术图源自2×2拼图裁切，宽约758px，仍需独立高分辨率美术审查。
+- Demo v2分镜使用3张独立情境图（1672×941），分别为hero_review、couple_budget、desk_reflection；它们目前仅存在于本次对话交付的ZIP附件中，没有迁移为仓库母文件。
+- Demo v2的知识图形由样片专用render.py程序绘制，没有复用文章现有SVG。因此当前文章与Demo v2直接共享的母资产数为0。Demo v2只验证页面视觉形式，不能宣称共享资产架构已经落地。
+- 机器可读盘点及待办见 [shared-content/README.md](episodes/001/project/shared-content/README.md)、[asset-manifest.json](episodes/001/project/shared-content/asset-manifest.json)、[content-map.json](episodes/001/project/shared-content/content-map.json)。
+
+### 执行边界
+本轮只固化架构并完成No.001资产盘点，没有更改04-article.md正文、替换图片、更新平台稿或恢复视频全片。后续如继续No.001图文，先审核Demo三张高分辨率照片能否替代/补充旧插画，再将获选母图持久化并统一ID；视频恢复制作时优先复用同一母图及文章SVG图表源。视频全片仍暂停，发布、付费及账号操作仍需另行授权。
+
+| 日期 | 决策 / 提案 | 理由及状态 |
+|---|---|---|
+| 2026-12-16 | 确认单一内容源 + 共享视觉资产 + 多媒介适配架构 | 用户同意固化；文章按视觉内容单元组织但保留完整长文，视频与文章共用同一母图/图表源，按媒介派生裁切与动画。No.001盘点发现当前直接共享母资产为0，需后续实际迁移和验证；不改变视频暂停及发布门禁。 |
