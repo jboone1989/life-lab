@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "NNN",
+  "assets": [
+    {
+      "asset_id": "IMG-NNN-001",
+      "asset_type": "scene_photo",
+      "status": "GENERATED",
+      "master": {
+        "path": "episodes/NNN/visual-assets/masters/IMG-NNN-001.png",
+        "format": "png",
+        "width": null,
+        "height": null,
+        "sha256": ""
+      },
+      "visual_purpose": "说明该图要帮助读者理解的具体处境或关系",
+      "alt_text": "准确描述画面中可见内容，不把推论写成事实",
+      "provenance": {
+        "source_type": "ai_generated",
+        "tool_or_model": "",
+        "generation_date": "",
+        "prompt_record": "",
+        "fictional_scene": true,
+        "source_url_or_reference": ""
+      },
+      "rights": {
+        "license_or_terms_reference": "",
+        "commercial_use_checked": false,
+        "review_status": "PENDING"
+      },
+      "evidence_ids": [],
+      "content_unit_ids": [],
+      "usage": {
+        "article": [],
+        "video": [],
+        "other": []
+      },
+      "derivatives": [
+        {
+          "target": "article",
+          "path": "episodes/NNN/visual-assets/derived/article/IMG-NNN-001.webp",
+          "width": null,
+          "height": null,
+          "crop_or_transform": "",
+          "derived_from_master_sha256": "",
+          "sha256": ""
+        },
+        {
+          "target": "video",
+          "path": "episodes/NNN/visual-assets/derived/video/IMG-NNN-001.png",
+          "width": null,
+          "height": null,
+          "crop_or_transform": "",
+          "derived_from_master_sha256": "",
+          "sha256": ""
+        }
+      ],
+      "reuse_policy": "Reuse the same master across media when the visual purpose fits; derive media-specific crops instead of generating near-duplicates."
+    }
+  ]
+}
