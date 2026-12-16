@@ -179,30 +179,28 @@ Demo v2 的720p/24fps/22.05kHz参数仅记录样片实况，不覆盖正式规�
 复制以下结构到当期项目目录，填写后再开始制作：
 
 ```text
-project/video/
-  README.md                 # 输入版本、制作状态、决策和复现说明
-  page-spec.json            # 按 video-storyboard.template.json 填写
-  narration.md              # 逐页旁白，标注母稿来源
-  assets/
-    generated/               # 原创情境图/概念图
-    diagrams/                # 可编辑SVG/图表源
-  content-map.json           # 文章内容单元与各媒介位置映射
-  visual-asset-manifest.json # 母资产、许可、哈希和派生文件登记
+episodes/NNN/
+  content-map.json            # 文章内容单元与各媒介位置映射
   visual-assets/
-    masters/                  # 共享母图与可编辑图表源
-    derived/article/          # 文章裁切/导出版本
-    derived/video/            # 视频背景/图层版本
-  pages/                     # 每页静态终态图及预览
-  audio/                     # 实际音轨
-  subtitles/                 # 实测时间码字幕
-  output/
-    episode.mp4
-    thumbnail.png
-    description.md
-    chapters.txt
-    qa.md
-  render/                    # 时间轴、渲染配置和日志
-```
+    manifest.json             # 共享母资产、许可、哈希和派生文件登记
+    masters/                  # 共享母图与可编辑图表源（大文件用持久存储/LFS）
+    derived/
+      article/                # 文章裁切/导出版本
+      video/                  # 视频背景/图层版本
+  project/video/
+    README.md                 # 输入版本、制作状态、决策和复现说明
+    page-spec.json            # 按 video-storyboard.template.json 填写
+    narration.md              # 逐页旁白，标注母稿来源
+    pages/                    # 每页静态终态图及预览
+    audio/                    # 实际音轨
+    subtitles/                # 实测时间码字幕
+    output/
+      episode.mp4
+      thumbnail.png
+      description.md
+      chapters.txt
+      qa.md
+    render/                   # 时间轴、渲染配置和日志
 
 ## 7. 明确禁止
 
