@@ -164,6 +164,8 @@
       "CHART-FIG-09",
       "CHART-FIG-11",
       "CHART-FIG-12"
-    ]
+    ],
+    "required_environment_variable": "LIFELAB_ALLOW_VIDEO_RENDER=1",
+    "note": "Both execute_render=true in this JSON and LIFELAB_ALLOW_VIDEO_RENDER=1 are required. Keep both disabled until explicit producer authorization."
   }
 }
