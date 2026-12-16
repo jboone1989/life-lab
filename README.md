@@ -16,7 +16,7 @@
 
 ## 当前唯一优先任务
 
-No.001 最新文字 v2.0：先阅读 [HTML](episodes/001/04-article.html) 与 [母稿](episodes/001/04-article.md)，[长文骨架](templates/article-skeleton.md)作为下期默认执行规格。旧平台发行包冻结，待新文稿审阅及同步；视频暂缓。
+No.001 最新文字 v2.0：先阅读 [HTML](episodes/001/04-article.html) 与 [母稿](episodes/001/04-article.md)，[长文骨架](templates/article-skeleton.md)作为下期默认执行规格。旧平台发行包冻结，待新文稿审阅及同步。2026-12-16，出品人认可 [PPT式视频 Demo v2](episodes/001/project/ppt-demo-v2/README.md) 的页面视觉形式；[视频生产模板](templates/video-production-template.md)已固化，但全片制作仍暂缓，不把样片认可视为发布授权。
 
 仓库提交代表资产已保存，不代表内容质量通过、视频完成、已发布或商业成功。
 
@@ -30,3 +30,6 @@ No.001 最新文字 v2.0：先阅读 [HTML](episodes/001/04-article.html) 与 [�
 
 
 12. [可复用长文骨架](templates/article-skeleton.md)：R21默认创作规格，复用R01–R06/R19与既有叙事原则，不替代当期事实研究。
+
+
+13. [PPT式知识视频生产模板](templates/video-production-template.md) 与 [页级分镜数据模板](templates/video-storyboard.template.json)：以No.001 Demo v2为视觉参考，页面数和动画按内容决定；[样片实测与边界](episodes/001/project/ppt-demo-v2/README.md)。
