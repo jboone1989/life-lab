@@ -13,7 +13,6 @@
     "planned_shared_master_ids": [
       "IMG-001-01-HERO-REVIEW",
       "ART-A02-STUDY",
-      "ART-A04-HOME",
       "CHART-FIG-12",
       "CHART-FIG-08",
       "CHART-FIG-09",
@@ -22,12 +21,13 @@
       "CHART-FIG-02",
       "CHART-FIG-04",
       "CHART-FIG-06",
+      "ART-A04-HOME",
       "ART-A03-PROJECT",
       "CHART-FIG-10",
       "CHART-FIG-11"
     ],
     "current_video_render_uses_canonical_masters": false,
-    "note": "R18 now maps the article's existing photos, illustrations and editable SVG diagrams to a 26-page full-length video draft. Current video MP4 has not been rendered; current shared rendered-output count remains zero."
+    "note": "R18 maps the article's existing 14 visual elements to 26 full-length video pages. Planned reuse includes the two canonical photo masters, three editorial illustrations and nine editable SVG charts; the video has not yet been rendered."
   },
   "excluded_archive_candidates": [
     {
@@ -99,12 +99,11 @@
         "video": [
           "episodes/001/project/full-video-r18/06-storyboard.md#P01",
           "episodes/001/project/full-video-r18/06-storyboard.md#P02",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P26",
           "episodes/001/project/full-video-r18/06-storyboard.md#P26"
         ]
       },
       "derivatives": [],
-      "notes": "Current article opening master. It is only a candidate for the 79-second P01 visual; do not assume it is the final approved page master. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA.",
+      "notes": "Current article opening master. It is only a candidate for the 79-second P01 visual; do not assume it is the final approved page master. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA.",
       "candidate_usage": {
         "video": [
           "79s storyboard P01; visual match must be reviewed before approval"
@@ -156,7 +155,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "Current article section-2 master. The superseded 98.66-second P04 mapping does not carry over to the 79-second storyboard. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA.",
+      "notes": "Current article section-2 master. The superseded 98.66-second P04 mapping does not carry over to the 79-second storyboard. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA.",
       "candidate_usage": {
         "video": []
       }
@@ -230,15 +229,11 @@
       "planned_usage": {
         "video": [
           "episodes/001/project/full-video-r18/06-storyboard.md#P01",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P02",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P26",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P17",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P18",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P19"
+          "episodes/001/project/full-video-r18/06-storyboard.md#P02"
         ]
       },
       "derivatives": [],
-      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "ART-A03-PROJECT",
@@ -281,7 +276,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "ART-A04-HOME",
@@ -317,20 +312,13 @@
       },
       "planned_usage": {
         "video": [
-          "episodes/001/project/full-video-r18/06-storyboard.md#P01",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P02",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P26",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P14",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P15",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P16",
           "episodes/001/project/full-video-r18/06-storyboard.md#P17",
           "episodes/001/project/full-video-r18/06-storyboard.md#P18",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P19",
-          "episodes/001/project/full-video-r18/06-storyboard.md#P26"
+          "episodes/001/project/full-video-r18/06-storyboard.md#P19"
         ]
       },
       "derivatives": [],
-      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-01",
@@ -373,7 +361,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-02",
@@ -417,7 +405,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-04",
@@ -458,7 +446,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-06",
@@ -499,7 +487,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-08",
@@ -541,7 +529,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-09",
@@ -590,7 +578,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-10",
@@ -632,7 +620,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-11",
@@ -674,7 +662,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     },
     {
       "asset_id": "CHART-FIG-12",
@@ -713,7 +701,7 @@
         ]
       },
       "derivatives": [],
-      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。 R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA. R18 full-length video pages mapped; actual MP4 reuse remains pending render and QA."
     }
   ],
   "superseded_video_plan": {
