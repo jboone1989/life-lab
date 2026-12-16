@@ -54,3 +54,8 @@
 
 ## R21 最新 v2.0
 [HTML阅读版](04-article.html)、[母稿](04-article.md)、[工作表](worksheet.html)、[整改核对](R21-review.md)。[复用骨架](../../templates/article-skeleton.md)作为后续文章默认规格。旧发布包仍冻结，视频暂缓。
+
+
+## R22 · PPT式视频 Demo v2
+
+出品人已认可 [Demo v2页面式视觉形式及实测记录](project/ppt-demo-v2/README.md)。后续获授权的视频制作使用 [通用生产模板](../../../templates/video-production-template.md) 和 [机器可读分镜模板](../../../templates/video-storyboard.template.json)。本次仅冻结页面式制作方法与视觉方向；全片制作仍暂缓，临时合成配音不作为正式音色。
