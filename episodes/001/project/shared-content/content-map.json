@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "001",
+  "status": "DRAFT_AUDIT_ONLY_NOT_PRODUCTION_LOCKED",
+  "content_master": {
+    "path": "episodes/001/04-article.md",
+    "git_blob_sha": "2f6bdc4654e9dc3b85a8d973198585d7259ce569",
+    "version": "v2.0"
+  },
+  "asset_manifest_path": "episodes/001/project/shared-content/asset-manifest.json",
+  "units": [
+    {
+      "unit_id": "U00",
+      "article_heading": "开篇（H1之后、第一节之前）",
+      "article_asset_ids": [
+        "ART-A01-CROSSROADS"
+      ],
+      "demo_v2_page_ids": [
+        1
+      ],
+      "demo_v2_asset_ids": [
+        "DEMO-PHOTO-HERO-REVIEW"
+      ],
+      "mapping_status": "DRAFT",
+      "notes": "两个开篇图目前不同；Demo照片是文章开篇的候选共享素材。"
+    },
+    {
+      "unit_id": "U01",
+      "article_heading": "一、先弄清楚，你究竟留下了什么",
+      "article_asset_ids": [
+        "CHART-FIG-08"
+      ],
+      "demo_v2_page_ids": [
+        2,
+        3
+      ],
+      "demo_v2_asset_ids": [],
+      "mapping_status": "DRAFT",
+      "notes": "Demo图表在render.py中程序绘制，没有复用文章FIG-08 SVG源。"
+    },
+    {
+      "unit_id": "U02",
+      "article_heading": "二、有些财富差距，在工作开始以前就形成了",
+      "article_asset_ids": [],
+      "demo_v2_page_ids": [
+        4
+      ],
+      "demo_v2_asset_ids": [
+        "DEMO-PHOTO-COUPLE-BUDGET"
+      ],
+      "mapping_status": "DRAFT",
+      "notes": "可评估将Demo第4页照片作为文章同一章节的共享情境图。"
+    },
+    {
+      "unit_id": "U03",
+      "article_heading": "三、你创造了多少价值，又能留下多少？",
+      "article_asset_ids": [
+        "CHART-FIG-01",
+        "CHART-FIG-02",
+        "CHART-FIG-04",
+        "ART-A02-STUDY"
+      ],
+      "demo_v2_page_ids": [],
+      "demo_v2_asset_ids": [],
+      "mapping_status": "ARTICLE_ONLY_IN_CURRENT_HTML",
+      "notes": "Demo v2短样片没有完整呈现本节论证，不能假定页面已覆盖。"
+    },
+    {
+      "unit_id": "U04",
+      "article_heading": "四、财富为什么会影响下一次赚钱的机会？",
+      "article_asset_ids": [],
+      "demo_v2_page_ids": [
+        5,
+        6
+      ],
+      "demo_v2_asset_ids": [],
+      "mapping_status": "DRAFT",
+      "notes": "Demo第5、6页是本节部分概念的简化呈现；完整视频覆盖尚未设计。"
+    },
+    {
+      "unit_id": "U05",
+      "article_heading": "五、AI真正能够改变的是哪些条件？",
+      "article_asset_ids": [
+        "CHART-FIG-06",
+        "ART-A04-HOME"
+      ],
+      "demo_v2_page_ids": [
+        7
+      ],
+      "demo_v2_asset_ids": [
+        "DEMO-PHOTO-DESK-REFLECTION"
+      ],
+      "mapping_status": "DRAFT",
+      "notes": "图表源尚未共用；桌前人物照片与AI客服研究的语义匹配需要复核。"
+    },
+    {
+      "unit_id": "U06",
+      "article_heading": "六、把过去十年的问题放在一张图里",
+      "article_asset_ids": [
+        "CHART-FIG-09"
+      ],
+      "demo_v2_page_ids": [],
+      "demo_v2_asset_ids": [],
+      "mapping_status": "ARTICLE_ONLY_IN_CURRENT_HTML",
+      "notes": "Demo v2没有呈现完整五环节综合模型。"
+    },
+    {
+      "unit_id": "U07",
+      "article_heading": "七、下一百小时，应该用在哪里？",
+      "article_asset_ids": [
+        "ART-A03-PROJECT",
+        "CHART-FIG-10",
+        "CHART-FIG-11"
+      ],
+      "demo_v2_page_ids": [
+        8
+      ],
+      "demo_v2_asset_ids": [],
+      "mapping_status": "DRAFT",
+      "notes": "Demo第8页是30天行动的简化摘要，不等于覆盖完整文章行动方案。"
+    },
+    {
+      "unit_id": "U08",
+      "article_heading": "结语：十年之后，你希望留下什么？",
+      "article_asset_ids": [],
+      "demo_v2_page_ids": [],
+      "demo_v2_asset_ids": [],
+      "mapping_status": "ARTICLE_ONLY"
+    }
+  ],
+  "demo_v2": {
+    "source_archive": "life_lab_ppt_source_v2.zip",
+    "duration_seconds": 98.753424,
+    "page_count": 8,
+    "coverage": "PARTIAL_SAMPLE_NOT_FULL_ARTICLE_VIDEO",
+    "note": "样片复用同一篇文章的主题和部分论证，但没有覆盖全文；不能将其当作完整视频分镜。"
+  },
+  "reconciliation": {
+    "current_shared_asset_ids": [],
+    "current_article_art_count": 4,
+    "current_article_editable_diagram_count": 8,
+    "current_demo_used_photo_count": 3,
+    "same_master_asset_overlap_count": 0,
+    "next_action": "在后续文章图文更新或视频任务获授权恢复时，先审查Demo照片候选，再确定真正跨媒介共享的母资产ID；图表应优先复用文章SVG源并从同一源制作视频动画。"
+  }
+}
