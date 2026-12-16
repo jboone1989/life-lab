@@ -1,25 +1,25 @@
 {
   "schema_version": "1.0",
   "episode_id": "001",
-  "status": "DRAFT_AUDIT_ONLY_NOT_PRODUCTION_LOCKED",
+  "status": "ARTICLE_ASSETS_APPLIED_VIDEO_REBUILD_PENDING",
   "content_master": {
     "path": "episodes/001/04-article.md",
     "git_blob_sha": "2f6bdc4654e9dc3b85a8d973198585d7259ce569",
     "version": "v2.0"
   },
-  "asset_manifest_path": "episodes/001/project/shared-content/asset-manifest.json",
+  "asset_manifest_path": "episodes/001/visual-assets/manifest.json",
   "units": [
     {
       "unit_id": "U00",
       "article_heading": "开篇（H1之后、第一节之前）",
-      "mapping_status": "DRAFT",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
       "notes": "两个开篇图目前不同；Demo照片是文章开篇的候选共享素材。",
       "media_assets": {
         "article": [
-          "ART-A01-CROSSROADS"
+          "IMG-001-01-HERO-REVIEW"
         ],
         "video": [
-          "DEMO-PHOTO-HERO-REVIEW"
+          "IMG-001-01-HERO-REVIEW"
         ],
         "other": []
       },
@@ -28,18 +28,30 @@
           1
         ],
         "other": []
+      },
+      "reader_question": "十年收入为什么没有变成同等规模的财富？",
+      "cognitive_task": "建立读者问题并把抽象财富问题落到家庭财务情境。",
+      "article_layout": {
+        "placement": "opening_scene",
+        "layout_type": "cinematic_photo",
+        "caption": "十年收入与家庭账目",
+        "alt_text": "一名男子在家中查看账单与家庭资料。"
       }
     },
     {
       "unit_id": "U01",
       "article_heading": "一、先弄清楚，你究竟留下了什么",
-      "mapping_status": "DRAFT",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
       "notes": "Demo图表在render.py中程序绘制，没有复用文章FIG-08 SVG源。",
       "media_assets": {
         "article": [
+          "CHART-FIG-12",
           "CHART-FIG-08"
         ],
-        "video": [],
+        "video": [
+          "CHART-FIG-12",
+          "CHART-FIG-08"
+        ],
         "other": []
       },
       "media_pages": {
@@ -48,17 +60,27 @@
           3
         ],
         "other": []
+      },
+      "reader_question": "同样收入的人，为什么十年后留下的储蓄不同？",
+      "cognitive_task": "区分收入、支出、累计储蓄和净财富，并展示简化算例。",
+      "article_layout": {
+        "placement": "after_savings_comparison_and_net_wealth_explanation",
+        "layout_type": "editable_diagram",
+        "caption": "同样收入，必要支出不同，十年储蓄相差36万元",
+        "alt_text": "两人月收入均为一万元，十年累计储蓄分别为12万元和48万元。"
       }
     },
     {
       "unit_id": "U02",
       "article_heading": "二、有些财富差距，在工作开始以前就形成了",
-      "mapping_status": "DRAFT",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
       "notes": "可评估将Demo第4页照片作为文章同一章节的共享情境图。",
       "media_assets": {
-        "article": [],
+        "article": [
+          "IMG-001-02-COUPLE-BUDGET"
+        ],
         "video": [
-          "DEMO-PHOTO-COUPLE-BUDGET"
+          "IMG-001-02-COUPLE-BUDGET"
         ],
         "other": []
       },
@@ -67,6 +89,14 @@
           4
         ],
         "other": []
+      },
+      "reader_question": "工作开始以前形成的条件，怎样影响能承担的选择？",
+      "cognitive_task": "把家庭责任、必要支出和短期降薪风险具体化。",
+      "article_layout": {
+        "placement": "after_first_paragraph",
+        "layout_type": "cinematic_photo",
+        "caption": "家庭支出与工作选择",
+        "alt_text": "两名成年人在家中共同查看家庭文件。"
       }
     },
     {
@@ -87,6 +117,14 @@
       "media_pages": {
         "video": [],
         "other": []
+      },
+      "reader_question": "能力和努力如何转化为工资与实际回报？",
+      "cognitive_task": "展示工资谈判、企业工资效应和两种反馈。",
+      "article_layout": {
+        "placement": "inline",
+        "layout_type": "figure_or_scene",
+        "caption": "",
+        "alt_text": ""
       }
     },
     {
@@ -101,24 +139,31 @@
       },
       "media_pages": {
         "video": [
-          5,
-          6
+          5
         ],
         "other": []
+      },
+      "reader_question": "财富差距为什么会改变下一次面对风险时的选择？",
+      "cognitive_task": "说明应急储蓄提供选择空间，但不保证更好的工作结果。",
+      "article_layout": {
+        "placement": "inline",
+        "layout_type": "figure_or_scene",
+        "caption": "",
+        "alt_text": ""
       }
     },
     {
       "unit_id": "U05",
       "article_heading": "五、AI真正能够改变的是哪些条件？",
-      "mapping_status": "DRAFT",
-      "notes": "图表源尚未共用；桌前人物照片与AI客服研究的语义匹配需要复核。",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
+      "notes": "图表源尚未共用；桌前人物照片与AI客服研究的语义匹配需要复核。 视频页7不再使用desk_reflection照片，改用文章FIG-06原始SVG，避免无关装饰并共用数据源。",
       "media_assets": {
         "article": [
           "CHART-FIG-06",
           "ART-A04-HOME"
         ],
         "video": [
-          "DEMO-PHOTO-DESK-REFLECTION"
+          "CHART-FIG-06"
         ],
         "other": []
       },
@@ -127,37 +172,59 @@
           7
         ],
         "other": []
+      },
+      "reader_question": "AI提高工作产出，是否必然提高个人收入？",
+      "cognitive_task": "区分生产率、工资和时间收益；保留研究测量边界。",
+      "article_layout": {
+        "placement": "inline",
+        "layout_type": "figure_or_scene",
+        "caption": "",
+        "alt_text": ""
       }
     },
     {
       "unit_id": "U06",
       "article_heading": "六、把过去十年的问题放在一张图里",
-      "mapping_status": "ARTICLE_ONLY_IN_CURRENT_HTML",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
       "notes": "Demo v2没有呈现完整五环节综合模型。",
       "media_assets": {
         "article": [
           "CHART-FIG-09"
         ],
-        "video": [],
+        "video": [
+          "CHART-FIG-09"
+        ],
         "other": []
       },
       "media_pages": {
-        "video": [],
+        "video": [
+          6
+        ],
         "other": []
+      },
+      "reader_question": "怎样把起点、劳动回报、财富积累和下一次选择放在一个模型里？",
+      "cognitive_task": "用综合图解释五环节与外部约束，避免把它误当成确定性公式。",
+      "article_layout": {
+        "placement": "inline",
+        "layout_type": "figure_or_scene",
+        "caption": "",
+        "alt_text": ""
       }
     },
     {
       "unit_id": "U07",
       "article_heading": "七、下一百小时，应该用在哪里？",
-      "mapping_status": "DRAFT",
+      "mapping_status": "ARTICLE_APPLIED_VIDEO_REBUILD_PENDING",
       "notes": "Demo第8页是30天行动的简化摘要，不等于覆盖完整文章行动方案。",
       "media_assets": {
         "article": [
-          "ART-A03-PROJECT",
           "CHART-FIG-10",
+          "CHART-FIG-11",
+          "ART-A03-PROJECT"
+        ],
+        "video": [
           "CHART-FIG-11"
         ],
-        "video": [],
         "other": []
       },
       "media_pages": {
@@ -165,6 +232,14 @@
           8
         ],
         "other": []
+      },
+      "reader_question": "接下来30天怎样验证真正的瓶颈？",
+      "cognitive_task": "把调查、尝试和停止条件组织成有边界的行动试验。",
+      "article_layout": {
+        "placement": "inline",
+        "layout_type": "figure_or_scene",
+        "caption": "",
+        "alt_text": ""
       }
     },
     {
@@ -179,6 +254,14 @@
       "media_pages": {
         "video": [],
         "other": []
+      },
+      "reader_question": "十年之后，希望财富为生活提供什么？",
+      "cognitive_task": "回到开篇问题，强调财富是条件而不是唯一目标。",
+      "article_layout": {
+        "placement": "inline",
+        "layout_type": "figure_or_scene",
+        "caption": "",
+        "alt_text": ""
       }
     }
   ],
@@ -188,7 +271,8 @@
     "page_count": 8,
     "coverage": "PARTIAL_SAMPLE_NOT_FULL_ARTICLE_VIDEO",
     "note": "样片复用同一篇文章的主题和部分论证，但没有覆盖全文；不能将其当作完整视频分镜。",
-    "page_reference_note": "各内容单元 media_pages.video 数组中的编号，仅指本次8页Demo v2样片页码；不是完整视频分镜，也不代表全文覆盖。"
+    "page_reference_note": "media_pages.video 是下一版共享资产重建目标页码；旧Demo v2 MP4尚未重渲染。",
+    "shared_asset_source": "episodes/001/visual-assets/manifest.json"
   },
   "reconciliation": {
     "current_shared_asset_ids": [],
@@ -197,5 +281,6 @@
     "current_demo_used_photo_count": 3,
     "same_master_asset_overlap_count": 0,
     "next_action": "在后续文章图文更新或视频任务获授权恢复时，先审查Demo照片候选，再确定真正跨媒介共享的母资产ID；图表应优先复用文章SVG源并从同一源制作视频动画。"
-  }
+  },
+  "video_rebuild_status": "PENDING_VIDEO_AUTHORIZATION_AND_RENDER"
 }
