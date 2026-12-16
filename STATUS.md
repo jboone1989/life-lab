@@ -108,6 +108,9 @@ R10实渲染补充：8张1600px宽PNG已本地实际生成、解码；经间距�
 ## R15 · 语音制作任务交接
 出品人要求执行智能体负责制作，主编负责样品审查。已固化[执行Spec](episodes/001/project/reference-study-r13/R15-executor-spec.md)，保留R14代码与R13视觉基线，明确四模型同文试音、商用许可、硬件降级、WAV合同、实际视频及可下载交付、独立试听门槛。LivingRuntime list_agents/list_projects均内部失败，未成功启动任何执行智能体；状态READY_FOR_EXECUTOR，尚无新音频或视频，不宣称派发/制作完成。
 
+## R15 执行完成（2026-12-15，制作执行智能体实际产出）
+Windows 11 本机 CPU（无 NVIDIA）完成四模型同文试音，四段旁白经 FunASR paraformer-zh 转写核验全部逐字一致：Kokoro sid=58（29.19s，≈43s推理）、Qwen3-TTS VoiceDesign（27.04s，≈13min）、VoxCPM2 VoiceDesign+seed（23.04s，≈19.7min；发现并修复全角括号描述被朗读缺陷）、CosyVoice3 合成参考 zero-shot（29.60s，≈5.5min；torch 依赖矩阵实测 2.15 退化生成/2.3.1 缺 flex_attention/2.5.1 可用）。全部 Apache-2.0 许可出处逐模型登记；48kHz 单声道 PCM16 合同+manifest 重签+raw 原始无损齐备。两部换声视频（Kokoro 33.5s、Qwen 31.3s，R13 画面不动，实测 -14.80/-14.58 LUFS、TP≤-1.19，全片解码通过）。盲听包 auditions/B.wav（四块统一≈-16.3 LUFS）与独立映射 review-key.md 就绪。[交付清单与缺失说明](episodes/001/project/reference-study-r13/R15-voice-review/README.md)。缺失如实标注：基线 eSpeak A 组与原 R13 MP4 本机不可得（espeak-ng 抽取版段错误）。源码/报告入分支 feat/r15-neural-voice-samples 提 PR，二进制不入库（ZIP 本机交付 23,895,274 字节，SHA256 84190a693337a8df147d987d8eb8cf70cb4b23ee289054c2f3c06dc4592ca98a）。执行智能体无听音能力，未做任何音质评价；待主编盲听选型、出品人确认正式音色，不构成 G5 通过。
+
 
 ## R16 · 不依赖配音的全片文稿同步
 出品人报告已在主机执行此前命令，尚未收到实际R15样品/回执。并行完成 [R16候选旁白、分镜、结构核验](episodes/001/project/full-video-r16/README.md)：13场、41段、3818汉字，覆盖母稿13条参考来源；针对旧旁白与文章v1.7版本漂移的九组差异，恢复报价案例、培训、AI收入证据、信息价值、20分钟行动和全工时试单。保留原05/06/timeline、R15四段文本及原发行包，候选为DRAFT，未实际配音、独立审查、制作新画面或发布；正式全片仍暂停。

@@ -1,0 +1,4 @@
+# Generated media stays out of git per R15 spec (delivery via local ZIP/Library).
+*.wav
+*.mp4
+*.zip

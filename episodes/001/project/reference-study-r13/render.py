@@ -14,7 +14,7 @@ if voice_dir:
 else: P.mkdir(parents=True,exist_ok=True)
 W,H=1280,720; FPS=30
 PAPER='#f7f2e7'; INK='#253b3b'; TEAL='#286d63'; RUST='#a44c31'; GRAY='#6b7772'; TAN='#dfc5a0'; PALE='#e3e9dd'; WHITE='#fffaf1'
-FONT='/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc'; BOLD='/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'
+FONT=os.environ.get('LIFE_LAB_FONT_REGULAR','/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc'); BOLD=os.environ.get('LIFE_LAB_FONT_BOLD','/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc')
 fonts={}
 def font(n,b=False):
  k=(n,b)

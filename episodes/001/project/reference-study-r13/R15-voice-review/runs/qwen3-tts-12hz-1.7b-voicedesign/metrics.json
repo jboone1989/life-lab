@@ -1,0 +1,49 @@
+{
+  "model": "Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "revision": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign (via ModelScope Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign)",
+  "seed": null,
+  "control": "from runner manifest: instruct-based voice design, language=Chinese, fp32 CPU",
+  "weights_sha256": "model.safetensors=391e8db219f292c515297cdceeb43e4eae67cdde35fa57e79a6a8a532fca0522",
+  "runner_engine": "Qwen3-TTS/0.1.1",
+  "runner_package_version": null,
+  "sid": null,
+  "speed": 1.0,
+  "hardware": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "machine": "AMD64",
+    "gpu": "Intel Arc Graphics (integrated; CPU inference)"
+  },
+  "scenes": [
+    {
+      "scene": 0,
+      "seconds": 5.92,
+      "elapsed_seconds": 192.43799999996554,
+      "raw_sha256": "c492b0204103024f34e3c62f1d874cd2a52cce9486073645ae8b16ff93461567",
+      "processed_sha256": "373cd7963c1106e3cc73fe6015a98abc72048c7d3e580fcee64b49b4cda54cd9"
+    },
+    {
+      "scene": 1,
+      "seconds": 6.72,
+      "elapsed_seconds": 134.95300000003772,
+      "raw_sha256": "4fb0041fb39636f3d71eefcf5a067d40b154f76ff190d7ce2cb020ce77f369eb",
+      "processed_sha256": "b0da3d95853e71e6760a2919b52ed5aecc395c48e0f6912ffcf6a39effce1c86"
+    },
+    {
+      "scene": 2,
+      "seconds": 6.0,
+      "elapsed_seconds": 122.48399999999674,
+      "raw_sha256": "5c448de670e66ff7f4c364b86bec0fb791f1596f2cf9a577ae5fd15226a763c4",
+      "processed_sha256": "7ae642bdf59a0976e48743932b6085b2bd659e602d09f4ab7da2f387b79e4d9e"
+    },
+    {
+      "scene": 3,
+      "seconds": 8.4,
+      "elapsed_seconds": 339.9219999999623,
+      "raw_sha256": "57928d77bd6315afe02018dc001d100d6d35eb305703dbfe33b4ebe4fdaf4000",
+      "processed_sha256": "a9da05a788bc38ea7393f3c6576301c3a256ef91f8014ba8c65185e559034792"
+    }
+  ],
+  "total_seconds": 27.04,
+  "deliverable": "48kHz mono PCM16, resampled from raw; no loudness processing"
+}

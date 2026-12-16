@@ -1,0 +1,29 @@
+# Qwen3-TTS run.log（实际执行记录，2026-12-15）
+
+环境：Windows 11 家庭中文版，Python 3.11.9（隔离 venv D:\r15-work\venv），无 NVIDIA GPU（Intel Arc 核显，CPU 推理 fp32），32GB RAM。qwen-tts 0.1.1，torch 2.15.0+cpu，transformers 5.27.1。权重经 ModelScope 下载（HuggingFace CDN 在本网络环境下大文件传输停滞），加载后 sha256 已记入 metrics.json。
+
+实际命令（工作目录 episodes/001/project/reference-study-r13，脚本见 reproduce/generate_qwen_tts.py）：
+
+1. 首段试音：
+   python generate_qwen_tts.py --model-dir D:/r15-work/models/Qwen3-TTS-VD-ms --out D:/r15-work/gen/qwen-tts-audition --audition
+   输出：scene 0，5.92 秒，24000 Hz，推理 163.7 秒，模型加载 13.5 秒。
+
+2. 完整四段：
+   python generate_qwen_tts.py --model-dir D:/r15-work/models/Qwen3-TTS-VD-ms --out D:/r15-work/gen/qwen-tts-full
+   输出（stdout 即 voice-manifest.json）：
+   - scene 0：5.92 秒音频，推理 192.4 秒
+   - scene 1：6.72 秒音频，推理 135.0 秒
+   - scene 2：6.00 秒音频，推理 122.5 秒
+   - scene 3：8.40 秒音频，推理 339.9 秒
+   合计 27.04 秒音频，CPU 推理共约 790 秒。
+
+运行期实际警告（逐字记录）：
+- "SoX could not be found! ..."（torchaudio 运行期提示；未影响生成，四段均产出有效 WAV）
+- "flash-attn is not installed. Will only run the manual PyTorch version."（CPU 无影响）
+- "Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation."（常规提示）
+
+控制指令：instruct="沉稳自然的成年男声，吐字清晰，语速适中，口语化，像有经验的讲述者"，language=Chinese，dtype=float32，device=cpu；VoiceDesign 模式无 seed 参数暴露（未宣称逐字节可复现）。
+
+适配：raw 24 kHz WAV 经 FFmpeg 重采样为 48 kHz 单声道 PCM16，manifest 重签（reproduce/prepare_voice_run.py；raw_sha256 字段保留原哈希）。响度未做任何处理。
+
+客观观察：silencedetect（-35dB/0.4s）显示 scene 0 在 1.99–2.99 秒有 1.0 秒句内停顿（对应"两个小时。"句号），其余连续；四段总时长 27.04 秒，与 Kokoro（29.19 秒）同量级。

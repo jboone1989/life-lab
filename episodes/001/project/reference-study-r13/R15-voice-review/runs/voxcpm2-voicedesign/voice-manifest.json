@@ -1,0 +1,49 @@
+{
+  "engine": "VoxCPM2/VoxCPM-py 2.0.3",
+  "model": "VoxCPM2 (2B, Voice Design)",
+  "revision": "https://huggingface.co/openbmb/VoxCPM2 (via ModelScope OpenBMB/VoxCPM2); code github.com/OpenBMB/VoxCPM @ main, wheel voxcpm==2.0.3",
+  "seed": null,
+  "control": "from runner manifest: voice_design ASCII-paren description, cfg=2.0, timesteps=10, torch.manual_seed(42) per segment",
+  "sid": null,
+  "speed": 1.0,
+  "audition": false,
+  "scenes": [
+    {
+      "scene": 0,
+      "text": "下班后，你还有两个小时。是继续学习，还是找人验证自己的能力？",
+      "seconds": 5.6,
+      "sample_rate": 48000,
+      "sha256": "162a0d5d2d7cee54196395c78412d0274325a2e523f03bdf27a4870d0676ebb6",
+      "raw_sha256": "a20f69088c501787b2ef88efd0754f8d4f83bc0cbfb750d6d7c5b9d6ead1b54c",
+      "raw_sample_rate": 48000
+    },
+    {
+      "scene": 1,
+      "text": "你可以学一门课，做一个小项目，再检查质量。这样，你知道自己能不能做好。",
+      "seconds": 5.44,
+      "sample_rate": 48000,
+      "sha256": "c597244684f4bfcc511262885f4af44df3475b0503f8c2ab93e0fe150df2485c",
+      "raw_sha256": "8274820942e7ac99ebd287120ed57dbc5bb97f3e9f5da8f42c7ed42d5764e371",
+      "raw_sample_rate": 48000
+    },
+    {
+      "scene": 2,
+      "text": "也可以找潜在客户，问他们需要什么、愿不愿意付钱。注意，这还不是成交。",
+      "seconds": 6.4,
+      "sample_rate": 48000,
+      "sha256": "25fbd54a0eb69b7723aa2e5e8be0348adbe9ecf45431971ac98a8a8ef13edaa1",
+      "raw_sha256": "e3059980951bc9b7dc13fc8ccb98fcce1969f24e1be98c18684b4104714a0d50",
+      "raw_sample_rate": 48000
+    },
+    {
+      "scene": 3,
+      "text": "前一种得到能力反馈，后一种得到经济反馈。这两类证据，可以帮助你决定下一步。",
+      "seconds": 5.6,
+      "sample_rate": 48000,
+      "sha256": "233790c02b3afdb84968f26886f890b9c586db5cd7a70c736a6737c6c116dc5d",
+      "raw_sha256": "1eabf38cecb446b8b29de06f8f1440f4ccad4a08927f5914f124befa4a9ec8cc",
+      "raw_sample_rate": 48000
+    }
+  ],
+  "review": "UNREVIEWED"
+}
