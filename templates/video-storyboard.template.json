@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "NNN",
+  "source_article": {
+    "path": "episodes/NNN/04-article.md",
+    "git_blob_sha": "",
+    "version_note": ""
+  },
+  "render_target": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000
+  },
+  "pages": [
+    {
+      "page_id": "P01",
+      "source_spans": [
+        "填写母稿章节标题或可稳定定位的段落"
+      ],
+      "evidence_ids": [],
+      "viewer_question": "观众此刻需要回答什么？",
+      "cognitive_goal": "本页要让观众新增、修正或连接哪项认识？",
+      "key_message": "本页唯一核心信息",
+      "narration": [
+        "逐句填写本页旁白，忠实于母稿"
+      ],
+      "visual_type": "scene",
+      "visual_brief": "描述画面承担的认知任务、构图、主体、环境和视觉风格；不要要求图像模型生成文字或数字。",
+      "asset_refs": [],
+      "on_screen_text": {
+        "title": "页面标题",
+        "labels": [],
+        "data": [],
+        "source_note": ""
+      },
+      "reveal_steps": [
+        {
+          "step_id": "R1",
+          "elements": [
+            "先出现的页面元素"
+          ],
+          "narration_cue": "对应旁白句或语义触发点"
+        },
+        {
+          "step_id": "R2",
+          "elements": [
+            "随后出现的页面元素"
+          ],
+          "narration_cue": "对应旁白句或语义触发点"
+        }
+      ],
+      "duration_seconds_estimate": null,
+      "duration_seconds_actual": null,
+      "transition_out": {
+        "type": "dissolve",
+        "reason": "说明为何适合本页与下一页的认知衔接"
+      },
+      "qa": {
+        "content": "PENDING",
+        "logic": "PENDING",
+        "visual": "PENDING",
+        "readability": "PENDING",
+        "motion": "PENDING",
+        "audio": "PENDING",
+        "rights": "PENDING"
+      }
+    }
+  ]
+}
