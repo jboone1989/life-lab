@@ -1,0 +1,637 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "001",
+  "status": "ACTIVE_SOURCE_MANIFEST_VIDEO_REBUILD_PENDING",
+  "content_master": {
+    "path": "episodes/001/04-article.md",
+    "git_blob_sha": "2f6bdc4654e9dc3b85a8d973198585d7259ce569",
+    "version": "v2.0"
+  },
+  "storage_policy": "SVG/JSON source is committed to Git. Selected 1672x941 WebP masters are committed to Git. Platform-specific crops are derivatives and must retain derived_from_master_sha256.",
+  "cross_media_reuse": {
+    "current_shared_master_ids": [],
+    "planned_shared_master_ids": [
+      "IMG-001-01-HERO-REVIEW",
+      "IMG-001-02-COUPLE-BUDGET",
+      "CHART-FIG-06",
+      "CHART-FIG-08",
+      "CHART-FIG-09",
+      "CHART-FIG-11",
+      "CHART-FIG-12"
+    ],
+    "current_video_render_uses_canonical_masters": false,
+    "note": "Article HTML and Markdown now use the two canonical WebP masters and FIG-12. The existing Demo v2 MP4 has not been rerendered: it still uses the original PNGs and separately hand-drawn chart code. The new page mapping defines the next authorized rebuild."
+  },
+  "excluded_archive_candidates": [
+    {
+      "archive_member": "life_lab_ppt_v2/assets/desk_reflection.png",
+      "sha256": "c1c225ee120f774e80536770d01b685d38a3f885cea0a422491cbce4cd84d8ae",
+      "decision": "NOT_SELECTED",
+      "reason": "Visually redundant with the opening desk-review image and a weaker semantic match for the AI productivity study; use article FIG-06 instead."
+    },
+    {
+      "archive_member": "life_lab_ppt_v2/assets/office1.png",
+      "decision": "NOT_SELECTED",
+      "reason": "Low-resolution crop containing baked-in text and diagram fragments; not a clean photographic master."
+    },
+    {
+      "archive_member": "life_lab_ppt_v2/assets/office2.png",
+      "decision": "NOT_SELECTED",
+      "reason": "Low-resolution crop containing baked-in text and diagram fragments; not a clean photographic master."
+    },
+    {
+      "archive_member": "life_lab_ppt_v2/assets/stairs.png",
+      "decision": "NOT_SELECTED",
+      "reason": "Contains pre-rendered text/diagram fragments; not a reusable source asset."
+    },
+    {
+      "archive_member": "life_lab_ppt_v2/assets/mountain.png",
+      "decision": "NOT_SELECTED",
+      "reason": "Contains baked-in text and black padding; not a clean reusable master."
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "IMG-001-01-HERO-REVIEW",
+      "asset_type": "cinematic_scene_photo",
+      "status": "ARTICLE_IN_USE_VIDEO_REBUILD_PENDING",
+      "master_path": "episodes/001/visual-assets/masters/IMG-001-01-HERO-REVIEW.webp",
+      "storage_mode": "git_repository",
+      "format": "webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 245554,
+      "git_blob_sha": "20e75bd62dfb671391e490b7be2dcd0e69267739",
+      "sha256": "3f946347422297688aca4e18df9c785447af36f2b184b93a10a1ef7eb32e29b1",
+      "visual_purpose": "文章开篇：将十年收入问题落到家庭账单、财务文件与生活选择的具体情境；视频目标页P01。",
+      "alt_text": "一名男子在家中查看账单与家庭资料。",
+      "provenance": {
+        "source_type": "ai_generated",
+        "fictional_scene": true,
+        "source_archive": "life_lab_ppt_source_v2.zip",
+        "source_archive_sha256": "95451004cd1e7758e1457e83e77ab7597d766d08eac5481988057966a46844ea",
+        "source_archive_member": "life_lab_ppt_v2/assets/hero_review.png",
+        "source_png_sha256": "f730f6d6842c2e9ca5113925cac5d1cbe3253a5ea812b5e28b2b46bf358e8d60",
+        "normalization": "Pillow WebP quality=88, method=6; 1672x941; 2026-12-16",
+        "model_or_generation_prompt": "Not included in the archive; original prompt metadata unavailable."
+      },
+      "rights_status": "PENDING_APPLICABLE_TOOL_TERMS_REVIEW",
+      "evidence_ids": [],
+      "content_unit_ids": [
+        "U00"
+      ],
+      "current_usage": {
+        "article": [
+          "episodes/001/04-article.html#art-IMG-001-01",
+          "episodes/001/04-article-preview.md"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": [
+          "episodes/001/project/ppt-demo-v2/P01"
+        ]
+      },
+      "derivatives": [],
+      "notes": "This WebP is the canonical normalized master. The old Demo v2 MP4 still contains the original PNG render; it has not yet been rebuilt from this master."
+    },
+    {
+      "asset_id": "IMG-001-02-COUPLE-BUDGET",
+      "asset_type": "cinematic_scene_photo",
+      "status": "ARTICLE_IN_USE_VIDEO_REBUILD_PENDING",
+      "master_path": "episodes/001/visual-assets/masters/IMG-001-02-COUPLE-BUDGET.webp",
+      "storage_mode": "git_repository",
+      "format": "webp",
+      "width": 1672,
+      "height": 941,
+      "size_bytes": 143480,
+      "git_blob_sha": "f3eae87ebcead0c5f6d3fcfc8ce21f2a81dbfc0d",
+      "sha256": "11f90658221268b00d8f09a303675cedcb490f3a3aa46deb928ef96ac5cc97d3",
+      "visual_purpose": "文章第二节：家庭支出、必要开支与工作选择的情境示意；视频目标页P04。",
+      "alt_text": "两名成年人在家中共同查看家庭文件。",
+      "provenance": {
+        "source_type": "ai_generated",
+        "fictional_scene": true,
+        "source_archive": "life_lab_ppt_source_v2.zip",
+        "source_archive_sha256": "95451004cd1e7758e1457e83e77ab7597d766d08eac5481988057966a46844ea",
+        "source_archive_member": "life_lab_ppt_v2/assets/couple_budget.png",
+        "source_png_sha256": "87749be66e11949f22f7b02c8d55f07e842f46cd0519f796a6dc50a7e61e4719",
+        "normalization": "Pillow WebP quality=88, method=6; 1672x941; 2026-12-16",
+        "model_or_generation_prompt": "Not included in the archive; original prompt metadata unavailable."
+      },
+      "rights_status": "PENDING_APPLICABLE_TOOL_TERMS_REVIEW",
+      "evidence_ids": [],
+      "content_unit_ids": [
+        "U02"
+      ],
+      "current_usage": {
+        "article": [
+          "episodes/001/04-article.html#art-IMG-001-02",
+          "episodes/001/04-article-preview.md"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": [
+          "episodes/001/project/ppt-demo-v2/P04"
+        ]
+      },
+      "derivatives": [],
+      "notes": "This WebP is the canonical normalized master. The old Demo v2 MP4 still contains the original PNG render; it has not yet been rebuilt from this master."
+    },
+    {
+      "asset_id": "ART-A01-CROSSROADS",
+      "asset_type": "editorial_illustration",
+      "status": "LEGACY_UNUSED",
+      "master_path": "episodes/001/publish/baoyu/assets/A01-crossroads.jpg",
+      "storage_mode": "git_repository",
+      "format": "jpg",
+      "width": 764,
+      "height": 505,
+      "git_blob_sha": "004c794f44157146b0ec170c0b1fdcd6791d285c",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "旧开篇分岔道路概念插画，已由共享照片母图替换。",
+      "alt_text": "AI生成的虚构概念插画。",
+      "provenance": {
+        "source_type": "ai_generated",
+        "fictional_scene": true,
+        "source_archive": "episodes/001/publish/baoyu/assets",
+        "source_png_or_source_sha": "not separately recorded"
+      },
+      "rights_status": "PENDING_APPLICABLE_TOOL_TERMS_REVIEW",
+      "evidence_ids": [],
+      "content_unit_ids": [],
+      "current_usage": {
+        "article": [],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": []
+      },
+      "derivatives": [],
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。"
+    },
+    {
+      "asset_id": "ART-A02-STUDY",
+      "asset_type": "editorial_illustration",
+      "status": "ARTICLE_IN_USE",
+      "master_path": "episodes/001/publish/baoyu/assets/A02-study.jpg",
+      "storage_mode": "git_repository",
+      "format": "jpg",
+      "width": 758,
+      "height": 505,
+      "git_blob_sha": "d7c81761df6cb711a82217a15c6362ff28f471db",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "学习与工作选择的概念插画。",
+      "alt_text": "AI生成的虚构概念插画。",
+      "provenance": {
+        "source_type": "ai_generated",
+        "fictional_scene": true,
+        "source_archive": "episodes/001/publish/baoyu/assets",
+        "source_png_or_source_sha": "not separately recorded"
+      },
+      "rights_status": "PENDING_APPLICABLE_TOOL_TERMS_REVIEW",
+      "evidence_ids": [],
+      "content_unit_ids": [
+        "U03"
+      ],
+      "current_usage": {
+        "article": [
+          "A02-study.jpg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": []
+      },
+      "derivatives": [],
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。"
+    },
+    {
+      "asset_id": "ART-A03-PROJECT",
+      "asset_type": "editorial_illustration",
+      "status": "ARTICLE_IN_USE",
+      "master_path": "episodes/001/publish/baoyu/assets/A03-project.jpg",
+      "storage_mode": "git_repository",
+      "format": "jpg",
+      "width": 764,
+      "height": 506,
+      "git_blob_sha": "cc45ffd7cd080cec973dbd070d01ee1f25ea3169",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "项目投入与下一次决定的概念插画。",
+      "alt_text": "AI生成的虚构概念插画。",
+      "provenance": {
+        "source_type": "ai_generated",
+        "fictional_scene": true,
+        "source_archive": "episodes/001/publish/baoyu/assets",
+        "source_png_or_source_sha": "not separately recorded"
+      },
+      "rights_status": "PENDING_APPLICABLE_TOOL_TERMS_REVIEW",
+      "evidence_ids": [],
+      "content_unit_ids": [
+        "U07"
+      ],
+      "current_usage": {
+        "article": [
+          "A03-project.jpg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": []
+      },
+      "derivatives": [],
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。"
+    },
+    {
+      "asset_id": "ART-A04-HOME",
+      "asset_type": "editorial_illustration",
+      "status": "ARTICLE_IN_USE",
+      "master_path": "episodes/001/publish/baoyu/assets/A04-home.jpg",
+      "storage_mode": "git_repository",
+      "format": "jpg",
+      "width": 758,
+      "height": 506,
+      "git_blob_sha": "3016d486e75d685f068af4cb874e19e0916ea14e",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "工作之外的家庭生活概念插画。",
+      "alt_text": "AI生成的虚构概念插画。",
+      "provenance": {
+        "source_type": "ai_generated",
+        "fictional_scene": true,
+        "source_archive": "episodes/001/publish/baoyu/assets",
+        "source_png_or_source_sha": "not separately recorded"
+      },
+      "rights_status": "PENDING_APPLICABLE_TOOL_TERMS_REVIEW",
+      "evidence_ids": [],
+      "content_unit_ids": [
+        "U05"
+      ],
+      "current_usage": {
+        "article": [
+          "A04-home.jpg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": []
+      },
+      "derivatives": [],
+      "notes": "历史图像保留，不删除；不再用于当前封面。旧拼图原始母图未作为独立源文件保存在本目录。"
+    },
+    {
+      "asset_id": "CHART-FIG-01",
+      "asset_type": "editable_knowledge_diagram",
+      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "master_path": "episodes/001/layout/figures/fig-01.svg",
+      "storage_mode": "git_repository",
+      "format": "svg",
+      "git_blob_sha": "a4b55ceec2577eca37e00174e52bf66c5b1f2877",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "文章知识图：fig-01.svg。",
+      "alt_text": "fig-01.svg：可编辑SVG知识图，具体标题见SVG title/desc。",
+      "provenance": {
+        "source_type": "original_editable_svg",
+        "generated_by": "Life Lab project source",
+        "data_and_caveats": "See SVG title, desc, and embedded labels."
+      },
+      "rights_status": "PROJECT_ORIGINAL_SOURCE; VERIFY_FONTS_AND_TOOL_TERMS_BEFORE_PUBLICATION",
+      "evidence_ids": [
+        "S12"
+      ],
+      "content_unit_ids": [
+        "U03"
+      ],
+      "current_usage": {
+        "article": [
+          "fig-01.svg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": []
+      },
+      "derivatives": [],
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+    },
+    {
+      "asset_id": "CHART-FIG-02",
+      "asset_type": "editable_knowledge_diagram",
+      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "master_path": "episodes/001/layout/figures/fig-02.svg",
+      "storage_mode": "git_repository",
+      "format": "svg",
+      "git_blob_sha": "a3ed164766599e9e7e3122bf17ae8e68a34232ea",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "文章知识图：fig-02.svg。",
+      "alt_text": "fig-02.svg：可编辑SVG知识图，具体标题见SVG title/desc。",
+      "provenance": {
+        "source_type": "original_editable_svg",
+        "generated_by": "Life Lab project source",
+        "data_and_caveats": "See SVG title, desc, and embedded labels."
+      },
+      "rights_status": "PROJECT_ORIGINAL_SOURCE; VERIFY_FONTS_AND_TOOL_TERMS_BEFORE_PUBLICATION",
+      "evidence_ids": [
+        "S01",
+        "S02"
+      ],
+      "content_unit_ids": [
+        "U03"
+      ],
+      "current_usage": {
+        "article": [
+          "fig-02.svg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": []
+      },
+      "derivatives": [],
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+    },
+    {
+      "asset_id": "CHART-FIG-04",
+      "asset_type": "editable_knowledge_diagram",
+      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "master_path": "episodes/001/layout/figures/fig-04.svg",
+      "storage_mode": "git_repository",
+      "format": "svg",
+      "git_blob_sha": "c24a41864380505f21d1d524fbb1da2e6cd12f52",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "文章知识图：fig-04.svg。",
+      "alt_text": "fig-04.svg：可编辑SVG知识图，具体标题见SVG title/desc。",
+      "provenance": {
+        "source_type": "original_editable_svg",
+        "generated_by": "Life Lab project source",
+        "data_and_caveats": "See SVG title, desc, and embedded labels."
+      },
+      "rights_status": "PROJECT_ORIGINAL_SOURCE; VERIFY_FONTS_AND_TOOL_TERMS_BEFORE_PUBLICATION",
+      "evidence_ids": [],
+      "content_unit_ids": [
+        "U03"
+      ],
+      "current_usage": {
+        "article": [
+          "fig-04.svg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": []
+      },
+      "derivatives": [],
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+    },
+    {
+      "asset_id": "CHART-FIG-06",
+      "asset_type": "editable_knowledge_diagram",
+      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "master_path": "episodes/001/layout/figures/fig-06.svg",
+      "storage_mode": "git_repository",
+      "format": "svg",
+      "git_blob_sha": "905475c0d4824640ed802429f08fad50ce50dfc4",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "文章知识图：fig-06.svg。",
+      "alt_text": "fig-06.svg：可编辑SVG知识图，具体标题见SVG title/desc。",
+      "provenance": {
+        "source_type": "original_editable_svg",
+        "generated_by": "Life Lab project source",
+        "data_and_caveats": "See SVG title, desc, and embedded labels."
+      },
+      "rights_status": "PROJECT_ORIGINAL_SOURCE; VERIFY_FONTS_AND_TOOL_TERMS_BEFORE_PUBLICATION",
+      "evidence_ids": [
+        "S08"
+      ],
+      "content_unit_ids": [
+        "U05"
+      ],
+      "current_usage": {
+        "article": [
+          "fig-06.svg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": [
+          "episodes/001/project/ppt-demo-v2/P07"
+        ]
+      },
+      "derivatives": [],
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+    },
+    {
+      "asset_id": "CHART-FIG-08",
+      "asset_type": "editable_knowledge_diagram",
+      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "master_path": "episodes/001/layout/figures/fig-08.svg",
+      "storage_mode": "git_repository",
+      "format": "svg",
+      "git_blob_sha": "34d0e6755549b1f0780ff4b169693506d7818caa",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "文章知识图：fig-08.svg。",
+      "alt_text": "fig-08.svg：可编辑SVG知识图，具体标题见SVG title/desc。",
+      "provenance": {
+        "source_type": "original_editable_svg",
+        "generated_by": "Life Lab project source",
+        "data_and_caveats": "See SVG title, desc, and embedded labels."
+      },
+      "rights_status": "PROJECT_ORIGINAL_SOURCE; VERIFY_FONTS_AND_TOOL_TERMS_BEFORE_PUBLICATION",
+      "evidence_ids": [
+        "S10",
+        "S16"
+      ],
+      "content_unit_ids": [
+        "U01"
+      ],
+      "current_usage": {
+        "article": [
+          "fig-08.svg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": [
+          "episodes/001/project/ppt-demo-v2/P03"
+        ]
+      },
+      "derivatives": [],
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+    },
+    {
+      "asset_id": "CHART-FIG-09",
+      "asset_type": "editable_knowledge_diagram",
+      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "master_path": "episodes/001/layout/figures/fig-09.svg",
+      "storage_mode": "git_repository",
+      "format": "svg",
+      "git_blob_sha": "f117732946b6eadbba053ae371f03815bbd7c743",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "文章知识图：fig-09.svg。",
+      "alt_text": "fig-09.svg：可编辑SVG知识图，具体标题见SVG title/desc。",
+      "provenance": {
+        "source_type": "original_editable_svg",
+        "generated_by": "Life Lab project source",
+        "data_and_caveats": "See SVG title, desc, and embedded labels."
+      },
+      "rights_status": "PROJECT_ORIGINAL_SOURCE; VERIFY_FONTS_AND_TOOL_TERMS_BEFORE_PUBLICATION",
+      "evidence_ids": [
+        "S04",
+        "S10",
+        "S15",
+        "S16"
+      ],
+      "content_unit_ids": [
+        "U06"
+      ],
+      "current_usage": {
+        "article": [
+          "fig-09.svg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": [
+          "episodes/001/project/ppt-demo-v2/P06"
+        ]
+      },
+      "derivatives": [],
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+    },
+    {
+      "asset_id": "CHART-FIG-10",
+      "asset_type": "editable_knowledge_diagram",
+      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "master_path": "episodes/001/layout/figures/fig-10.svg",
+      "storage_mode": "git_repository",
+      "format": "svg",
+      "git_blob_sha": "5d8712998ecda0f09e23e0222e31c0434b097a11",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "文章知识图：fig-10.svg。",
+      "alt_text": "fig-10.svg：可编辑SVG知识图，具体标题见SVG title/desc。",
+      "provenance": {
+        "source_type": "original_editable_svg",
+        "generated_by": "Life Lab project source",
+        "data_and_caveats": "See SVG title, desc, and embedded labels."
+      },
+      "rights_status": "PROJECT_ORIGINAL_SOURCE; VERIFY_FONTS_AND_TOOL_TERMS_BEFORE_PUBLICATION",
+      "evidence_ids": [
+        "S14"
+      ],
+      "content_unit_ids": [
+        "U07"
+      ],
+      "current_usage": {
+        "article": [
+          "fig-10.svg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": []
+      },
+      "derivatives": [],
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+    },
+    {
+      "asset_id": "CHART-FIG-11",
+      "asset_type": "editable_knowledge_diagram",
+      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "master_path": "episodes/001/layout/figures/fig-11.svg",
+      "storage_mode": "git_repository",
+      "format": "svg",
+      "git_blob_sha": "54d4be52413bd1402645e8ee73682972be94dcda",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "文章知识图：fig-11.svg。",
+      "alt_text": "fig-11.svg：可编辑SVG知识图，具体标题见SVG title/desc。",
+      "provenance": {
+        "source_type": "original_editable_svg",
+        "generated_by": "Life Lab project source",
+        "data_and_caveats": "See SVG title, desc, and embedded labels."
+      },
+      "rights_status": "PROJECT_ORIGINAL_SOURCE; VERIFY_FONTS_AND_TOOL_TERMS_BEFORE_PUBLICATION",
+      "evidence_ids": [
+        "S09"
+      ],
+      "content_unit_ids": [
+        "U07"
+      ],
+      "current_usage": {
+        "article": [
+          "fig-11.svg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": [
+          "episodes/001/project/ppt-demo-v2/P08"
+        ]
+      },
+      "derivatives": [],
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+    },
+    {
+      "asset_id": "CHART-FIG-12",
+      "asset_type": "editable_knowledge_diagram",
+      "status": "ARTICLE_IN_USE_VIDEO_REUSE_MAPPED",
+      "master_path": "episodes/001/layout/figures/fig-12.svg",
+      "storage_mode": "git_repository",
+      "format": "svg",
+      "git_blob_sha": "72ce5b261aa9cb11f0ea66e3542a70e1d2c2fa05",
+      "sha256": null,
+      "size_bytes": null,
+      "visual_purpose": "相同税后收入下，必要支出差异如何形成十年累计储蓄差额；明确是简化算例。",
+      "alt_text": "fig-12.svg：可编辑SVG知识图，具体标题见SVG title/desc。",
+      "provenance": {
+        "source_type": "original_editable_svg",
+        "generated_by": "Life Lab project source",
+        "data_and_caveats": "See SVG title, desc, and embedded labels."
+      },
+      "rights_status": "PROJECT_ORIGINAL_SOURCE; VERIFY_FONTS_AND_TOOL_TERMS_BEFORE_PUBLICATION",
+      "evidence_ids": [],
+      "content_unit_ids": [
+        "U01"
+      ],
+      "current_usage": {
+        "article": [
+          "fig-12.svg"
+        ],
+        "video": [],
+        "other": []
+      },
+      "planned_usage": {
+        "video": [
+          "episodes/001/project/ppt-demo-v2/P02"
+        ]
+      },
+      "derivatives": [],
+      "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
+    }
+  ]
+}
