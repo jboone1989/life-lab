@@ -1,0 +1,169 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "001",
+  "status": "SOURCE_UPDATED_RENDER_PENDING",
+  "source_article": {
+    "path": "episodes/001/04-article.md",
+    "git_blob_sha": "2f6bdc4654e9dc3b85a8d973198585d7259ce569",
+    "version": "v2.0"
+  },
+  "content_map": {
+    "path": "episodes/001/project/shared-content/content-map.json",
+    "git_blob_sha": "a996f5eeef9bd70273eaa9a8fde7652ffd9409d4"
+  },
+  "source_archive": {
+    "path": "life_lab_ppt_source_v2.zip",
+    "sha256": "95451004cd1e7758e1457e83e77ab7597d766d08eac5481988057966a46844ea"
+  },
+  "current_demo_output": {
+    "path": "life_lab_ppt_demo_v2.mp4",
+    "sha256": "76a7a2a2759f91aaee7fa25a00c5ffb5789ddab9f786a4d99a724217d296723c",
+    "uses_canonical_masters": false
+  },
+  "renderer": {
+    "path": "episodes/001/project/ppt-demo-v2/source/render.py",
+    "dependencies": "episodes/001/project/ppt-demo-v2/source/requirements.txt",
+    "command": "python episodes/001/project/ppt-demo-v2/source/render.py",
+    "status": "PATCHED_NOT_EXECUTED"
+  },
+  "pages": [
+    {
+      "page_id": "P01",
+      "content_unit_ids": [
+        "U00"
+      ],
+      "source_spans": [
+        "开篇：十年收入与期末财富的差别"
+      ],
+      "asset_ids": [
+        "IMG-001-01-HERO-REVIEW"
+      ],
+      "asset_refs": [
+        "episodes/001/visual-assets/masters/IMG-001-01-HERO-REVIEW.webp"
+      ],
+      "visual_change": "Reuse the same canonical WebP master as the article opening image."
+    },
+    {
+      "page_id": "P02",
+      "content_unit_ids": [
+        "U01"
+      ],
+      "source_spans": [
+        "一、先弄清楚，你究竟留下了什么：两人同收入、必要支出不同"
+      ],
+      "asset_ids": [
+        "CHART-FIG-12"
+      ],
+      "asset_refs": [
+        "episodes/001/layout/figures/fig-12.svg"
+      ],
+      "visual_change": "Replace the hand-drawn savings comparison with the article's editable FIG-12 source."
+    },
+    {
+      "page_id": "P03",
+      "content_unit_ids": [
+        "U01"
+      ],
+      "source_spans": [
+        "一、先弄清楚，你究竟留下了什么：现金结余与净财富"
+      ],
+      "asset_ids": [
+        "CHART-FIG-08"
+      ],
+      "asset_refs": [
+        "episodes/001/layout/figures/fig-08.svg"
+      ],
+      "visual_change": "Replace the separately drawn net-wealth explanation with the article's FIG-08 source."
+    },
+    {
+      "page_id": "P04",
+      "content_unit_ids": [
+        "U02"
+      ],
+      "source_spans": [
+        "二、有些财富差距，在工作开始以前就形成了"
+      ],
+      "asset_ids": [
+        "IMG-001-02-COUPLE-BUDGET"
+      ],
+      "asset_refs": [
+        "episodes/001/visual-assets/masters/IMG-001-02-COUPLE-BUDGET.webp"
+      ],
+      "visual_change": "Reuse the same canonical WebP master as the article's section-2 scene image."
+    },
+    {
+      "page_id": "P05",
+      "content_unit_ids": [
+        "U04"
+      ],
+      "source_spans": [
+        "四、财富为什么会影响下一次赚钱的机会：应急储蓄"
+      ],
+      "asset_ids": [],
+      "asset_refs": [],
+      "visual_change": "Keep the existing custom risk-buffer diagram; no article visual has the same semantic task."
+    },
+    {
+      "page_id": "P06",
+      "content_unit_ids": [
+        "U06"
+      ],
+      "source_spans": [
+        "六、把过去十年的问题放在一张图里"
+      ],
+      "asset_ids": [
+        "CHART-FIG-09"
+      ],
+      "asset_refs": [
+        "episodes/001/layout/figures/fig-09.svg"
+      ],
+      "visual_change": "Replace the hand-drawn feedback loop with the article's editable FIG-09 source."
+    },
+    {
+      "page_id": "P07",
+      "content_unit_ids": [
+        "U05"
+      ],
+      "source_spans": [
+        "五、AI真正能够改变的是哪些条件：客服生产率研究"
+      ],
+      "asset_ids": [
+        "CHART-FIG-06"
+      ],
+      "asset_refs": [
+        "episodes/001/layout/figures/fig-06.svg"
+      ],
+      "visual_change": "Remove desk_reflection (redundant desk scene and weak semantic match); use the exact article AI-productivity SVG instead."
+    },
+    {
+      "page_id": "P08",
+      "content_unit_ids": [
+        "U07"
+      ],
+      "source_spans": [
+        "七、下一百小时，应该用在哪里：30天行动"
+      ],
+      "asset_ids": [
+        "CHART-FIG-11"
+      ],
+      "asset_refs": [
+        "episodes/001/layout/figures/fig-11.svg"
+      ],
+      "visual_change": "Replace the separately drawn 30-day timeline with the article's editable FIG-11 source."
+    }
+  ],
+  "render_gate": {
+    "video_status": "PAUSED",
+    "execute_render": false,
+    "reason": "The user authorized the shared-asset audit and source integration, not resuming the paused full-video production. This file is the source mapping; the current MP4 remains unchanged until separately authorized.",
+    "expected_shared_asset_ids": [
+      "IMG-001-01-HERO-REVIEW",
+      "IMG-001-02-COUPLE-BUDGET",
+      "CHART-FIG-06",
+      "CHART-FIG-08",
+      "CHART-FIG-09",
+      "CHART-FIG-11",
+      "CHART-FIG-12"
+    ]
+  }
+}
