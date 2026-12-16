@@ -14,14 +14,19 @@
     "IMG-001-02-COUPLE-BUDGET"
   ],
   "shared_chart_source_ids": [
+    "CHART-FIG-01",
+    "CHART-FIG-02",
+    "CHART-FIG-04",
     "CHART-FIG-06",
     "CHART-FIG-08",
     "CHART-FIG-09",
+    "CHART-FIG-10",
     "CHART-FIG-11",
     "CHART-FIG-12"
   ],
   "current_article_uses_canonical_assets": true,
   "current_video_mp4_uses_canonical_assets": false,
-  "video_rebuild_status": "PENDING_VIDEO_AUTHORIZATION_AND_RENDER",
-  "finding": "The article now uses two committed WebP masters and the new FIG-12 SVG. The current Demo v2 MP4 remains unchanged and still contains the original PNG renders plus separately drawn charts. A page mapping specifies the next rebuild; no video was rerendered."
+  "video_rebuild_status": "R18_FULL_LENGTH_MAPPED_NOT_RENDERED",
+  "finding": "Article currently uses 14 visual elements: two canonical WebP photos, three editorial illustrations and nine editable SVG diagrams. R18 maps these article assets across a 26-page full-length video draft. The 79-second image is only a visual reference. The existing MP4 has not been rerendered.",
+  "full_video_r18_path": "episodes/001/project/full-video-r18/README.md"
 }
