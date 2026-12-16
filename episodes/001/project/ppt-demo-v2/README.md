@@ -52,7 +52,7 @@
 2026-12-16，已完成No.001共享资产的源级整合：
 
 - 两张照片母资产已进入 `episodes/001/visual-assets/masters/`，并作为WebP规范化母图：`IMG-001-01-HERO-REVIEW`用于文章开篇/P01，`IMG-001-02-COUPLE-BUDGET`用于文章第二节/P04。
-- 视频源码已更新到 [source/render.py](source/render.py)，依赖见 [source/requirements.txt](source/requirements.txt)。它从文章视觉资产目录读取两张照片，从文章SVG目录读取FIG-12、FIG-08、FIG-09、FIG-06、FIG-11；P07不再使用desk_reflection，而使用与文章相同的FIG-06。
+- 视频源码已更新到 [source/render.py](source/render.py)，依赖见 [source/requirements.txt](source/requirements.txt)。renderer以本页映射JSON和canonical manifest为唯一资产路径来源，不再在Python中重复维护asset ID/路径；渲染前校验文章与content-map Git blob SHA、每项资产的Git blob SHA及有记录的SHA-256。它读取两张照片母图和FIG-12/08/09/06/11；P07不再使用desk_reflection，而使用与文章相同的FIG-06。
 - 8页目标映射见 [shared-assets-page-map.json](shared-assets-page-map.json)，其中每页都有content_unit_ids、asset_ids与asset_refs。
 - 文章与视频的图表数据不再各自手工维护；目标视频页从同一份SVG母源渲染。
 
