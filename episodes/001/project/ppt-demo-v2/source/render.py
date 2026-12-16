@@ -167,7 +167,7 @@ def composite(bg,l1,l2,p1,p2):
     return im
 
 def main():
-    (P/'tmp').mkdir(exist_ok=True); (P/'pages').mkdir(exist_ok=True)
+    (P/'tmp').mkdir(exist_ok=True); (P/'pages').mkdir(exist_ok=True); (P/'render-output').mkdir(exist_ok=True)
     silence=P/'tmp'/'silence.wav'
     run(['ffmpeg','-y','-f','lavfi','-i','anullsrc=r=22050:cl=mono','-t','0.32',str(silence)])
     records=[]; clips=[]
@@ -219,11 +219,11 @@ def main():
         im=Image.open(P/'pages'/f'{i+1:02d}.png').resize((800,450),Image.Resampling.LANCZOS)
         sheet.paste(im,((i%2)*800,(i//2)*450))
     sheet.save(OUT/'life_lab_storyboard_v2.jpg',quality=94)
-    (P/'README.md').write_text('# Life Lab PPT-style video sample v2\n\n- Source article: episodes/001/04-article.md from jboone1989/life-lab.\n- 8-slide, 16:9 editorial presentation style.\n- Three generated photographic scenes are used once each; factual charts and numbers are typeset separately in code.\n- Each page has two reveal stages, a short dissolve, narration and captions.\n- Voice is local espeak Mandarin TTS; it is synthetic.\n- Numerical examples are labeled as simplified assumptions; the AI study statistic is not presented as wage growth.\n\nRun: python source/render.py (requires Pillow, numpy, CairoSVG, ffmpeg, espeak, Noto CJK fonts). The script reads shared masters from episodes/001/visual-assets/masters and SVG sources from episodes/001/layout/figures. This is a source update only; do not render the paused Demo without renewed authorization.\n',encoding='utf-8')
+    (P/'render-output'/'README.generated.md').write_text('# Life Lab PPT-style video sample v2\n\n- Source article: episodes/001/04-article.md from jboone1989/life-lab.\n- 8-slide, 16:9 editorial presentation style.\n- Three generated photographic scenes are used once each; factual charts and numbers are typeset separately in code.\n- Each page has two reveal stages, a short dissolve, narration and captions.\n- Voice is local espeak Mandarin TTS; it is synthetic.\n- Numerical examples are labeled as simplified assumptions; the AI study statistic is not presented as wage growth.\n\nRun: python source/render.py (requires Pillow, numpy, CairoSVG, ffmpeg, espeak, Noto CJK fonts). The script reads shared masters from episodes/001/visual-assets/masters and SVG sources from episodes/001/layout/figures. This is a source update only; do not render the paused Demo without renewed authorization.\n',encoding='utf-8')
     zip_path=OUT/'life_lab_ppt_source_v2.zip'
     with zipfile.ZipFile(zip_path,'w',zipfile.ZIP_DEFLATED) as z:
         for f in P.rglob('*'):
-            if f.is_file() and 'tmp' not in f.parts: z.write(f,f.relative_to(OUT))
+            if f.is_file() and 'tmp' not in f.parts and f != zip_path and f.name not in ('life_lab_ppt_demo_v2.mp4','life_lab_storyboard_v2.jpg'): z.write(f,f.relative_to(OUT))
     print(out,flush=True)
 if __name__=='__main__': main()
 
