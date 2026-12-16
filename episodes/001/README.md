@@ -58,4 +58,4 @@
 
 ## R22 · PPT式视频 Demo v2
 
-出品人已认可 [Demo v2页面式视觉形式及实测记录](project/ppt-demo-v2/README.md)。后续获授权的视频制作使用 [通用生产模板](../../../templates/video-production-template.md) 和 [机器可读分镜模板](../../../templates/video-storyboard.template.json)。本次仅冻结页面式制作方法与视觉方向；全片制作仍暂缓，临时合成配音不作为正式音色。
+出品人已认可 [Demo v2页面式视觉形式及实测记录](project/ppt-demo-v2/README.md)。后续获授权的视频制作使用 [通用生产模板](../../templates/video-production-template.md) 和 [机器可读分镜模板](../../templates/video-storyboard.template.json)。本次仅冻结页面式制作方法与视觉方向；全片制作仍暂缓，临时合成配音不作为正式音色。
