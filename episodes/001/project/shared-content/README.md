@@ -40,3 +40,16 @@
 - [visual asset library README](../../visual-assets/README.md)
 - [Demo v2 shared-asset page map](../ppt-demo-v2/shared-assets-page-map.json)
 
+
+
+## R24 · 完整图像资产盘点与视频版本纠偏（2026-12-16）
+
+**重要纠正：此前R23视频映射使用了错误版本作为基准。** 当前会话中还存在多张此前生成的完整八页视觉方案图。去重后共找到12张唯一生成图：9张八页故事板/视觉拼图候选，3张独立电影感场景照片。此前只处理了旧工程中的两张照片，漏掉了这些图像成果。
+
+当前应继承的是用户截图所示的 **79秒八页方案**，其对应原图为 `a_detailed_cinematic_infographic_style_scene_a_m.png`（1672×941，SHA-256 `ee7a053d32f8ac0ac44bf50b2ffea6729ec0ea4fc23665d4cc23d20e190c2ce7`）。逐图盘点、全部文件名、哈希和版本说明见 [image-generation-inventory.md](image-generation-inventory.md)；当前79秒逐页映射见 [storyboard-79s-page-map.json](storyboard-79s-page-map.json)。
+
+旧 `life_lab_ppt_source_v2_4.zip` 的 `storyboard.json` 时长合计98.66秒，包含31个图像文件（7张源素材、8张完整页面渲染、16张两阶段揭示帧）。它是旧版本工程，不是79秒版的原始工程。旧版页面映射 [shared-assets-page-map.json](../ppt-demo-v2/shared-assets-page-map.json) 已标记为SUPERSEDED，渲染门禁保持关闭。旧文章图文中已使用的两张WebP母图和FIG-12仍保留，不因此自动撤销；但它们不再自动代表79秒视频页面的最终视觉资产。
+
+79秒总览图是合成分镜参考，不是八张独立高清母图。不能直接裁切它来冒充正式页面素材；必须逐页恢复/制作无字场景母图，再用SVG/代码重排中文、数字、图表和标签。P01–P08的任务、时间区间和缺失资产状态以新的79秒page map为准。
+
+本次新增的盘点文件纠正了版本事实，但尚未完成79秒版八张独立母图的提取、制作和审查；视频仍暂停，未执行渲染。
