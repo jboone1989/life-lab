@@ -50,3 +50,7 @@
 
 ## v1.9 最新全文
 [图文阅读版](04-article.html)、[母稿](04-article.md)、[GitHub图文版](04-article-preview.md)、[编辑核对](R20-article-review.md)。旧发布输入、R17视频及工作表尚待同步，不得使用旧稿发布。视频暂停。
+
+
+## R21 最新 v2.0
+[HTML阅读版](04-article.html)、[母稿](04-article.md)、[工作表](worksheet.html)、[整改核对](R21-review.md)。[复用骨架](../../templates/article-skeleton.md)作为后续文章默认规格。旧发布包仍冻结，视频暂缓。
