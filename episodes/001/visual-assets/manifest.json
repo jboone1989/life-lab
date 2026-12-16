@@ -10,17 +10,9 @@
   "storage_policy": "SVG/JSON source is committed to Git. Selected 1672x941 WebP masters are committed to Git. Platform-specific crops are derivatives and must retain derived_from_master_sha256.",
   "cross_media_reuse": {
     "current_shared_master_ids": [],
-    "planned_shared_master_ids": [
-      "IMG-001-01-HERO-REVIEW",
-      "IMG-001-02-COUPLE-BUDGET",
-      "CHART-FIG-06",
-      "CHART-FIG-08",
-      "CHART-FIG-09",
-      "CHART-FIG-11",
-      "CHART-FIG-12"
-    ],
+    "planned_shared_master_ids": [],
     "current_video_render_uses_canonical_masters": false,
-    "note": "Article HTML and Markdown now use the two canonical WebP masters and FIG-12. The existing Demo v2 MP4 has not been rerendered: it still uses the original PNGs and separately hand-drawn chart code. The new page mapping defines the next authorized rebuild."
+    "note": "The two WebP masters are in use in the article. Earlier planned video placements belonged to the superseded 98.66-second storyboard. The 79-second page map is the current visual baseline; cross-media video reuse remains unassigned until each page's independent master assets are reviewed."
   },
   "excluded_archive_candidates": [
     {
@@ -54,7 +46,7 @@
     {
       "asset_id": "IMG-001-01-HERO-REVIEW",
       "asset_type": "cinematic_scene_photo",
-      "status": "ARTICLE_IN_USE_VIDEO_REBUILD_PENDING",
+      "status": "ARTICLE_IN_USE_79S_VIDEO_CANDIDATE",
       "master_path": "episodes/001/visual-assets/masters/IMG-001-01-HERO-REVIEW.webp",
       "storage_mode": "git_repository",
       "format": "webp",
@@ -89,17 +81,20 @@
         "other": []
       },
       "planned_usage": {
-        "video": [
-          "episodes/001/project/ppt-demo-v2/P01"
-        ]
+        "video": []
       },
       "derivatives": [],
-      "notes": "This WebP is the canonical normalized master. The old Demo v2 MP4 still contains the original PNG render; it has not yet been rebuilt from this master."
+      "notes": "Current article opening master. It is only a candidate for the 79-second P01 visual; do not assume it is the final approved page master.",
+      "candidate_usage": {
+        "video": [
+          "79s storyboard P01; visual match must be reviewed before approval"
+        ]
+      }
     },
     {
       "asset_id": "IMG-001-02-COUPLE-BUDGET",
       "asset_type": "cinematic_scene_photo",
-      "status": "ARTICLE_IN_USE_VIDEO_REBUILD_PENDING",
+      "status": "ARTICLE_IN_USE_NOT_MAPPED_TO_79S_VIDEO",
       "master_path": "episodes/001/visual-assets/masters/IMG-001-02-COUPLE-BUDGET.webp",
       "storage_mode": "git_repository",
       "format": "webp",
@@ -134,12 +129,13 @@
         "other": []
       },
       "planned_usage": {
-        "video": [
-          "episodes/001/project/ppt-demo-v2/P04"
-        ]
+        "video": []
       },
       "derivatives": [],
-      "notes": "This WebP is the canonical normalized master. The old Demo v2 MP4 still contains the original PNG render; it has not yet been rebuilt from this master."
+      "notes": "Current article section-2 master. The superseded 98.66-second P04 mapping does not carry over to the 79-second storyboard.",
+      "candidate_usage": {
+        "video": []
+      }
     },
     {
       "asset_id": "ART-A01-CROSSROADS",
@@ -633,5 +629,12 @@
       "derivatives": [],
       "notes": "视频页面必须从该SVG母源渲染或分层动画，不得在render.py中重新手工录入一份不同数据。"
     }
-  ]
+  ],
+  "superseded_video_plan": {
+    "archive": "life_lab_ppt_source_v2_4.zip",
+    "duration_seconds": 98.66,
+    "old_page_map": "episodes/001/project/ppt-demo-v2/shared-assets-page-map.json",
+    "status": "SUPERSEDED",
+    "replacement_page_map": "episodes/001/project/shared-content/storyboard-79s-page-map.json"
+  }
 }
