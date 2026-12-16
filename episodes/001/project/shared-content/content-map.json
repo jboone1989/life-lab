@@ -12,120 +12,174 @@
     {
       "unit_id": "U00",
       "article_heading": "开篇（H1之后、第一节之前）",
-      "article_asset_ids": [
-        "ART-A01-CROSSROADS"
-      ],
-      "demo_v2_page_ids": [
-        1
-      ],
-      "demo_v2_asset_ids": [
-        "DEMO-PHOTO-HERO-REVIEW"
-      ],
       "mapping_status": "DRAFT",
-      "notes": "两个开篇图目前不同；Demo照片是文章开篇的候选共享素材。"
+      "notes": "两个开篇图目前不同；Demo照片是文章开篇的候选共享素材。",
+      "media_assets": {
+        "article": [
+          "ART-A01-CROSSROADS"
+        ],
+        "video": [
+          "DEMO-PHOTO-HERO-REVIEW"
+        ],
+        "other": []
+      },
+      "media_pages": {
+        "video": [
+          1
+        ],
+        "other": []
+      }
     },
     {
       "unit_id": "U01",
       "article_heading": "一、先弄清楚，你究竟留下了什么",
-      "article_asset_ids": [
-        "CHART-FIG-08"
-      ],
-      "demo_v2_page_ids": [
-        2,
-        3
-      ],
-      "demo_v2_asset_ids": [],
       "mapping_status": "DRAFT",
-      "notes": "Demo图表在render.py中程序绘制，没有复用文章FIG-08 SVG源。"
+      "notes": "Demo图表在render.py中程序绘制，没有复用文章FIG-08 SVG源。",
+      "media_assets": {
+        "article": [
+          "CHART-FIG-08"
+        ],
+        "video": [],
+        "other": []
+      },
+      "media_pages": {
+        "video": [
+          2,
+          3
+        ],
+        "other": []
+      }
     },
     {
       "unit_id": "U02",
       "article_heading": "二、有些财富差距，在工作开始以前就形成了",
-      "article_asset_ids": [],
-      "demo_v2_page_ids": [
-        4
-      ],
-      "demo_v2_asset_ids": [
-        "DEMO-PHOTO-COUPLE-BUDGET"
-      ],
       "mapping_status": "DRAFT",
-      "notes": "可评估将Demo第4页照片作为文章同一章节的共享情境图。"
+      "notes": "可评估将Demo第4页照片作为文章同一章节的共享情境图。",
+      "media_assets": {
+        "article": [],
+        "video": [
+          "DEMO-PHOTO-COUPLE-BUDGET"
+        ],
+        "other": []
+      },
+      "media_pages": {
+        "video": [
+          4
+        ],
+        "other": []
+      }
     },
     {
       "unit_id": "U03",
       "article_heading": "三、你创造了多少价值，又能留下多少？",
-      "article_asset_ids": [
-        "CHART-FIG-01",
-        "CHART-FIG-02",
-        "CHART-FIG-04",
-        "ART-A02-STUDY"
-      ],
-      "demo_v2_page_ids": [],
-      "demo_v2_asset_ids": [],
       "mapping_status": "ARTICLE_ONLY_IN_CURRENT_HTML",
-      "notes": "Demo v2短样片没有完整呈现本节论证，不能假定页面已覆盖。"
+      "notes": "Demo v2短样片没有完整呈现本节论证，不能假定页面已覆盖。",
+      "media_assets": {
+        "article": [
+          "CHART-FIG-01",
+          "CHART-FIG-02",
+          "CHART-FIG-04",
+          "ART-A02-STUDY"
+        ],
+        "video": [],
+        "other": []
+      },
+      "media_pages": {
+        "video": [],
+        "other": []
+      }
     },
     {
       "unit_id": "U04",
       "article_heading": "四、财富为什么会影响下一次赚钱的机会？",
-      "article_asset_ids": [],
-      "demo_v2_page_ids": [
-        5,
-        6
-      ],
-      "demo_v2_asset_ids": [],
       "mapping_status": "DRAFT",
-      "notes": "Demo第5、6页是本节部分概念的简化呈现；完整视频覆盖尚未设计。"
+      "notes": "Demo第5、6页是本节部分概念的简化呈现；完整视频覆盖尚未设计。",
+      "media_assets": {
+        "article": [],
+        "video": [],
+        "other": []
+      },
+      "media_pages": {
+        "video": [
+          5,
+          6
+        ],
+        "other": []
+      }
     },
     {
       "unit_id": "U05",
       "article_heading": "五、AI真正能够改变的是哪些条件？",
-      "article_asset_ids": [
-        "CHART-FIG-06",
-        "ART-A04-HOME"
-      ],
-      "demo_v2_page_ids": [
-        7
-      ],
-      "demo_v2_asset_ids": [
-        "DEMO-PHOTO-DESK-REFLECTION"
-      ],
       "mapping_status": "DRAFT",
-      "notes": "图表源尚未共用；桌前人物照片与AI客服研究的语义匹配需要复核。"
+      "notes": "图表源尚未共用；桌前人物照片与AI客服研究的语义匹配需要复核。",
+      "media_assets": {
+        "article": [
+          "CHART-FIG-06",
+          "ART-A04-HOME"
+        ],
+        "video": [
+          "DEMO-PHOTO-DESK-REFLECTION"
+        ],
+        "other": []
+      },
+      "media_pages": {
+        "video": [
+          7
+        ],
+        "other": []
+      }
     },
     {
       "unit_id": "U06",
       "article_heading": "六、把过去十年的问题放在一张图里",
-      "article_asset_ids": [
-        "CHART-FIG-09"
-      ],
-      "demo_v2_page_ids": [],
-      "demo_v2_asset_ids": [],
       "mapping_status": "ARTICLE_ONLY_IN_CURRENT_HTML",
-      "notes": "Demo v2没有呈现完整五环节综合模型。"
+      "notes": "Demo v2没有呈现完整五环节综合模型。",
+      "media_assets": {
+        "article": [
+          "CHART-FIG-09"
+        ],
+        "video": [],
+        "other": []
+      },
+      "media_pages": {
+        "video": [],
+        "other": []
+      }
     },
     {
       "unit_id": "U07",
       "article_heading": "七、下一百小时，应该用在哪里？",
-      "article_asset_ids": [
-        "ART-A03-PROJECT",
-        "CHART-FIG-10",
-        "CHART-FIG-11"
-      ],
-      "demo_v2_page_ids": [
-        8
-      ],
-      "demo_v2_asset_ids": [],
       "mapping_status": "DRAFT",
-      "notes": "Demo第8页是30天行动的简化摘要，不等于覆盖完整文章行动方案。"
+      "notes": "Demo第8页是30天行动的简化摘要，不等于覆盖完整文章行动方案。",
+      "media_assets": {
+        "article": [
+          "ART-A03-PROJECT",
+          "CHART-FIG-10",
+          "CHART-FIG-11"
+        ],
+        "video": [],
+        "other": []
+      },
+      "media_pages": {
+        "video": [
+          8
+        ],
+        "other": []
+      }
     },
     {
       "unit_id": "U08",
       "article_heading": "结语：十年之后，你希望留下什么？",
-      "article_asset_ids": [],
-      "demo_v2_page_ids": [],
-      "demo_v2_asset_ids": [],
-      "mapping_status": "ARTICLE_ONLY"
+      "mapping_status": "ARTICLE_ONLY",
+      "media_assets": {
+        "article": [],
+        "video": [],
+        "other": []
+      },
+      "media_pages": {
+        "video": [],
+        "other": []
+      }
     }
   ],
   "demo_v2": {
