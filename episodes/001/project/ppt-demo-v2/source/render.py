@@ -13,7 +13,7 @@ ASSET_BY_ID={asset['asset_id']:asset for asset in MANIFEST['assets']}
 
 def git_blob_sha(path):
     data=path.read_bytes()
-    return hashlib.sha1(f"blob {len(data)}\\0".encode('utf-8')+data).hexdigest()
+    return hashlib.sha1(f"blob {len(data)}\0".encode('utf-8')+data).hexdigest()
 
 article_path=REPO/PAGE_MAP['source_article']['path']
 content_map_path=REPO/PAGE_MAP['content_map']['path']
