@@ -64,3 +64,11 @@
 ## R23 · 单一内容源与共享视觉资产回溯审计
 
 [共享内容与视觉资产盘点](project/shared-content/README.md)记录当前v2.0母稿、文章图像/知识图、Demo v2图像及其复用差异。当前直接共享母资产数为0；Demo照片尚未迁移到仓库。该目录包含机器可读的 [content-map.json](project/shared-content/content-map.json) 与 [asset-manifest.json](project/shared-content/asset-manifest.json)。这是审计草案，不改文章母稿、不恢复视频全片，也不代表图像已通过最终审美/许可验收。
+
+
+## R23 · 共享视觉母资产实际落地
+
+- [共享视觉母资产库](visual-assets/README.md) 与 [canonical manifest](visual-assets/manifest.json)：两张高分辨率照片母图已提交。
+- [更新后的图文审阅版](04-article-preview.md) 与 [HTML](04-article.html)：已接入两张共享照片和FIG-12。
+- [9个内容单元与媒介映射](project/shared-content/content-map.json)；[视频8页共享资产映射](project/ppt-demo-v2/shared-assets-page-map.json)；[更新后的renderer源码](project/ppt-demo-v2/source/render.py)。
+- 视频源码已接入共享资产，但旧Demo MP4没有重渲染，视频仍暂停；真实浏览器复测和独立视觉审查尚未完成。
