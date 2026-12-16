@@ -64,7 +64,7 @@ ART=[
 ('你最想改善的也许不是月薪','publish/baoyu/assets/A04-home.jpg','工作之外的生活','一名男子回到家中与家人共进晚餐，概念插画','art-A04',758,506,'原创 AI 插画 · 虚构情境')]
 def art(file,title,alt,asset_id,width,height,kind):
     return f'<figure class="art" id="{asset_id}"><img src="{file}" alt="{alt}" width="{width}" height="{height}"><figcaption>{title} <span>{kind}</span></figcaption></figure>'
-# Use the eight figures selected for the WeChat reading flow. The other original
+# Use the nine figures selected for the WeChat reading flow. The other original
 # figures remain in the source archive; do not repeat the article as a card deck.
 FIGS=[(needle,figure) for needle,figure in FIGS if any(f'id="fig-{i:02d}"' in figure for i in [1,2,4,6,8,9,10,11,12])]
 blocks=re.split(r'\n\n+',MD.strip())
