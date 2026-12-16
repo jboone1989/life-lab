@@ -247,7 +247,8 @@ def main():
              '-vf','fps=24,format=yuv420p','-map','0:v:0','-map','1:a:0','-af','apad','-t',str(dur),
              '-c:v','libx264','-preset','ultrafast','-crf','20','-threads','2','-c:a','aac','-b:a','128k','-movflags','+faststart',str(clip)])
         page_spec=PAGE_BY_ID[f'P{idx:02d}']
-        records.append({'page':idx,'page_id':page_spec['page_id'],'content_unit_ids':page_spec['content_unit_ids'],'asset_ids':page_spec['asset_ids'],'asset_refs':page_spec['asset_refs'],'source_article_blob_sha':PAGE_MAP['source_article']['git_blob_sha'],'content_map_blob_sha':PAGE_MAP['content_map']['git_blob_sha'],'duration_s':round(dur,2),'narration':caps,'reveal_after_s':round(split,2),'render_status':'RENDERED_FROM_SHARED_MASTERS'})
+        asset_hashes=[{'asset_id':asset_id,'git_blob_sha':ASSET_BY_ID[asset_id].get('git_blob_sha'),'sha256':ASSET_BY_ID[asset_id].get('sha256')} for asset_id in page_spec['asset_ids']]
+        records.append({'page':idx,'page_id':page_spec['page_id'],'content_unit_ids':page_spec['content_unit_ids'],'asset_ids':page_spec['asset_ids'],'asset_refs':page_spec['asset_refs'],'asset_hashes':asset_hashes,'source_article_blob_sha':PAGE_MAP['source_article']['git_blob_sha'],'content_map_blob_sha':PAGE_MAP['content_map']['git_blob_sha'],'duration_s':round(dur,2),'narration':caps,'reveal_after_s':round(split,2),'render_status':'RENDERED_FROM_SHARED_MASTERS'})
         print(f'page {idx}: {dur:.1f}s',flush=True)
     concat=P/'tmp'/'clips.txt'; concat.write_text(''.join(f"file '{c.name}'\n" for c in clips))
     out=OUT/'life_lab_ppt_demo_v2.mp4'
