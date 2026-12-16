@@ -4,7 +4,9 @@
   "source_article": {
     "path": "episodes/NNN/04-article.md",
     "git_blob_sha": "",
-    "version_note": ""
+    "version_note": "",
+    "content_map_path": "episodes/NNN/content-map.json",
+    "content_map_sha": ""
   },
   "render_target": {
     "width": 1920,
@@ -66,7 +68,9 @@
         "motion": "PENDING",
         "audio": "PENDING",
         "rights": "PENDING"
-      }
+      },
+      "content_unit_ids": [],
+      "asset_ids": []
     }
   ]
 }
