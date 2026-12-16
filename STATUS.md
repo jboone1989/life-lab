@@ -162,7 +162,7 @@ R10实渲染补充：8张1600px宽PNG已本地实际生成、解码；经间距�
 - 新增 [FIG-12](episodes/001/layout/figures/fig-12.svg)，把相同收入、不同必要支出对应的12/48万元十年累计储蓄差额画成可编辑图；明确它是简化算例，不是净财富或实测数据。
 - No.001文章HTML和GitHub图文预览已改用两张共享WebP母图，并接入FIG-12。当前HTML为14幅图像：5幅情境图（2张共享照片+3张旧插画）与9幅知识图。原A01插画保留在仓库但退出当前图文版；A02–A04仍使用。04-article.md正文和v2.0 blob SHA未变。
 - [content-map.json](episodes/001/project/shared-content/content-map.json) 已更新9个内容单元、文章资产ID与视频目标页映射。
-- 视频源码 [source/render.py](episodes/001/project/ppt-demo-v2/source/render.py) 已改为引用同一两张WebP母图及文章FIG-12/08/09/06/11 SVG；[shared-assets-page-map.json](episodes/001/project/ppt-demo-v2/shared-assets-page-map.json) 定义8页的内容单元、asset ID和路径。P07移除语义较弱且重复桌前场景的desk_reflection，改用文章FIG-06。
+- 视频源码 [source/render.py](episodes/001/project/ppt-demo-v2/source/render.py) 已改为从page map和canonical manifest读取两张WebP母图及文章FIG-12/08/09/06/11 SVG，并在渲染前校验文章/content-map Git blob SHA、资产Git blob SHA及已登记SHA-256；[shared-assets-page-map.json](episodes/001/project/ppt-demo-v2/shared-assets-page-map.json) 定义8页的内容单元、asset ID和路径。P07移除语义较弱且重复桌前场景的desk_reflection，改用文章FIG-06。
 
 ### 当前验收状态与边界
 
