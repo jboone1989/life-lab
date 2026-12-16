@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "episode_id": "001",
-  "status": "SOURCE_UPDATED_RENDER_PENDING",
+  "status": "SUPERSEDED_HISTORICAL_98_66S_MAP_NOT_FOR_79S_BOARD",
   "source_article": {
     "path": "episodes/001/04-article.md",
     "git_blob_sha": "2f6bdc4654e9dc3b85a8d973198585d7259ce569",
@@ -153,7 +153,7 @@
     }
   ],
   "render_gate": {
-    "video_status": "PAUSED",
+    "video_status": "PAUSED_SUPERSEDED_MAPPING",
     "execute_render": false,
     "reason": "The user authorized the shared-asset audit and source integration, not resuming the paused full-video production. This file is the source mapping; the current MP4 remains unchanged until separately authorized.",
     "expected_shared_asset_ids": [
@@ -167,5 +167,7 @@
     ],
     "required_environment_variable": "LIFELAB_ALLOW_VIDEO_RENDER=1",
     "note": "Both execute_render=true in this JSON and LIFELAB_ALLOW_VIDEO_RENDER=1 are required. Keep both disabled until explicit producer authorization."
-  }
+  },
+  "superseded_by": "episodes/001/project/shared-content/storyboard-79s-page-map.json",
+  "superseded_reason": "This page map was derived from life_lab_ppt_source_v2_4.zip, whose storyboard.json totals 98.66 seconds. It does not represent the 79-second storyboard image now identified as the current visual baseline. Do not use this map to render or describe the 79-second version."
 }
