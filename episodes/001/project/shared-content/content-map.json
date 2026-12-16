@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "episode_id": "001",
-  "status": "ARTICLE_ASSETS_APPLIED_VIDEO_REBUILD_PENDING",
+  "status": "ARTICLE_ASSETS_APPLIED_VIDEO_MAPPING_SUPERSEDED",
   "content_master": {
     "path": "episodes/001/04-article.md",
     "git_blob_sha": "2f6bdc4654e9dc3b85a8d973198585d7259ce569",
@@ -296,5 +296,12 @@
     "same_master_asset_overlap_in_current_rendered_outputs": 0,
     "next_action": "Video source renderer and page map now reference the canonical photo masters and article SVG sources. Do not render while video is paused; after explicit authorization, render the 8-page sample, verify every asset ID/path/hash, inspect all pages and compare the MP4 to the current page map."
   },
-  "video_rebuild_status": "PENDING_VIDEO_AUTHORIZATION_AND_RENDER"
+  "video_rebuild_status": "PENDING_VIDEO_AUTHORIZATION_AND_RENDER",
+  "video_mapping_superseded": {
+    "previous_mapping": "episodes/001/project/ppt-demo-v2/shared-assets-page-map.json",
+    "previous_archive": "life_lab_ppt_source_v2_4.zip",
+    "previous_duration_seconds": 98.66,
+    "superseded_by": "episodes/001/project/shared-content/storyboard-79s-page-map.json",
+    "note": "Article asset mapping remains valid where paths and semantics match. The video page references in this content map belong to the older 98.66-second sample and must not be treated as the current 79-second storyboard."
+  }
 }
